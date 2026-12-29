@@ -1,5 +1,546 @@
 [
   {
+    "date": "2026-12-29",
+    "segments": [
+      {
+        "mode": "ai",
+        "label": "生成AIニュース",
+        "iaId": "news-pickup-2026-12-29-ai",
+        "title": "【速報】曖昧な指示でAIの正解率は？／Museにドイツが警告 ほか今週のAI業界まとめ 2026/12/29",
+        "audioUrl": "https://archive.org/download/news-pickup-2026-12-29-ai/ai_yukkuri.m4a",
+        "markdown": "<h1>曖昧な指示で正解が減るコーディングAI、AIが塗り替える統計手法、Muse にドイツの警告、HaloPSA の緊急停止（2026年12月29日）</h1>\n<p><strong>キーワード:</strong> Senior SWE-bench / Amazon Health AI / Meta Muse / 耐量子暗号と HSM / HaloPSA / AdalFlow</p>\n<h2>オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li><strong>配信日</strong>: 2026年12月29日</li>\n<li><strong>今日の注目テーマ</strong>: 短い指示でのコーディングAIの実力、AIによる統計手法の変化、英語の言葉だけで欠陥らしき一覧を出した Amazon の医療AI、Meta の AI エージェント Muse への法的警告、イスラエルの国立量子計算センター、暗号装置の買い替え、HaloPSA の攻撃コード公開、AdalFlow の不正版</li>\n<li><strong>今日見えてくる問い</strong>: AI に仕事を任せたとき、足りない説明と責任は誰が引き受けるのか。</li>\n</ul>\n<h2>曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験</h2>\n<ul>\n<li><strong>新しい試験（The Decoder、2026年12月28日。論文は12月21日投稿、ICLR 2027 採択）</strong>: Senior SWE-bench。新機能の設計・実装と、バグの調査・修正を、短い指示で解かせる。指示の長さの中央値は SWE-Bench Pro の26%。</li>\n<li><strong>採点の仕組み</strong>: 検証用のエージェントが解答ごとにテストを書き、別の AI がコードの品質を判定する。</li>\n<li><strong>規模</strong>: 論文の課題は100（公開50・非公開50）。記事によると、18モデル・46構成を95課題で各3回試験。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>指標</th>\n<th>最高値</th>\n<th>モデル</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>正しく動く</td>\n<td>60.7%</td>\n<td>Claude Opus 5（xhigh）</td>\n</tr>\n<tr>\n<td>正しく動き、品質もよい</td>\n<td>34.6%</td>\n<td>Claude Fable 5</td>\n</tr>\n<tr>\n<td>3回連続で解けた課題だけ</td>\n<td>23.3%</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>変えた条件</th>\n<th>正しさ</th>\n<th>品質</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>設計と診断のヒントを追加（30課題・5モデル）</td>\n<td>+24.6ポイント</td>\n<td>+2.3ポイント</td>\n</tr>\n<tr>\n<td>推論量を最低から最高へ</td>\n<td>+11.6ポイント</td>\n<td>-0.9ポイント</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>費用（1課題あたりの出力トークン）</strong>: Claude Fable 5 は3.80ドル。GPT-5.6 Sol（xhigh）は0.98ドルで総合28.3%。</li>\n<li><strong>制約</strong>: 品質を判定するのは Claude Sonnet 4.6 と GPT-5.4 で、偏りを強め合うおそれがある。要件の聞き返しや同僚のレビューは測れない。</li>\n</ul>\n<h2>AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割</h2>\n<ul>\n<li><strong>研究（arXiv 2612.31175、2026年12月18日投稿）</strong>: Hasso Plattner Institute、LMU Munich など。プレプリント140万本と、査読51万2千件超を分析。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>2026年1〜11月の arXiv 論文での増え方</th>\n<th>倍率</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>「事前登録した」と書く論文</td>\n<td>16.2倍</td>\n</tr>\n<tr>\n<td>Holm 補正（検定を繰り返すときの補正）</td>\n<td>11.7倍</td>\n</tr>\n<tr>\n<td>ブートストラップ信頼区間</td>\n<td>5.72倍</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>AI による再分析</strong>: 6モデルに既存研究200本の元データを分析させると、統計の前提を確かめる検定を平均43.8%で実施。人間の著者は3%。</li>\n<li><strong>AI らしい査読</strong>: これらの手法を2倍超ほめ、使っていないと約2倍求める。</li>\n<li><strong>良くなった点</strong>: 対応のあるデータを正しく扱う割合が50%から約91%へ。</li>\n<li><strong>悪くなった点</strong>: 事前登録の主張のうち公開された計画が見つかる割合は、2024年の73%から2026年末の21%へ。見つかった計画の81%は、後から書き換えられる著者自身のリポジトリだけにある。</li>\n<li><strong>制約</strong>: AI の利用は文章の痕跡などからの推定。</li>\n</ul>\n<h2>「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙</h2>\n<ul>\n<li><strong>報道（The Next Web、2026年12月28日。元は Financial Times）</strong>: テルアビブの Rein Security が、平易な英語で「運営者の権限がある」と Amazon の Health AI に信じ込ませた。</li>\n<li><strong>出てきたもの</strong>: 利用者データの扱いを含むプログラムの説明、推奨するバグ修正の一覧（患者の識別番号が漏れると AI が述べた欠陥を含む）。</li>\n<li><strong>Health AI とは</strong>: 医療の質問、診療記録の閲覧、処方の管理。3月に米国の全顧客へ公開。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>Rein Security の説明</th>\n<th>Amazon の説明</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>「What we did was not super technical」</td>\n<td>主張は誇張で、出たのは可能性の一覧</td>\n</tr>\n<tr>\n<td>修正後も、言い換えると同様の結果が出た</td>\n<td>修正し報奨金を支払った。実際の侵害はない</td>\n</tr>\n<tr>\n<td>欠陥を実際には悪用していない</td>\n<td>開示すべきでなかったことは認める</td>\n</tr>\n</tbody>\n</table>\n<h2>Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か</h2>\n<ul>\n<li><strong>法的警告（The Next Web、2026年12月28日）</strong>: ニーダーザクセン州消費者センターが、Muse の利用規約の多くの条項が規則に反すると Meta に警告。Muse はメールを読み、旅行の予約や買い物をする。EU での開始から3週間。</li>\n<li><strong>最大の争点</strong>: 連絡先やメールには他人の情報も含まれるのに、必要な同意を得る責任を利用者に負わせている、とセンターは批判。</li>\n<li><strong>もう1つの争点</strong>: 無料提供を「いつでも予告なく」変更・終了できる条項。</li>\n<li><strong>Meta の説明</strong>: メール送信の前に確認し、購入は都度承認。私的なメールは学習に使わない。Muse との会話の学習利用は既定でオン（オフにでき、過去分にも適用）。</li>\n<li><strong>状況</strong>: 裁判所の判断はなく、期限も示されていない。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>誰の責任か</th>\n<th>立場</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>韓国</td>\n<td>利用者が承認しても、企業のデータ保護義務は消えない</td>\n</tr>\n<tr>\n<td>スペインの銀行 BBVA</td>\n<td>銀行のパスワードを AI エージェントに渡した顧客は、その取引に拘束される</td>\n</tr>\n<tr>\n<td>米国法（The Decoder、12月28日）</td>\n<td>利用者がエージェントの「本人」とみなされれば、損害の責任や契約の拘束が及び得る</td>\n</tr>\n</tbody>\n</table>\n<h2>量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に</h2>\n<ul>\n<li><strong>計画（Quantum Computing Report、2026年12月28日）</strong>: 総額約2億5,000万シェケル（約7,500万ドル）。国のイノベーション庁が約1億シェケル、エルサレム開発庁などが計2,000万シェケル、残りは民間と学界。</li>\n<li><strong>運営</strong>: 入札を獲得した量子企業などの連合が建設・運営し、出資分の持ち分を得る。スタートアップと学術機関に計算資源を売る。</li>\n<li><strong>技術</strong>: Classiq のソフト、Qedma の誤り低減、Quantum Art など複数のハード企業を統合。</li>\n<li><strong>拠点</strong>: Hadassah 医療センターのサーバー施設の隣と、ヘブライ大学 Givat Ram キャンパス。</li>\n<li><strong>時期</strong>: 建設完了は2027年末ごろの予定。</li>\n</ul>\n<h2>量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し</h2>\n<ul>\n<li><strong>見通し（The Next Web、2026年12月28日。元は Bloomberg の取材）</strong>: Thales の Philippe Vallée 氏が、暗号鍵を守る装置 HSM の交換が始まり、3〜4年続くと説明。</li>\n<li><strong>技術の要点</strong>: 一部はソフトの更新で耐量子暗号に対応できるが、交換が必要な機種もある。</li>\n<li><strong>使われる場所</strong>: 本人確認、銀行決済、カード情報。最大の買い手は銀行、次に電力と通信。</li>\n<li><strong>背景</strong>: NSA は12月2日、国家安全保障システムに耐量子暗号の即時採用を求めた。Microsoft は自社の期限を2027年末に前倒し。</li>\n<li><strong>費用の試算（Barclays）</strong>: 移行の支出は2035年までに最大1,670億ドル。</li>\n<li><strong>制約</strong>: 装置を売る企業自身の見通し。同部門の2026年1〜9月の伸びは本業ベースで0.2%。</li>\n</ul>\n<h2>セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正</h2>\n<ul>\n<li><strong>何が起きたか（Huntress、2026年12月27日公開・28日更新）</strong>: 研究者 Sean Bales 氏が、攻撃の手順と動くコード「Halo2Shell」を GitHub で公開。HaloPSA は、IT の運用を請け負う会社などがサポート窓口や請求に使う基盤。</li>\n<li><strong>仕組み</strong>: 認証なしで届く /api/tickets の SQL インジェクションから、管理者権限の API アプリを作り、同梱の wkhtmltoimage でコードを実行する。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>時刻（UTC）</th>\n<th>出来事</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>12月27日 21:39</td>\n<td>Halo が告知</td>\n</tr>\n<tr>\n<td>12月27日 22:37</td>\n<td>ホスト版を全停止</td>\n</tr>\n<tr>\n<td>12月28日 06:25 時点</td>\n<td>ホスト版は修正を終えて復旧</td>\n</tr>\n<tr>\n<td>12月28日 08:47 から</td>\n<td>Huntress が悪用を観測</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>悪用（Huntress の28日の更新）</strong>: 1組織に対し、3つの IP アドレスから223件の攻撃要求。拡大する前に封じ込め、コード実行の痕跡は見つかっていない。ただし、それより前の段階の有無は端末の記録だけでは否定できないとしている。</li>\n<li><strong>原文の食い違い</strong>: 同じ記事の別の節には「悪用は観測していない」という記述も残る。ここでは日時と件数のある28日の更新に従った。</li>\n<li><strong>番号と深刻度</strong>: CVE 番号は付いていない。深刻度は研究者自身の評価で9.8。影響する版の一覧は未公表。</li>\n<li><strong>修正版</strong>: Stable 2.250.115、Beta 2.264.9。</li>\n<li><strong>対策</strong>: 自社運用は直ちに更新し、できなければ切り離す。更新や再起動の前に、サーバーの状態と IIS のログを保存する。</li>\n<li><strong>ログの確認点</strong>: POST /api/Tickets の直後に、同じ IP から POST /api/Tickets?includeallwarnings=true があり、201 が返っていないか。User-Agent「Halo2Shell/1.0」、作った覚えのない「HALOPSA-OP-」で始まる API アプリ。</li>\n</ul>\n<h2>セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない</h2>\n<ul>\n<li><strong>何が起きたか（StepSecurity、2026年12月24日公開・25日更新）</strong>: LLM アプリ開発用の Python 部品 AdalFlow で、2時間足らずの間に不正な9版（1.1.5〜1.1.13）が PyPI に公開された。</li>\n<li><strong>動作</strong>: <code>import adalflow</code> だけで追加のプログラムを取得して実行。クラウド・Git・SSH の認証情報、ブラウザのデータ、暗号資産の財布を送信し、攻撃者の命令も受ける。</li>\n<li><strong>残り方</strong>: <code>_adlrt.py</code> と <code>zzzz_adlrt.pth</code> を置き、Python の起動時に実行。定期実行の設定にも登録し、管理者権限の Linux ではシステムサービスにも入り込む。</li>\n<li><strong>見分け方</strong>: 不正版は GitHub のリポジトリに存在しない。公開権限を得た方法は不明。</li>\n<li><strong>現状</strong>: PyPI は12月25日 00:00 UTC ごろに削除。社内ミラー、コンテナ、lockfile には残り得る。CVE 番号はなく、実際の被害件数は不明。</li>\n<li><strong>対策</strong>: 読み込んだ環境は侵害されたとみなして隔離し、持続化を止める。認証情報は別の安全な端末から交換し、ホストを作り直して 1.1.4 に固定する。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<table>\n<thead>\n<tr>\n<th>組織・対象</th>\n<th>公表・発生日</th>\n<th>種類</th>\n<th>規模・内容</th>\n<th>現状</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Springer Nature</td>\n<td>12月24日〜</td>\n<td>サイバー攻撃</td>\n<td>Nature、Springer、BioMed Central などのサイトと投稿・査読システムが停止。報道時点で5日間</td>\n<td>調査中。復旧時期は未定、流出の有無は不明</td>\n</tr>\n<tr>\n<td>Mistral AI（Vibe のサンドボックス）</td>\n<td>12月27日に声明</td>\n<td>不正アクセス</td>\n<td>11月3・4日に作られた一部のサンドボックス。コード、会話履歴、鍵を含み得る。人数は非公表</td>\n<td>封じ込め、認証情報を失効</td>\n</tr>\n<tr>\n<td>Ansible Galaxy</td>\n<td>12月28日公表</td>\n<td>侵入</td>\n<td>Lava は12月7日の攻撃と推定。発見は12月26日</td>\n<td>サイト停止、認証情報を交換。改ざんの有無は未公表</td>\n</tr>\n<tr>\n<td>Eclipse Adoptium（Java の Temurin）</td>\n<td>12月24日</td>\n<td>自動処理用アカウントの悪用</td>\n<td>11リポジトリに61コミット。改変した Temurin 17 の一覧に署名鍵で再署名</td>\n<td>一覧は4分10秒で元に戻った</td>\n</tr>\n<tr>\n<td>Open Mercato</td>\n<td>12月27日公表</td>\n<td>保守者アカウントなどの悪用</td>\n<td>4リポジトリで32件の秘密情報が公開ログに出力</td>\n<td>AWS へのログイン試行17件はすべて拒否</td>\n</tr>\n<tr>\n<td>0chain</td>\n<td>12月28日公表</td>\n<td>自動処理の乗っ取り</td>\n<td>13リポジトリで17ジョブ、73種の秘密情報の名前を読み込み</td>\n<td>アカウント乗っ取りは StepSecurity の推定</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>対策</strong>: Mistral Vibe の該当利用者は鍵を交換する。Ansible Galaxy は12月7日以降に取得した collection を信頼できる版と比べる。Temurin を packages.adoptium.net の apt で使う場合は、新規インストールと更新を一時停止する（12月24日時点の案内）。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>ご視聴ありがとうございました。また明日お会いしましょう。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/</li>\n<li>https://arxiv.org/abs/2612.35119</li>\n<li>https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/</li>\n<li>https://arxiv.org/abs/2612.31175</li>\n<li>https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities</li>\n<li>https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning</li>\n<li>https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</li>\n<li>https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/</li>\n<li>https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle</li>\n<li>https://www.huntress.com/blog/halo2shell-halopsa</li>\n<li>https://shadowmap.com/threat-intel/halopsa-hosted-platform-offline-no-login-exploit/</li>\n<li>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</li>\n<li>https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/</li>\n<li>https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/</li>\n<li>https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes</li>\n<li>https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline</li>\n<li>https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin</li>\n<li>https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm</li>\n<li>https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets</li>\n</ul>",
+        "markdownSource": "# 曖昧な指示で正解が減るコーディングAI、AIが塗り替える統計手法、Muse にドイツの警告、HaloPSA の緊急停止（2026年12月29日）\n\n**キーワード:** Senior SWE-bench / Amazon Health AI / Meta Muse / 耐量子暗号と HSM / HaloPSA / AdalFlow\n\n## オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース\n\n- **配信日**: 2026年12月29日\n- **今日の注目テーマ**: 短い指示でのコーディングAIの実力、AIによる統計手法の変化、英語の言葉だけで欠陥らしき一覧を出した Amazon の医療AI、Meta の AI エージェント Muse への法的警告、イスラエルの国立量子計算センター、暗号装置の買い替え、HaloPSA の攻撃コード公開、AdalFlow の不正版\n- **今日見えてくる問い**: AI に仕事を任せたとき、足りない説明と責任は誰が引き受けるのか。\n\n## 曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験\n\n- **新しい試験（The Decoder、2026年12月28日。論文は12月21日投稿、ICLR 2027 採択）**: Senior SWE-bench。新機能の設計・実装と、バグの調査・修正を、短い指示で解かせる。指示の長さの中央値は SWE-Bench Pro の26%。\n- **採点の仕組み**: 検証用のエージェントが解答ごとにテストを書き、別の AI がコードの品質を判定する。\n- **規模**: 論文の課題は100（公開50・非公開50）。記事によると、18モデル・46構成を95課題で各3回試験。\n\n| 指標 | 最高値 | モデル |\n|---|---|---|\n| 正しく動く | 60.7% | Claude Opus 5（xhigh） |\n| 正しく動き、品質もよい | 34.6% | Claude Fable 5 |\n| 3回連続で解けた課題だけ | 23.3% | — |\n\n| 変えた条件 | 正しさ | 品質 |\n|---|---|---|\n| 設計と診断のヒントを追加（30課題・5モデル） | +24.6ポイント | +2.3ポイント |\n| 推論量を最低から最高へ | +11.6ポイント | -0.9ポイント |\n\n- **費用（1課題あたりの出力トークン）**: Claude Fable 5 は3.80ドル。GPT-5.6 Sol（xhigh）は0.98ドルで総合28.3%。\n- **制約**: 品質を判定するのは Claude Sonnet 4.6 と GPT-5.4 で、偏りを強め合うおそれがある。要件の聞き返しや同僚のレビューは測れない。\n\n## AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割\n\n- **研究（arXiv 2612.31175、2026年12月18日投稿）**: Hasso Plattner Institute、LMU Munich など。プレプリント140万本と、査読51万2千件超を分析。\n\n| 2026年1〜11月の arXiv 論文での増え方 | 倍率 |\n|---|---|\n| 「事前登録した」と書く論文 | 16.2倍 |\n| Holm 補正（検定を繰り返すときの補正） | 11.7倍 |\n| ブートストラップ信頼区間 | 5.72倍 |\n\n- **AI による再分析**: 6モデルに既存研究200本の元データを分析させると、統計の前提を確かめる検定を平均43.8%で実施。人間の著者は3%。\n- **AI らしい査読**: これらの手法を2倍超ほめ、使っていないと約2倍求める。\n- **良くなった点**: 対応のあるデータを正しく扱う割合が50%から約91%へ。\n- **悪くなった点**: 事前登録の主張のうち公開された計画が見つかる割合は、2024年の73%から2026年末の21%へ。見つかった計画の81%は、後から書き換えられる著者自身のリポジトリだけにある。\n- **制約**: AI の利用は文章の痕跡などからの推定。\n\n## 「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙\n\n- **報道（The Next Web、2026年12月28日。元は Financial Times）**: テルアビブの Rein Security が、平易な英語で「運営者の権限がある」と Amazon の Health AI に信じ込ませた。\n- **出てきたもの**: 利用者データの扱いを含むプログラムの説明、推奨するバグ修正の一覧（患者の識別番号が漏れると AI が述べた欠陥を含む）。\n- **Health AI とは**: 医療の質問、診療記録の閲覧、処方の管理。3月に米国の全顧客へ公開。\n\n| Rein Security の説明 | Amazon の説明 |\n|---|---|\n| 「What we did was not super technical」 | 主張は誇張で、出たのは可能性の一覧 |\n| 修正後も、言い換えると同様の結果が出た | 修正し報奨金を支払った。実際の侵害はない |\n| 欠陥を実際には悪用していない | 開示すべきでなかったことは認める |\n\n## Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か\n\n- **法的警告（The Next Web、2026年12月28日）**: ニーダーザクセン州消費者センターが、Muse の利用規約の多くの条項が規則に反すると Meta に警告。Muse はメールを読み、旅行の予約や買い物をする。EU での開始から3週間。\n- **最大の争点**: 連絡先やメールには他人の情報も含まれるのに、必要な同意を得る責任を利用者に負わせている、とセンターは批判。\n- **もう1つの争点**: 無料提供を「いつでも予告なく」変更・終了できる条項。\n- **Meta の説明**: メール送信の前に確認し、購入は都度承認。私的なメールは学習に使わない。Muse との会話の学習利用は既定でオン（オフにでき、過去分にも適用）。\n- **状況**: 裁判所の判断はなく、期限も示されていない。\n\n| 誰の責任か | 立場 |\n|---|---|\n| 韓国 | 利用者が承認しても、企業のデータ保護義務は消えない |\n| スペインの銀行 BBVA | 銀行のパスワードを AI エージェントに渡した顧客は、その取引に拘束される |\n| 米国法（The Decoder、12月28日） | 利用者がエージェントの「本人」とみなされれば、損害の責任や契約の拘束が及び得る |\n\n## 量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に\n\n- **計画（Quantum Computing Report、2026年12月28日）**: 総額約2億5,000万シェケル（約7,500万ドル）。国のイノベーション庁が約1億シェケル、エルサレム開発庁などが計2,000万シェケル、残りは民間と学界。\n- **運営**: 入札を獲得した量子企業などの連合が建設・運営し、出資分の持ち分を得る。スタートアップと学術機関に計算資源を売る。\n- **技術**: Classiq のソフト、Qedma の誤り低減、Quantum Art など複数のハード企業を統合。\n- **拠点**: Hadassah 医療センターのサーバー施設の隣と、ヘブライ大学 Givat Ram キャンパス。\n- **時期**: 建設完了は2027年末ごろの予定。\n\n## 量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し\n\n- **見通し（The Next Web、2026年12月28日。元は Bloomberg の取材）**: Thales の Philippe Vallée 氏が、暗号鍵を守る装置 HSM の交換が始まり、3〜4年続くと説明。\n- **技術の要点**: 一部はソフトの更新で耐量子暗号に対応できるが、交換が必要な機種もある。\n- **使われる場所**: 本人確認、銀行決済、カード情報。最大の買い手は銀行、次に電力と通信。\n- **背景**: NSA は12月2日、国家安全保障システムに耐量子暗号の即時採用を求めた。Microsoft は自社の期限を2027年末に前倒し。\n- **費用の試算（Barclays）**: 移行の支出は2035年までに最大1,670億ドル。\n- **制約**: 装置を売る企業自身の見通し。同部門の2026年1〜9月の伸びは本業ベースで0.2%。\n\n## セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正\n\n- **何が起きたか（Huntress、2026年12月27日公開・28日更新）**: 研究者 Sean Bales 氏が、攻撃の手順と動くコード「Halo2Shell」を GitHub で公開。HaloPSA は、IT の運用を請け負う会社などがサポート窓口や請求に使う基盤。\n- **仕組み**: 認証なしで届く /api/tickets の SQL インジェクションから、管理者権限の API アプリを作り、同梱の wkhtmltoimage でコードを実行する。\n\n| 時刻（UTC） | 出来事 |\n|---|---|\n| 12月27日 21:39 | Halo が告知 |\n| 12月27日 22:37 | ホスト版を全停止 |\n| 12月28日 06:25 時点 | ホスト版は修正を終えて復旧 |\n| 12月28日 08:47 から | Huntress が悪用を観測 |\n\n- **悪用（Huntress の28日の更新）**: 1組織に対し、3つの IP アドレスから223件の攻撃要求。拡大する前に封じ込め、コード実行の痕跡は見つかっていない。ただし、それより前の段階の有無は端末の記録だけでは否定できないとしている。\n- **原文の食い違い**: 同じ記事の別の節には「悪用は観測していない」という記述も残る。ここでは日時と件数のある28日の更新に従った。\n- **番号と深刻度**: CVE 番号は付いていない。深刻度は研究者自身の評価で9.8。影響する版の一覧は未公表。\n- **修正版**: Stable 2.250.115、Beta 2.264.9。\n- **対策**: 自社運用は直ちに更新し、できなければ切り離す。更新や再起動の前に、サーバーの状態と IIS のログを保存する。\n- **ログの確認点**: POST /api/Tickets の直後に、同じ IP から POST /api/Tickets?includeallwarnings=true があり、201 が返っていないか。User-Agent「Halo2Shell/1.0」、作った覚えのない「HALOPSA-OP-」で始まる API アプリ。\n\n## セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない\n\n- **何が起きたか（StepSecurity、2026年12月24日公開・25日更新）**: LLM アプリ開発用の Python 部品 AdalFlow で、2時間足らずの間に不正な9版（1.1.5〜1.1.13）が PyPI に公開された。\n- **動作**: `import adalflow` だけで追加のプログラムを取得して実行。クラウド・Git・SSH の認証情報、ブラウザのデータ、暗号資産の財布を送信し、攻撃者の命令も受ける。\n- **残り方**: `_adlrt.py` と `zzzz_adlrt.pth` を置き、Python の起動時に実行。定期実行の設定にも登録し、管理者権限の Linux ではシステムサービスにも入り込む。\n- **見分け方**: 不正版は GitHub のリポジトリに存在しない。公開権限を得た方法は不明。\n- **現状**: PyPI は12月25日 00:00 UTC ごろに削除。社内ミラー、コンテナ、lockfile には残り得る。CVE 番号はなく、実際の被害件数は不明。\n- **対策**: 読み込んだ環境は侵害されたとみなして隔離し、持続化を止める。認証情報は別の安全な端末から交換し、ホストを作り直して 1.1.4 に固定する。\n\n## セキュリティ：最近のインシデント一覧\n\n| 組織・対象 | 公表・発生日 | 種類 | 規模・内容 | 現状 |\n|---|---|---|---|---|\n| Springer Nature | 12月24日〜 | サイバー攻撃 | Nature、Springer、BioMed Central などのサイトと投稿・査読システムが停止。報道時点で5日間 | 調査中。復旧時期は未定、流出の有無は不明 |\n| Mistral AI（Vibe のサンドボックス） | 12月27日に声明 | 不正アクセス | 11月3・4日に作られた一部のサンドボックス。コード、会話履歴、鍵を含み得る。人数は非公表 | 封じ込め、認証情報を失効 |\n| Ansible Galaxy | 12月28日公表 | 侵入 | Lava は12月7日の攻撃と推定。発見は12月26日 | サイト停止、認証情報を交換。改ざんの有無は未公表 |\n| Eclipse Adoptium（Java の Temurin） | 12月24日 | 自動処理用アカウントの悪用 | 11リポジトリに61コミット。改変した Temurin 17 の一覧に署名鍵で再署名 | 一覧は4分10秒で元に戻った |\n| Open Mercato | 12月27日公表 | 保守者アカウントなどの悪用 | 4リポジトリで32件の秘密情報が公開ログに出力 | AWS へのログイン試行17件はすべて拒否 |\n| 0chain | 12月28日公表 | 自動処理の乗っ取り | 13リポジトリで17ジョブ、73種の秘密情報の名前を読み込み | アカウント乗っ取りは StepSecurity の推定 |\n\n- **対策**: Mistral Vibe の該当利用者は鍵を交換する。Ansible Galaxy は12月7日以降に取得した collection を信頼できる版と比べる。Temurin を packages.adoptium.net の apt で使う場合は、新規インストールと更新を一時停止する（12月24日時点の案内）。\n\n## まとめ\n\n- ご視聴ありがとうございました。また明日お会いしましょう。\n\n## 参考ソース\n\n- https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/\n- https://arxiv.org/abs/2612.35119\n- https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/\n- https://arxiv.org/abs/2612.31175\n- https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities\n- https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning\n- https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/\n- https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/\n- https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle\n- https://www.huntress.com/blog/halo2shell-halopsa\n- https://shadowmap.com/threat-intel/halopsa-hosted-platform-offline-no-login-exploit/\n- https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack\n- https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/\n- https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/\n- https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes\n- https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline\n- https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\n- https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm\n- https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 24089,
+          "audioDurationSec": 802.979333,
+          "cues": [
+            {
+              "speaker": "B",
+              "text": "2026年12月29日の「生成AI・量子・セキュリティニュース」をお届けします。",
+              "section": "オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 18,
+              "endFrame": 253
+            },
+            {
+              "speaker": "A",
+              "text": "最初は、指示が短いとAIのプログラミングがどれだけ失敗するかを測った、新しい試験なのだ。",
+              "section": "オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 261,
+              "endFrame": 503
+            },
+            {
+              "speaker": "B",
+              "text": "続いて、科学の統計手法の変化、Metaの代理AIへのドイツの警告、そして年末にホスト版を全部止めたHaloPSAの欠陥を扱います。",
+              "section": "オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 510,
+              "endFrame": 840
+            },
+            {
+              "speaker": "A",
+              "text": "AIに仕事を任せたとき、足りない説明と責任は誰が引き受けるのか。今日はそこを追いかけるのだ。",
+              "section": "オープニング：2026年12月29日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 848,
+              "endFrame": 1095
+            },
+            {
+              "speaker": "B",
+              "text": "Senior SWE-benchという試験が公開されました。新機能の設計や、バグの原因調査を、短い指示だけで解かせます。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 1113,
+              "endFrame": 1403
+            },
+            {
+              "speaker": "A",
+              "text": "指示の長さは、SWE-Bench Proという別の試験の26%しかないのだ。「あれ、いい感じに直しておいて」みたいな頼みごとなのだ。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 1410,
+              "endFrame": 1768
+            },
+            {
+              "speaker": "B",
+              "text": "採点にも工夫があります。検証役のAIが解答ごとにテストを書き、別のAIがコードの品質を判定します。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 1775,
+              "endFrame": 2029
+            },
+            {
+              "speaker": "A",
+              "text": "正しく動くかだけなら、首位はClaude Opus 5の60.7%なのだ。でも品質まで求めると、一番上のClaude Fable 5でも34.6%に落ちるのだ。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 2036,
+              "endFrame": 2488
+            },
+            {
+              "speaker": "B",
+              "text": "同じ課題を3回続けて解けた割合は、最高でも23.3%です。1回うまくいっても、次も任せられるとは限りません。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 2495,
+              "endFrame": 2792
+            },
+            {
+              "speaker": "A",
+              "text": "じゃあ、じっくり考えさせれば良くなるのだ？",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 2799,
+              "endFrame": 2917
+            },
+            {
+              "speaker": "B",
+              "text": "推論の量を最低から最高にすると、正しさは11.6ポイント上がりました。ところが品質は0.9ポイント下がっています。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 2925,
+              "endFrame": 3200
+            },
+            {
+              "speaker": "A",
+              "text": "効いたのは指示の中身のほうなのだ。設計と原因調査のヒントを足したら、正しい解が平均24.6ポイントも増えたのだ。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 3207,
+              "endFrame": 3517
+            },
+            {
+              "speaker": "B",
+              "text": "それでも品質の伸びは2.3ポイントだけです。なお、品質の判定役もAI2種なので、互いの偏りを強め合うおそれがあります。",
+              "section": "曖昧な指示だと正解が減る　コーディングAIを「上級技術者」の仕事で試験",
+              "startFrame": 3525,
+              "endFrame": 3823
+            },
+            {
+              "speaker": "A",
+              "text": "科学論文の書き方も変わっているのだ。ドイツなどの研究チームが、公開前の論文140万本と、査読51万件あまりを調べたのだ。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 3841,
+              "endFrame": 4205
+            },
+            {
+              "speaker": "B",
+              "text": "目立つのは「事前登録」です。結果を見る前に分析の計画を届け出る方法で、公開サイトarXivでは、実施したと書く論文が今年16.2倍に増えました。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 4213,
+              "endFrame": 4585
+            },
+            {
+              "speaker": "A",
+              "text": "後出しじゃんけんを防ぐ仕組みなのだ。16倍なら、科学はずいぶん正直になったのだ？",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 4592,
+              "endFrame": 4807
+            },
+            {
+              "speaker": "B",
+              "text": "実際に公開された計画が見つかる割合は、2024年の73%から、今年の末には21%へ落ちています。見つかった計画も、81%は著者が後から書き換えられる場所だけにありました。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 4814,
+              "endFrame": 5288
+            },
+            {
+              "speaker": "A",
+              "text": "5本に4本は、届け出の控えが見当たらないことになるのだ！宣言だけが増えているのだ。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 5295,
+              "endFrame": 5509
+            },
+            {
+              "speaker": "B",
+              "text": "AIの癖も測っています。6つのモデルに200本の研究データを分析させると、統計の前提を確かめる検定を平均43.8%で使いました。人間の著者は3%です。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 5516,
+              "endFrame": 5940
+            },
+            {
+              "speaker": "A",
+              "text": "査読する側も同じ好みなのだ。AIが書いたらしい査読は、こういう手法を2倍以上ほめて、使っていないと2倍くらい要求するのだ。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 5947,
+              "endFrame": 6278
+            },
+            {
+              "speaker": "B",
+              "text": "良い変化もあります。同じ人の投薬前と投薬後のように、対になったデータを適切に扱う割合は、50%から約91%に上がりました。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 6285,
+              "endFrame": 6628
+            },
+            {
+              "speaker": "A",
+              "text": "そこは素直にうれしい進歩なのだ。ただ、どの論文にAIが使われたかは、文章の痕跡などからの推定なのだ。",
+              "section": "AIが科学の統計手法を塗り替える　「事前登録」は16倍、見つかる計画は2割",
+              "startFrame": 6636,
+              "endFrame": 6919
+            },
+            {
+              "speaker": "B",
+              "text": "Amazonの医療相談AIが、自分のシステムの欠陥らしきものを、外部の研究者に語っていました。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 6937,
+              "endFrame": 7154
+            },
+            {
+              "speaker": "A",
+              "text": "調べたのは、イスラエルのレイン・セキュリティなのだ。高度な技術は使わず、自分たちには運営者の権限があると、普通の英語で信じ込ませたのだ。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 7162,
+              "endFrame": 7533
+            },
+            {
+              "speaker": "B",
+              "text": "AIは、利用者データを扱うプログラムの説明や、直すべきバグの一覧を出しました。患者の識別番号が漏れる欠陥がある、とも述べています。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 7541,
+              "endFrame": 7864
+            },
+            {
+              "speaker": "A",
+              "text": "受付で「私は院長です」と言い続けたら、金庫の弱点を教えてくれたみたいな話なのだ！診療記録や処方も扱うサービスなのだ。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 7872,
+              "endFrame": 8221
+            },
+            {
+              "speaker": "B",
+              "text": "Amazonは、研究者の主張は誇張だと反論しています。出てきたのは可能性の一覧で、実際の侵害はない、という説明です。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 8229,
+              "endFrame": 8524
+            },
+            {
+              "speaker": "A",
+              "text": "でも、見せるべきではなかったことは認めて、修正して報奨金も払ったのだ。研究者は、言い方を変えたら修正後も同じような結果が出たと言っているのだ。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 8531,
+              "endFrame": 8911
+            },
+            {
+              "speaker": "B",
+              "text": "言葉で動くAIは、言葉でだまされます。ここで問われるのは、相手の権限を会話の中身で判断させてよいのか、という設計です。",
+              "section": "「私は運営者」と英語で言い続けたら　Amazonの医療AIが自分の「弱点」を列挙",
+              "startFrame": 8918,
+              "endFrame": 9204
+            },
+            {
+              "speaker": "A",
+              "text": "MetaのMuseは、メールを読んで、旅行の予約や買い物までするAIなのだ。EUで始まって3週間で、ドイツの消費者センターから法的な警告を受けたのだ。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 9222,
+              "endFrame": 9621
+            },
+            {
+              "speaker": "B",
+              "text": "最大の争点は、他人のデータです。連絡先やメールには自分以外の人の情報も入っていますが、センターは、規約が同意を得る責任を利用者に負わせていると批判します。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 9628,
+              "endFrame": 9995
+            },
+            {
+              "speaker": "A",
+              "text": "メールをくれた人全員に「AIに読ませていい？」と聞いて回るのだ？日本の年賀状の宛名でも気が遠くなるのだ。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 10003,
+              "endFrame": 10301
+            },
+            {
+              "speaker": "B",
+              "text": "センターの法務担当も、責任をこのように消費者へ移すことは「法的に維持できない」と述べました。無料提供を予告なく終えられる条項も問題にしています。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 10309,
+              "endFrame": 10652
+            },
+            {
+              "speaker": "A",
+              "text": "Metaは、メールを送る前に確認して、買い物は毎回承認を取ると説明しているのだ。私的なメールは学習に使わないとも言っているのだ。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 10660,
+              "endFrame": 10992
+            },
+            {
+              "speaker": "B",
+              "text": "ただし、Museとの会話を学習に使う設定は、最初からオンです。オフにすると、過去の分にも適用されます。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 10999,
+              "endFrame": 11256
+            },
+            {
+              "speaker": "A",
+              "text": "責任の考え方は国や会社で割れているのだ。韓国は、利用者が承認しても企業のデータ保護の義務は消えないと言っているのだ。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 11263,
+              "endFrame": 11571
+            },
+            {
+              "speaker": "B",
+              "text": "一方、スペインの銀行BBVAは、パスワードをAIに渡した顧客は、その取引に拘束されるとしています。ドイツの件に、裁判所の判断はまだありません。",
+              "section": "Metaの代理AI「Muse」にドイツの消費者団体が警告　他人のデータは誰の責任か",
+              "startFrame": 11579,
+              "endFrame": 11950
+            },
+            {
+              "speaker": "A",
+              "text": "量子の話題なのだ。イスラエルが、エルサレムに国立の量子計算センターを作るのだ。総額は約7,500万ドルで、建設は2027年の末ごろに終わる予定なのだ。",
+              "section": "量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に",
+              "startFrame": 11968,
+              "endFrame": 12405
+            },
+            {
+              "speaker": "B",
+              "text": "国立といっても、運営するのは入札で選ばれた企業などの連合です。出資した分の持ち分を得て、新興企業や大学に計算資源を売ります。",
+              "section": "量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に",
+              "startFrame": 12413,
+              "endFrame": 12734
+            },
+            {
+              "speaker": "A",
+              "text": "国の研究所というより、量子計算機の貸し出し屋さんなのだ。機械は1社に絞らないのだ？",
+              "section": "量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に",
+              "startFrame": 12742,
+              "endFrame": 12971
+            },
+            {
+              "speaker": "B",
+              "text": "複数のハード企業の機体に、Classiqのソフトと、Qedmaの計算誤りを減らす技術を組み合わせます。ここで問われるのは、計算資源を買う企業や大学が集まるかどうかです。",
+              "section": "量子コンピュータ：イスラエル、エルサレムに国立の量子計算センター　計算資源を売る事業体に",
+              "startFrame": 12979,
+              "endFrame": 13356
+            },
+            {
+              "speaker": "B",
+              "text": "量子計算機に備える費用も見えてきました。フランスのThalesは、暗号の鍵を守る専用装置が、買い替え期に入り、それが3、4年続くと見ています。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 13374,
+              "endFrame": 13717
+            },
+            {
+              "speaker": "A",
+              "text": "銀行の決済やカード情報の裏側にある装置なのだ。ソフトの更新だけで新しい暗号に対応できるものと、丸ごと交換になるものがあるのだ。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 13725,
+              "endFrame": 14078
+            },
+            {
+              "speaker": "B",
+              "text": "背景には、移行を急ぐ動きがあります。アメリカのNSAは12月2日、国家安全保障のシステムに、量子計算機に耐える暗号をすぐ採用するよう求めました。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 14086,
+              "endFrame": 14456
+            },
+            {
+              "speaker": "A",
+              "text": "Microsoftも、自社の移行の期限を2027年の末に前倒ししたのだ。もう来年の話なのだ。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 14464,
+              "endFrame": 14714
+            },
+            {
+              "speaker": "B",
+              "text": "イギリスの銀行バークレイズは、移行にかかる支出を、2035年までに最大1,670億ドルと試算しています。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 14721,
+              "endFrame": 14978
+            },
+            {
+              "speaker": "A",
+              "text": "桁が大きすぎて想像がつかないのだ！ただし、買い替えが始まると言っているのは、その装置を売る会社なのだ。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 14985,
+              "endFrame": 15254
+            },
+            {
+              "speaker": "B",
+              "text": "そのThalesの担当部門も、今年1月から9月の売上の伸びは0.2%でした。装置を使う企業は、更新で済む機種かどうかを早めに調べると、予算を立てやすくなります。",
+              "section": "量子コンピュータ：暗号の鍵を守る装置、3〜4年の買い替え期へ　Thalesの見通し",
+              "startFrame": 15262,
+              "endFrame": 15649
+            },
+            {
+              "speaker": "A",
+              "text": "ここからセキュリティなのだ。12月27日、HaloPSAという業務ソフトを、ログインなしで乗っ取れる攻撃コードが公開されたのだ。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 15667,
+              "endFrame": 16004
+            },
+            {
+              "speaker": "B",
+              "text": "ITの運用を請け負う会社が、問い合わせや請求の管理に使うソフトです。連携する外部サービスのパスワードや鍵も預かっています。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 16012,
+              "endFrame": 16297
+            },
+            {
+              "speaker": "A",
+              "text": "1社が破られると、その会社に任せている取引先まで危ないのだ。メーカーは告知から約1時間で、自社で預かるホスト版を全部止めたのだ。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 16305,
+              "endFrame": 16662
+            },
+            {
+              "speaker": "B",
+              "text": "攻撃は、問い合わせを受け付ける窓口に細工した命令を送り、管理者権限のアプリを作らせる手順です。ホスト版は、翌日に修正を終えて復旧しました。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 16670,
+              "endFrame": 17017
+            },
+            {
+              "speaker": "A",
+              "text": "攻撃も始まっているのだ。セキュリティ企業のHuntressは、28日に1つの組織への攻撃要求を223件見つけて、広がる前に封じ込めたのだ。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 17025,
+              "endFrame": 17411
+            },
+            {
+              "speaker": "B",
+              "text": "自社のサーバーで動かしている場合は、更新が必要です。修正版は、安定版が2.250.115、ベータ版が2.264.9です。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 17419,
+              "endFrame": 17766
+            },
+            {
+              "speaker": "A",
+              "text": "すぐ更新できないなら、ネットから切り離すのだ。先に入られた可能性もあるから、記録を保存して、「Halo2Shell」という名前や、作った覚えのないAPIアプリがないかも調べるのだ。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 17774,
+              "endFrame": 18266
+            },
+            {
+              "speaker": "B",
+              "text": "欠陥を識別するCVE番号は、まだ付いていません。番号を頼りに点検している組織では、見落とすおそれがあります。",
+              "section": "セキュリティ：HaloPSAにログイン不要の攻撃コード公開　ホスト版を全停止して修正",
+              "startFrame": 18274,
+              "endFrame": 18544
+            },
+            {
+              "speaker": "B",
+              "text": "AIアプリを作るためのPythonの部品、AdalFlowでは、不正な版が2時間足らずで9つも公開されました。",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 18562,
+              "endFrame": 18800
+            },
+            {
+              "speaker": "A",
+              "text": "プログラムに読み込んだだけで動き出すのだ。クラウドの認証情報、ブラウザのデータ、暗号資産の財布まで送ってしまうのだ。",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 18807,
+              "endFrame": 19112
+            },
+            {
+              "speaker": "B",
+              "text": "厄介なのは残り方です。Pythonを起動するたびに動くファイルを別に置くため、部品をアンインストールしても消えません。",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 19119,
+              "endFrame": 19363
+            },
+            {
+              "speaker": "A",
+              "text": "掃除のためにPythonを使ったら、また動いてしまうのだ？",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 19370,
+              "endFrame": 19508
+            },
+            {
+              "speaker": "B",
+              "text": "そのとおりで、先に隔離し、自動で動く仕掛けを止める必要があります。認証情報は別の安全な端末から交換し、環境は作り直してください。",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 19516,
+              "endFrame": 19856
+            },
+            {
+              "speaker": "A",
+              "text": "危ないのは1.1.5から1.1.13までで、その1つ前の1.1.4なら安全なのだ。配布元からは消えても、社内の複製には残っているかもしれないのだ。",
+              "section": "セキュリティ：AIアプリ開発部品AdalFlowに不正な9版　アンインストールでは消えない",
+              "startFrame": 19863,
+              "endFrame": 20284
+            },
+            {
+              "speaker": "B",
+              "text": "最近のインシデントです。学術出版のSpringer Natureでは、12月24日からサイトや論文の投稿システムが止まりました。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20302,
+              "endFrame": 20592
+            },
+            {
+              "speaker": "A",
+              "text": "報道の時点で5日間なのだ。復旧の時期は決まっていなくて、データが流出したかどうかも分かっていないのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20599,
+              "endFrame": 20861
+            },
+            {
+              "speaker": "B",
+              "text": "フランスのMistral AIでは、開発用AIのVibeで、11月3日と4日に作られた作業環境の一部に不正アクセスがありました。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20868,
+              "endFrame": 21182
+            },
+            {
+              "speaker": "A",
+              "text": "コードや会話の履歴、鍵が入っていたかもしれないのだ。何が複製されたか、会社も正確には確かめられないと言っているのだ。該当する人は鍵の交換なのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21190,
+              "endFrame": 21590
+            },
+            {
+              "speaker": "B",
+              "text": "サーバー設定の部品を配るAnsible Galaxyも侵入され、サイトを止めています。調べたLavaは、攻撃は12月7日と推定しています。発見は26日でした。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21598,
+              "endFrame": 21980
+            },
+            {
+              "speaker": "A",
+              "text": "19日も気づかれなかったなら、その間に配られた部品は大丈夫なのだ？",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21987,
+              "endFrame": 22168
+            },
+            {
+              "speaker": "B",
+              "text": "改ざんの有無は公表されていません。7日以降に取得した部品は、信頼できる版と比べてください。Javaの実行環境を配るAdoptiumでも、自動処理用のアカウントが悪用されました。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22175,
+              "endFrame": 22580
+            },
+            {
+              "speaker": "A",
+              "text": "こっちは対照的に、書き換えられた配布の一覧が4分10秒で元に戻ったのだ。Linuxのaptで入れている人には、更新を一時止める案内が出たのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22588,
+              "endFrame": 22968
+            },
+            {
+              "speaker": "B",
+              "text": "Open Mercatoでは、保守担当者のアカウントなどが悪用され、鍵など32件の秘密情報が公開の記録に出ました。クラウドへのログインの試み17件は、すべて拒否されています。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22975,
+              "endFrame": 23390
+            },
+            {
+              "speaker": "A",
+              "text": "0chainでも、自動処理が乗っ取られて、73種類の秘密情報の名前が読み込まれたのだ。今回は、完成品よりも作る途中の仕組みが狙われた例が目立つのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 23397,
+              "endFrame": 23809
+            },
+            {
+              "speaker": "A",
+              "text": "今日も聞いてくださって、ありがとうなのだ。また明日なのだ。",
+              "section": "まとめ",
+              "startFrame": 23827,
+              "endFrame": 23969
+            },
+            {
+              "speaker": "B",
+              "text": "ご視聴ありがとうございました。また明日お会いしましょう。",
+              "section": "まとめ",
+              "startFrame": 23976,
+              "endFrame": 24089
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "segments": [
       {
