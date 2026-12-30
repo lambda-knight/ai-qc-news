@@ -1,5 +1,546 @@
 [
   {
+    "date": "2026-12-31",
+    "segments": [
+      {
+        "mode": "ai",
+        "label": "生成AIニュース",
+        "iaId": "news-pickup-2026-12-31-ai",
+        "title": "【速報】GrokはClaudeの回答で訓練？マスク氏は反論／中国初の包括的AI法案 ほか 2026/12/31",
+        "audioUrl": "https://archive.org/download/news-pickup-2026-12-31-ai/ai_yukkuri.m4a",
+        "markdown": "<h1>Grok の訓練に Claude の回答か、Opus 5.6 の30日保存、中国の包括的AI法案、iPhone を狙う P7（2026年12月31日）</h1>\n<p><strong>キーワード:</strong> Grok / 蒸留 / Claude Opus 5.6 / 中国AI法案 / 量子鍵配送 / P7 / glibc</p>\n<h2>オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li><strong>配信日</strong>: 2026年12月31日</li>\n<li><strong>今日の注目テーマ</strong>: Grok の訓練に Claude の回答が使われたとの報道、「データを残さない」契約の例外、中国の AI 法案、AI からの電話を切ってよいとした韓国、衛星を使う量子鍵配送、インドの108量子ビット機、iPhone を狙う P7、glibc の欠陥</li>\n<li><strong>今日見えてくる問い</strong>: AI に渡した言葉と、AI が返した言葉は、誰がどこまで使ってよいのか。</li>\n</ul>\n<h2>Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論</h2>\n<ul>\n<li><strong>報道（New York Times。The Decoder と Yahoo Finance が紹介）</strong>: SpaceX の現・元社員12人超と社内メモを取材。Grok と Claude の回答を1年以上比べ、時に Claude の回答を訓練データに使ったとする。Anthropic の規約は禁じている。</li>\n<li><strong>規模</strong>: 複雑なコーディング例100万件の収集を狙い、10万件で停止したと報道。止まった訓練計画には数百人が関わっていた（The Decoder）。</li>\n<li><strong>抜け道</strong>: Anthropic が利用を遮断した後は、個人アカウントや第三者サービスを経由したと報道。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>争点</th>\n<th>報道</th>\n<th>マスク氏</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>訓練への影響</td>\n<td>Claude の回答を訓練に使用</td>\n<td>\"Some microscopic number of Anthropic coding examples is irrelevant.\"（約130兆トークンで訓練）</td>\n</tr>\n<tr>\n<td>11月に利用を止めたのは誰か（説明が食い違う）</td>\n<td>Anthropic 幹部の抗議を受け、SpaceX が遮断（The Decoder）</td>\n<td>\"they did not cut us off, I cut them off\"</td>\n</tr>\n<tr>\n<td>報道全体</td>\n<td>—</td>\n<td>\"half-truths and outright lies\"</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>その後</strong>: Tesla の社員と一部の SpaceX 技術者は利用を再開、Grok の訓練班は遮断が続く。Anthropic は SpaceX の利用を監査する権利を得たと報道。Anthropic はコメントを控えた。</li>\n<li><strong>取引関係</strong>: Anthropic は計算資源の代金として SpaceX に月30億ドルを払う見込み。</li>\n<li><strong>技術（蒸留）</strong>: 他社モデルの出力で自社モデルを訓練する手法。Anthropic は推論の中身の抽出を90〜99%減らしたと説明。OpenAI の社内試験では、保護された推論の抽出成功率が GPT-6 Astra で54.0%、GPT-6.2 Astra で0.2%。</li>\n</ul>\n<h2>Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に</h2>\n<ul>\n<li><strong>報道（The Decoder、2026年12月30日）</strong>: Anthropic は、入力と出力を30日保存する既定を Claude Opus 5.6 に広げた。Fable と Mythos は以前から対象。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>対象</th>\n<th>対象外</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>データを残さない契約（ZDR）の法人</td>\n<td>一般向けの Claude アプリ</td>\n</tr>\n<tr>\n<td>API、Claude Code、AWS Bedrock、Google Cloud、Microsoft Foundry</td>\n<td>Opus 5.5</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>理由（Anthropic の説明）</strong>: best-of-N 脱獄などの攻撃は \"only become visible across multiple requests\"。</li>\n<li><strong>閲覧と削除</strong>: 自動検知が脅威の可能性を示すと、権限のある少数の社員がログを確認する。30日後に削除。警告や法的義務があれば延長。学習には使わないと説明。</li>\n<li><strong>例外と代替</strong>: 社内利用や、利用者の直接入力を受けないアプリは例外の対象になり得る。Opus 5.5 への切り替え、ベータ版の Enterprise Frontier Safeguards もある。</li>\n<li><strong>批判（The Decoder）</strong>: 有料の顧客には Opus 5.6 を AI の事前学習や関連研究に使うことを制限し、自社の作業には同じ制限を課していないとして、法人顧客から批判がある。</li>\n</ul>\n<h2>中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない</h2>\n<ul>\n<li><strong>審議（innovaTopia、新華社などを引用）</strong>: 全国人民代表大会常務委員会が2026年12月28日に初審議を開始。会期は31日まで。国務院が提出した全6章81条の草案。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>柱</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>管理</td>\n<td>等級と類型に分けた管理</td>\n</tr>\n<tr>\n<td>重要なAI（关键人工智能）</td>\n<td>特別の規定。該当するAIの定義は公表された説明にない</td>\n</tr>\n<tr>\n<td>責任</td>\n<td>安全確保の義務を果たさない場合などの法的責任</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>既存の規則</strong>: 生成AIサービスの暫定弁法（2023年8月15日施行）、AI生成物の表示弁法（2025年9月1日施行）。草案はより広い範囲を扱う。</li>\n<li><strong>手続</strong>: 成立ではない。一般に3回の審議を経て採決する。</li>\n<li><strong>未公表</strong>: 条文の全文、罰則の具体的な内容、外国の事業者を含むか。</li>\n<li><strong>日本との比較</strong>: 日本のAI法（2025年6月公布）に罰則規定はない。2026年11月、内閣府の作業部会で、高性能AIの事業者に安全確保を義務づけ、命令違反に罰則を設ける素案が示された。</li>\n</ul>\n<h2>韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍</h2>\n<ul>\n<li><strong>指針（The Decoder、2026年12月30日）</strong>: AIエージェントからの電話が公的機関の窓口に押し寄せ、韓国政府が緊急の指針を出した。</li>\n<li><strong>背景</strong>: 利用者に代わって電話をかけるアプリ Pickle の週間利用者は、12月初めに約117万人。10月下旬の約50倍。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>場面</th>\n<th>対応</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>同じ用件の繰り返し、長時間の占有、侮辱、AIと名乗らない</td>\n<td>職員の判断で通話を終了できる。人事評価や満足度に影響させない</td>\n</tr>\n<tr>\n<td>本人確認が必要な用件</td>\n<td>本人が電話する</td>\n</tr>\n<tr>\n<td>命や身体の危険がある通報</td>\n<td>本人確認を待たず、即時に回す</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>事業者への求め</strong>: AIであることの明示と、悪用を防ぐフィルター。AIの電話を禁止はしない。</li>\n<li><strong>来年の課題</strong>: AIエージェントの法的地位と、行動の責任を誰が負うか。</li>\n</ul>\n<h2>量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約</h2>\n<ul>\n<li><strong>契約（The Quantum Insider、2026年12月30日）</strong>: 欧州委員会が、スペインの Thales Alenia Space が率いる企業連合に発注。小型衛星で42か月の実証。衛星通信網 IRIS² の一部。</li>\n<li><strong>選定</strong>: 8提案から選び、12月に契約確定。追加作業は最大約1,250万ユーロ。</li>\n<li><strong>仕組み</strong>: 光子で暗号の鍵を作る。途中で盗み見ようとすると、検出できる乱れが生じ得る。</li>\n<li><strong>衛星を使う理由</strong>: 光ファイバーは距離が延びると光子が失われる。宇宙なら損失を抑え、長い距離を結べる可能性がある。</li>\n<li><strong>制約</strong>: 技術を宇宙で検証する段階。</li>\n</ul>\n<h2>量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表</h2>\n<ul>\n<li><strong>発表（Quantum Computing Report、2026年12月29日）</strong>: Rigetti の超伝導型 Cepheus 級が、ベンガルールの C-DAC で受け入れを完了。インドで稼働する量子計算機で最大。</li>\n<li><strong>構成</strong>: 9量子ビットのチップを12枚並べる。</li>\n<li><strong>受注額</strong>: 840万ドル（2026年1月に受注）。</li>\n<li><strong>非公表</strong>: この拠点でのコヒーレンス時間、ゲート忠実度、読み出し誤り。</li>\n</ul>\n<h2>セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中</h2>\n<ul>\n<li><strong>報告（iVerify。TechRadar が2026年12月30日に報道）</strong>: 90を超える国・地域で数千台が感染。改ざんされたサイトや偽サイトを開くだけで感染する。</li>\n<li><strong>狙い</strong>: 保存したパスワード、暗号資産ウォレット、WeChat のメッセージ。</li>\n<li><strong>隠し方</strong>: Nike、Facebook、Telegram などのロゴ画像に、指令サーバーの一覧を埋め込む。画像を差し替えれば、全サーバーを変更できる。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>悪用キット</th>\n<th>狙う iOS</th>\n<th>防げる版</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Coruna</td>\n<td>13〜17</td>\n<td>2026年3月の更新で修正</td>\n</tr>\n<tr>\n<td>DarkSword</td>\n<td>18、26の可能性</td>\n<td>18.7.7 と 26.3 では動かない</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>感染が多い国</strong>: ベトナム、メキシコ、フィリピン、エジプト、ガーナ、スリランカ、フランス、ドイツ。</li>\n<li><strong>貸し出し</strong>: 2つの悪用キットは、複数の顧客に貸し出されている。</li>\n<li><strong>対策</strong>: iOS を最新に保つ。</li>\n<li><strong>制約</strong>: iVerify 1社の報告。</li>\n</ul>\n<h2>セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に</h2>\n<ul>\n<li><strong>欠陥（CVE-2026-136270、発見は Wakefield）</strong>: 基盤部品 glibc に1999年8月から存在（発見者は「26年間」と表現）。今回の攻撃は2020年の変更も利用する。端末に入れる一般利用者が、パスワードなしで管理者権限を得られる。</li>\n<li><strong>仕組み</strong>: 環境変数 OUTPUT_CHARSET で翻訳メッセージの文字コードを変えると、su などの管理者権限で動くプログラムが、隣のメモリまで読み進める。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>試験した環境</th>\n<th>1回あたりの成功率</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Debian 12（su）</td>\n<td>約2回に1回</td>\n</tr>\n<tr>\n<td>Ubuntu 24.04 / 26.04 デスクトップ（su）</td>\n<td>約170〜260回に1回</td>\n</tr>\n<tr>\n<td>RHEL 9 系の仮想マシン（umount）</td>\n<td>約1,500回に1回</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>条件</strong>: glibc 2.32 以降の変更を含む版（RHEL 8 と Debian 11 は変更を取り込み済み）で、翻訳ファイルが入っていること（RHEL 系では glibc 自身の翻訳は不要）。失敗しても再試行できる。</li>\n<li><strong>非該当</strong>: Alpine、翻訳を除いた多くのコンテナ。公式の postgres / postgis イメージは翻訳入り。</li>\n<li><strong>対策</strong>: 11月11日に報告、12月8日に修正公開。各ディストリビューションの更新で glibc を新しくする。</li>\n<li><strong>悪用</strong>: 実際の悪用があったかどうかは、発見者の記事に記載なし。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<table>\n<thead>\n<tr>\n<th>組織</th>\n<th>時期</th>\n<th>種類</th>\n<th>規模</th>\n<th>現状</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Oscar Health（米の保険）</td>\n<td>12月28日にテキサス州が掲載</td>\n<td>3件の不正アクセス</td>\n<td>テキサス州だけで158万4,789人。社会保障番号や医療情報など</td>\n<td>影響したアカウントを再設定、当局に通知</td>\n</tr>\n<tr>\n<td>W3C</td>\n<td>12月19・20日、26日</td>\n<td>文法チェッカーの欠陥（CVE-2026-161211、CVSS 9.8）からの侵入</td>\n<td>ハッシュ化されたパスワード、会員記録、職員のメールなど</td>\n<td>一部サービス停止、1月初めに復旧予定。悪用の証拠はまだないと説明</td>\n</tr>\n<tr>\n<td>Coinbase（続報）</td>\n<td>12月29日公表</td>\n<td>偽の Solana 入金</td>\n<td>自社資金 約8,750万ドル。顧客資金は無事</td>\n<td>84分で修正、約1,100万ドルを取り戻した</td>\n</tr>\n<tr>\n<td>ミネソタ州歳入局</td>\n<td>12月29日報道、15日発見</td>\n<td>公開サイトへの不正アクセス</td>\n<td>送信情報 約2万件、うち社会保障番号 約300件</td>\n<td>調査中。該当者に今後数週間で通知</td>\n</tr>\n<tr>\n<td>NEOWIZ（韓国のゲーム）</td>\n<td>12月29日公表</td>\n<td>クラウドのアクセスキーの悪用</td>\n<td>会員番号、本人確認用の情報など。件数は非公表</td>\n<td>全キーを無効化、当局に報告</td>\n</tr>\n<tr>\n<td>Princess Cruises</td>\n<td>12月27日〜</td>\n<td>予約情報を使う支払い詐欺メール</td>\n<td>件数は不明。予約番号、船名、客室など</td>\n<td>調査中。侵害の有無は未確認</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>対策</strong>: 自社で Nu HTML Checker を動かす場合は 26.12.22 以降に更新する。支払いを急がせるメールは、リンクを開かず公式窓口に直接確かめる。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>ご視聴ありがとうございました。よいお年をお迎えください。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</li>\n<li>https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html</li>\n<li>https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/</li>\n<li>https://innovatopia.jp/ai/ai-news/125570/</li>\n<li>https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/</li>\n<li>https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/</li>\n<li>https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/</li>\n<li>https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images</li>\n<li>https://wakefield.co/research/glibc-local-privilege-escalation</li>\n<li>https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/</li>\n<li>https://www.esecurityplanet.com/threats/news-w3c-password-reset-html-validator-breach/</li>\n<li>https://www.secure.com/news/cisa-kev-glpi-carel-nu-validator</li>\n<li>https://finance.yahoo.com/markets/crypto/articles/coinbase-says-fake-solana-deposits-112054727.html</li>\n<li>https://fergusnow.com/2026/12/29/minnesota-revenue-investigating-potential-data-breach/</li>\n<li>https://www.invenglobal.com/articles/30632/neowiz-discloses-data-breach-at-its-pmang-game-portal</li>\n<li>https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010</li>\n</ul>",
+        "markdownSource": "# Grok の訓練に Claude の回答か、Opus 5.6 の30日保存、中国の包括的AI法案、iPhone を狙う P7（2026年12月31日）\n\n**キーワード:** Grok / 蒸留 / Claude Opus 5.6 / 中国AI法案 / 量子鍵配送 / P7 / glibc\n\n## オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース\n\n- **配信日**: 2026年12月31日\n- **今日の注目テーマ**: Grok の訓練に Claude の回答が使われたとの報道、「データを残さない」契約の例外、中国の AI 法案、AI からの電話を切ってよいとした韓国、衛星を使う量子鍵配送、インドの108量子ビット機、iPhone を狙う P7、glibc の欠陥\n- **今日見えてくる問い**: AI に渡した言葉と、AI が返した言葉は、誰がどこまで使ってよいのか。\n\n## Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論\n\n- **報道（New York Times。The Decoder と Yahoo Finance が紹介）**: SpaceX の現・元社員12人超と社内メモを取材。Grok と Claude の回答を1年以上比べ、時に Claude の回答を訓練データに使ったとする。Anthropic の規約は禁じている。\n- **規模**: 複雑なコーディング例100万件の収集を狙い、10万件で停止したと報道。止まった訓練計画には数百人が関わっていた（The Decoder）。\n- **抜け道**: Anthropic が利用を遮断した後は、個人アカウントや第三者サービスを経由したと報道。\n\n| 争点 | 報道 | マスク氏 |\n|---|---|---|\n| 訓練への影響 | Claude の回答を訓練に使用 | \"Some microscopic number of Anthropic coding examples is irrelevant.\"（約130兆トークンで訓練） |\n| 11月に利用を止めたのは誰か（説明が食い違う） | Anthropic 幹部の抗議を受け、SpaceX が遮断（The Decoder） | \"they did not cut us off, I cut them off\" |\n| 報道全体 | — | \"half-truths and outright lies\" |\n\n- **その後**: Tesla の社員と一部の SpaceX 技術者は利用を再開、Grok の訓練班は遮断が続く。Anthropic は SpaceX の利用を監査する権利を得たと報道。Anthropic はコメントを控えた。\n- **取引関係**: Anthropic は計算資源の代金として SpaceX に月30億ドルを払う見込み。\n- **技術（蒸留）**: 他社モデルの出力で自社モデルを訓練する手法。Anthropic は推論の中身の抽出を90〜99%減らしたと説明。OpenAI の社内試験では、保護された推論の抽出成功率が GPT-6 Astra で54.0%、GPT-6.2 Astra で0.2%。\n\n## Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に\n\n- **報道（The Decoder、2026年12月30日）**: Anthropic は、入力と出力を30日保存する既定を Claude Opus 5.6 に広げた。Fable と Mythos は以前から対象。\n\n| 対象 | 対象外 |\n|---|---|\n| データを残さない契約（ZDR）の法人 | 一般向けの Claude アプリ |\n| API、Claude Code、AWS Bedrock、Google Cloud、Microsoft Foundry | Opus 5.5 |\n\n- **理由（Anthropic の説明）**: best-of-N 脱獄などの攻撃は \"only become visible across multiple requests\"。\n- **閲覧と削除**: 自動検知が脅威の可能性を示すと、権限のある少数の社員がログを確認する。30日後に削除。警告や法的義務があれば延長。学習には使わないと説明。\n- **例外と代替**: 社内利用や、利用者の直接入力を受けないアプリは例外の対象になり得る。Opus 5.5 への切り替え、ベータ版の Enterprise Frontier Safeguards もある。\n- **批判（The Decoder）**: 有料の顧客には Opus 5.6 を AI の事前学習や関連研究に使うことを制限し、自社の作業には同じ制限を課していないとして、法人顧客から批判がある。\n\n## 中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない\n\n- **審議（innovaTopia、新華社などを引用）**: 全国人民代表大会常務委員会が2026年12月28日に初審議を開始。会期は31日まで。国務院が提出した全6章81条の草案。\n\n| 柱 | 内容 |\n|---|---|\n| 管理 | 等級と類型に分けた管理 |\n| 重要なAI（关键人工智能） | 特別の規定。該当するAIの定義は公表された説明にない |\n| 責任 | 安全確保の義務を果たさない場合などの法的責任 |\n\n- **既存の規則**: 生成AIサービスの暫定弁法（2023年8月15日施行）、AI生成物の表示弁法（2025年9月1日施行）。草案はより広い範囲を扱う。\n- **手続**: 成立ではない。一般に3回の審議を経て採決する。\n- **未公表**: 条文の全文、罰則の具体的な内容、外国の事業者を含むか。\n- **日本との比較**: 日本のAI法（2025年6月公布）に罰則規定はない。2026年11月、内閣府の作業部会で、高性能AIの事業者に安全確保を義務づけ、命令違反に罰則を設ける素案が示された。\n\n## 韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍\n\n- **指針（The Decoder、2026年12月30日）**: AIエージェントからの電話が公的機関の窓口に押し寄せ、韓国政府が緊急の指針を出した。\n- **背景**: 利用者に代わって電話をかけるアプリ Pickle の週間利用者は、12月初めに約117万人。10月下旬の約50倍。\n\n| 場面 | 対応 |\n|---|---|\n| 同じ用件の繰り返し、長時間の占有、侮辱、AIと名乗らない | 職員の判断で通話を終了できる。人事評価や満足度に影響させない |\n| 本人確認が必要な用件 | 本人が電話する |\n| 命や身体の危険がある通報 | 本人確認を待たず、即時に回す |\n\n- **事業者への求め**: AIであることの明示と、悪用を防ぐフィルター。AIの電話を禁止はしない。\n- **来年の課題**: AIエージェントの法的地位と、行動の責任を誰が負うか。\n\n## 量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約\n\n- **契約（The Quantum Insider、2026年12月30日）**: 欧州委員会が、スペインの Thales Alenia Space が率いる企業連合に発注。小型衛星で42か月の実証。衛星通信網 IRIS² の一部。\n- **選定**: 8提案から選び、12月に契約確定。追加作業は最大約1,250万ユーロ。\n- **仕組み**: 光子で暗号の鍵を作る。途中で盗み見ようとすると、検出できる乱れが生じ得る。\n- **衛星を使う理由**: 光ファイバーは距離が延びると光子が失われる。宇宙なら損失を抑え、長い距離を結べる可能性がある。\n- **制約**: 技術を宇宙で検証する段階。\n\n## 量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表\n\n- **発表（Quantum Computing Report、2026年12月29日）**: Rigetti の超伝導型 Cepheus 級が、ベンガルールの C-DAC で受け入れを完了。インドで稼働する量子計算機で最大。\n- **構成**: 9量子ビットのチップを12枚並べる。\n- **受注額**: 840万ドル（2026年1月に受注）。\n- **非公表**: この拠点でのコヒーレンス時間、ゲート忠実度、読み出し誤り。\n\n## セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中\n\n- **報告（iVerify。TechRadar が2026年12月30日に報道）**: 90を超える国・地域で数千台が感染。改ざんされたサイトや偽サイトを開くだけで感染する。\n- **狙い**: 保存したパスワード、暗号資産ウォレット、WeChat のメッセージ。\n- **隠し方**: Nike、Facebook、Telegram などのロゴ画像に、指令サーバーの一覧を埋め込む。画像を差し替えれば、全サーバーを変更できる。\n\n| 悪用キット | 狙う iOS | 防げる版 |\n|---|---|---|\n| Coruna | 13〜17 | 2026年3月の更新で修正 |\n| DarkSword | 18、26の可能性 | 18.7.7 と 26.3 では動かない |\n\n- **感染が多い国**: ベトナム、メキシコ、フィリピン、エジプト、ガーナ、スリランカ、フランス、ドイツ。\n- **貸し出し**: 2つの悪用キットは、複数の顧客に貸し出されている。\n- **対策**: iOS を最新に保つ。\n- **制約**: iVerify 1社の報告。\n\n## セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に\n\n- **欠陥（CVE-2026-136270、発見は Wakefield）**: 基盤部品 glibc に1999年8月から存在（発見者は「26年間」と表現）。今回の攻撃は2020年の変更も利用する。端末に入れる一般利用者が、パスワードなしで管理者権限を得られる。\n- **仕組み**: 環境変数 OUTPUT_CHARSET で翻訳メッセージの文字コードを変えると、su などの管理者権限で動くプログラムが、隣のメモリまで読み進める。\n\n| 試験した環境 | 1回あたりの成功率 |\n|---|---|\n| Debian 12（su） | 約2回に1回 |\n| Ubuntu 24.04 / 26.04 デスクトップ（su） | 約170〜260回に1回 |\n| RHEL 9 系の仮想マシン（umount） | 約1,500回に1回 |\n\n- **条件**: glibc 2.32 以降の変更を含む版（RHEL 8 と Debian 11 は変更を取り込み済み）で、翻訳ファイルが入っていること（RHEL 系では glibc 自身の翻訳は不要）。失敗しても再試行できる。\n- **非該当**: Alpine、翻訳を除いた多くのコンテナ。公式の postgres / postgis イメージは翻訳入り。\n- **対策**: 11月11日に報告、12月8日に修正公開。各ディストリビューションの更新で glibc を新しくする。\n- **悪用**: 実際の悪用があったかどうかは、発見者の記事に記載なし。\n\n## セキュリティ：最近のインシデント一覧\n\n| 組織 | 時期 | 種類 | 規模 | 現状 |\n|---|---|---|---|---|\n| Oscar Health（米の保険） | 12月28日にテキサス州が掲載 | 3件の不正アクセス | テキサス州だけで158万4,789人。社会保障番号や医療情報など | 影響したアカウントを再設定、当局に通知 |\n| W3C | 12月19・20日、26日 | 文法チェッカーの欠陥（CVE-2026-161211、CVSS 9.8）からの侵入 | ハッシュ化されたパスワード、会員記録、職員のメールなど | 一部サービス停止、1月初めに復旧予定。悪用の証拠はまだないと説明 |\n| Coinbase（続報） | 12月29日公表 | 偽の Solana 入金 | 自社資金 約8,750万ドル。顧客資金は無事 | 84分で修正、約1,100万ドルを取り戻した |\n| ミネソタ州歳入局 | 12月29日報道、15日発見 | 公開サイトへの不正アクセス | 送信情報 約2万件、うち社会保障番号 約300件 | 調査中。該当者に今後数週間で通知 |\n| NEOWIZ（韓国のゲーム） | 12月29日公表 | クラウドのアクセスキーの悪用 | 会員番号、本人確認用の情報など。件数は非公表 | 全キーを無効化、当局に報告 |\n| Princess Cruises | 12月27日〜 | 予約情報を使う支払い詐欺メール | 件数は不明。予約番号、船名、客室など | 調査中。侵害の有無は未確認 |\n\n- **対策**: 自社で Nu HTML Checker を動かす場合は 26.12.22 以降に更新する。支払いを急がせるメールは、リンクを開かず公式窓口に直接確かめる。\n\n## まとめ\n\n- ご視聴ありがとうございました。よいお年をお迎えください。\n\n## 参考ソース\n\n- https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/\n- https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html\n- https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/\n- https://innovatopia.jp/ai/ai-news/125570/\n- https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/\n- https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/\n- https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/\n- https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images\n- https://wakefield.co/research/glibc-local-privilege-escalation\n- https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/\n- https://www.esecurityplanet.com/threats/news-w3c-password-reset-html-validator-breach/\n- https://www.secure.com/news/cisa-kev-glpi-carel-nu-validator\n- https://finance.yahoo.com/markets/crypto/articles/coinbase-says-fake-solana-deposits-112054727.html\n- https://fergusnow.com/2026/12/29/minnesota-revenue-investigating-potential-data-breach/\n- https://www.invenglobal.com/articles/30632/neowiz-discloses-data-breach-at-its-pmang-game-portal\n- https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 23027,
+          "audioDurationSec": 767.555333,
+          "cues": [
+            {
+              "speaker": "A",
+              "text": "2026年12月31日の「生成AI・量子・セキュリティニュース」なのだ。大みそかも、世界のニュースをしっかり届けるのだ。",
+              "section": "オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 18,
+              "endFrame": 396
+            },
+            {
+              "speaker": "B",
+              "text": "最初は、マスク氏のSpaceXが、Claudeの回答を使って自社のAIを訓練していたという報道です。",
+              "section": "オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 404,
+              "endFrame": 624
+            },
+            {
+              "speaker": "A",
+              "text": "中国のAI法案、AIからの電話に困った韓国の役所、サイトを見るだけで感染するiPhoneのウイルスも取り上げるのだ。",
+              "section": "オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 631,
+              "endFrame": 941
+            },
+            {
+              "speaker": "B",
+              "text": "AIに渡した言葉と、AIが返した言葉。それを誰がどこまで使ってよいのかが、今日の問いです。",
+              "section": "オープニング：2026年12月31日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 949,
+              "endFrame": 1169
+            },
+            {
+              "speaker": "B",
+              "text": "ニューヨーク・タイムズは、SpaceXの現役と元の社員12人超に取材しました。GrokとClaudeの回答を、1年以上比べていたといいます。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 1187,
+              "endFrame": 1499
+            },
+            {
+              "speaker": "A",
+              "text": "比べるだけでなく、Claudeの回答を訓練データに使うこともあったと報じているのだ。Anthropicの規約では禁止なのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 1506,
+              "endFrame": 1797
+            },
+            {
+              "speaker": "B",
+              "text": "こうした手法は「蒸留」と呼ばれます。報道では、難しいプログラミングの例を100万件集める計画が、10万件で止まりました。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 1804,
+              "endFrame": 2102
+            },
+            {
+              "speaker": "A",
+              "text": "Anthropicが利用を遮断すると、個人のアカウントや、別の会社のサービスを経由していたとも報じられたのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 2109,
+              "endFrame": 2378
+            },
+            {
+              "speaker": "B",
+              "text": "報道の土台は、社員らの証言と社内メモです。止まった訓練計画には、数百人が関わっていたといいます。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 2386,
+              "endFrame": 2628
+            },
+            {
+              "speaker": "A",
+              "text": "マスク氏は真っ向から反論しているのだ。約130兆トークンで訓練しているから、Anthropicの例がごく微量あっても無関係だと言うのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 2636,
+              "endFrame": 2972
+            },
+            {
+              "speaker": "B",
+              "text": "11月に社員へ利用停止が伝えられましたが、誰が止めたかは説明が食い違います。The Decoderは、Anthropicの抗議を受けてSpaceXが止めたと伝えます。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 2979,
+              "endFrame": 3350
+            },
+            {
+              "speaker": "A",
+              "text": "マスク氏の言い分も「切られたのではなく、私が切った」なのだ。Anthropicは、取材にコメントを控えたのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 3357,
+              "endFrame": 3643
+            },
+            {
+              "speaker": "B",
+              "text": "その後、Teslaの社員と、SpaceXの一部の技術者は使えるようになりました。Grokの訓練班だけは、遮断されたままです。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 3651,
+              "endFrame": 3936
+            },
+            {
+              "speaker": "A",
+              "text": "Anthropicは、SpaceXの使い方を監査する権利も得たと報じられたのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 3944,
+              "endFrame": 4139
+            },
+            {
+              "speaker": "B",
+              "text": "その一方でAnthropicは、計算資源の代金をSpaceXに払う客でもあります。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 4147,
+              "endFrame": 4330
+            },
+            {
+              "speaker": "A",
+              "text": "見込みでは、月に30億ドルなのだ！抗議した相手に毎月払うお金とは思えないのだ。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 4338,
+              "endFrame": 4557
+            },
+            {
+              "speaker": "B",
+              "text": "蒸留を防ぐ技術も進んでいます。OpenAIの社内試験では、隠した推論を抜き出す攻撃の成功率が、GPT-6 Astraの54%から、6.2では0.2%に下がりました。",
+              "section": "Grokの訓練にClaudeの回答と報道　マスク氏は「ごく微量」と反論",
+              "startFrame": 4564,
+              "endFrame": 4999
+            },
+            {
+              "speaker": "A",
+              "text": "次もAnthropicだけど、昨日の端末調査とは別の話なのだ。今度は、会社がClaudeに送った文章の保存期間なのだ。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 5017,
+              "endFrame": 5329
+            },
+            {
+              "speaker": "B",
+              "text": "法人には、入力も出力も残さない契約があります。ところがOpus 5.6では、その契約でも30日間保存するのが既定になりました。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 5336,
+              "endFrame": 5683
+            },
+            {
+              "speaker": "A",
+              "text": "残さない約束で契約した会社は、びっくりなのだ！AWSやGoogle、Microsoftのクラウド経由でも同じなのだ。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 5691,
+              "endFrame": 5996
+            },
+            {
+              "speaker": "B",
+              "text": "Anthropicが挙げる理由は、安全対策です。言い方を変えて何度も試す攻撃は、複数の要求を並べて初めて見える、と説明しています。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 6004,
+              "endFrame": 6325
+            },
+            {
+              "speaker": "A",
+              "text": "じゃあ、送った文章を社員が読むこともあるのだ？",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 6332,
+              "endFrame": 6462
+            },
+            {
+              "speaker": "B",
+              "text": "自動の検知が脅威の疑いを示した場合に、権限を持つ少数の社員が確認します。30日で削除し、学習には使わないという説明ですが、警告や法的義務があれば延びます。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 6469,
+              "endFrame": 6875
+            },
+            {
+              "speaker": "A",
+              "text": "避ける道もあるのだ。Opus 5.5は対象外で、社内だけで使う場合などは例外を認められることもあるのだ。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 6883,
+              "endFrame": 7193
+            },
+            {
+              "speaker": "B",
+              "text": "安全の自動検査と、データを残さない仕組みを両立させる機能も、試験版として用意されています。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 7201,
+              "endFrame": 7417
+            },
+            {
+              "speaker": "A",
+              "text": "The Decoderは、法人客の批判も伝えているのだ。客がAIの事前学習や関連の研究に使うのは制限して、自社には同じ制限をかけていないというのだ。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 7424,
+              "endFrame": 7835
+            },
+            {
+              "speaker": "B",
+              "text": "一般向けのアプリは、今回の変更の対象ではありません。影響を受けるのは、データを残さない契約を結んだ法人です。",
+              "section": "Opus 5.6は法人でも30日保存　「データを残さない」契約の例外に",
+              "startFrame": 7843,
+              "endFrame": 8120
+            },
+            {
+              "speaker": "B",
+              "text": "中国の全国人民代表大会の常務委員会が、28日、AIを包括的に扱う初めての法案の審議を始めました。全6章、81条です。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 8138,
+              "endFrame": 8517
+            },
+            {
+              "speaker": "A",
+              "text": "これまでは、生成AIのサービスや、AIで作ったものの表示など、テーマごとの規則だったのだ。今度はもっと広い範囲を扱うのだ。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 8525,
+              "endFrame": 8877
+            },
+            {
+              "speaker": "B",
+              "text": "柱は、AIを等級と類型に分けて管理することです。「重要なAI」には特別の規定を置き、安全を守る義務を怠った場合の法的責任も定めます。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 8884,
+              "endFrame": 9246
+            },
+            {
+              "speaker": "A",
+              "text": "ところが、何が「重要なAI」なのか、公表された説明には書いていないのだ。開発する側は、自分が当てはまるか分からないのだ。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 9253,
+              "endFrame": 9608
+            },
+            {
+              "speaker": "B",
+              "text": "条文の全文も、罰則の具体的な中身も未公表です。外国の事業者が対象に入るかどうかも、まだ分かりません。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 9616,
+              "endFrame": 9876
+            },
+            {
+              "speaker": "A",
+              "text": "日本のAI法には、罰則がないのだ。でも11月には、高性能なAIの事業者に安全の義務を課して、命令違反に罰則を付ける素案が出ているのだ。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 9883,
+              "endFrame": 10284
+            },
+            {
+              "speaker": "B",
+              "text": "中国の法案は、成立したわけではありません。一般に3回の審議を経て、採決に進みます。",
+              "section": "中国、初の包括的AI法案を審議　「重要なAI」の定義はまだ見えない",
+              "startFrame": 10292,
+              "endFrame": 10525
+            },
+            {
+              "speaker": "A",
+              "text": "韓国では、AIが人の代わりに役所へ電話をかけてきて、窓口がパンク気味なのだ。政府が緊急の指針を出したのだ。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 10543,
+              "endFrame": 10846
+            },
+            {
+              "speaker": "B",
+              "text": "代わりに電話をかけるアプリ「Pickle」の週間利用者は、12月初めに約117万人。10月下旬の約50倍です。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 10853,
+              "endFrame": 11150
+            },
+            {
+              "speaker": "A",
+              "text": "1か月ちょっとで50倍なのだ！指針では、同じ用件を繰り返す、長く居座る、侮辱する、AIと名乗らない電話は、職員が切ってよいのだ。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 11158,
+              "endFrame": 11550
+            },
+            {
+              "speaker": "B",
+              "text": "切っても、職員の人事評価や満足度の点数には影響させません。本人確認が必要な用件は、本人が電話することになります。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 11557,
+              "endFrame": 11852
+            },
+            {
+              "speaker": "A",
+              "text": "日本の役所の電話も、なかなかつながらないことがあるのだ。AIが何度でもかけ直したら、人間の順番が来なくなるのだ。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 11859,
+              "endFrame": 12162
+            },
+            {
+              "speaker": "B",
+              "text": "ただし、命や身体に危険がある通報は別です。本人確認を待たずにすぐ担当へ回します。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 12169,
+              "endFrame": 12384
+            },
+            {
+              "speaker": "A",
+              "text": "AIの電話を禁止はしないのだ。AIの法律上の立場と、したことの責任を誰が負うのかは、来年の課題なのだ。",
+              "section": "韓国の役所、AIからの電話は「切ってよい」　代理アプリの利用者は50倍",
+              "startFrame": 12392,
+              "endFrame": 12691
+            },
+            {
+              "speaker": "B",
+              "text": "量子の話題です。EUの欧州委員会が、量子鍵配送を宇宙で試す2,500万ユーロの契約を結びました。小型の衛星を使い、42か月かけて実証します。",
+              "section": "量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約",
+              "startFrame": 12709,
+              "endFrame": 13085
+            },
+            {
+              "speaker": "A",
+              "text": "光の粒で暗号の鍵を作る技術なのだ。途中で盗み見ようとすると乱れが出ることがあって、そこから盗聴に気づけるのだ。",
+              "section": "量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約",
+              "startFrame": 13092,
+              "endFrame": 13386
+            },
+            {
+              "speaker": "B",
+              "text": "地上の光ファイバーでは、距離が延びるほど光の粒が失われます。宇宙を通せば損失を抑え、遠くまで結べる可能性があります。",
+              "section": "量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約",
+              "startFrame": 13394,
+              "endFrame": 13681
+            },
+            {
+              "speaker": "A",
+              "text": "スペインのThales Alenia Spaceが率いる連合が、8つの提案から選ばれたのだ。まだ、宇宙で本当に働くかを試す段階なのだ。",
+              "section": "量子コンピュータ：EU、衛星で盗聴に気づける鍵を試す　2,500万ユーロの契約",
+              "startFrame": 13688,
+              "endFrame": 14049
+            },
+            {
+              "speaker": "A",
+              "text": "インドのベンガルールでは、アメリカのRigettiが納めた108量子ビットの計算機が、受け入れを終えたのだ。インドで動く量子計算機では最大なのだ。",
+              "section": "量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表",
+              "startFrame": 14067,
+              "endFrame": 14424
+            },
+            {
+              "speaker": "B",
+              "text": "大きな1枚のチップではなく、9量子ビットの小さなチップを12枚、タイルのように並べています。受注額は840万ドルです。",
+              "section": "量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表",
+              "startFrame": 14432,
+              "endFrame": 14729
+            },
+            {
+              "speaker": "A",
+              "text": "108という数は立派だけど、計算はどれくらい正確なのだ？",
+              "section": "量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表",
+              "startFrame": 14737,
+              "endFrame": 14902
+            },
+            {
+              "speaker": "B",
+              "text": "そこが公表されていません。量子の状態を保てる時間も、操作の正確さも、読み出しの誤りも、この拠点での数字は出ていないのです。",
+              "section": "量子コンピュータ：インド最大の108量子ビット機が受け入れ完了　性能の数字は非公表",
+              "startFrame": 14910,
+              "endFrame": 15214
+            },
+            {
+              "speaker": "B",
+              "text": "ここからセキュリティです。セキュリティ企業のiVerifyが、iPhoneから情報を盗む「P7」を報告しました。90を超える国と地域で、数千台が感染しています。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 15232,
+              "endFrame": 15610
+            },
+            {
+              "speaker": "A",
+              "text": "怪しいアプリを入れなくても、改ざんされたサイトや偽サイトを見るだけで感染するのだ！保存したパスワードや、暗号資産の財布が狙われるのだ。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 15618,
+              "endFrame": 15963
+            },
+            {
+              "speaker": "B",
+              "text": "特徴は隠し方です。NikeやFacebookなどのロゴ画像に、ウイルスに指令を出すサーバーの一覧を埋め込んでいます。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 15970,
+              "endFrame": 16208
+            },
+            {
+              "speaker": "A",
+              "text": "見た目はただのロゴなのだ。画像を差し替えるだけで指令サーバーを全部変えられるから、今のサーバーをふさいでも足りないのだ。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 16216,
+              "endFrame": 16494
+            },
+            {
+              "speaker": "B",
+              "text": "感染が多いのは、ベトナム、メキシコ、フィリピン、エジプトなどです。フランスとドイツも多い国に挙がっています。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 16502,
+              "endFrame": 16757
+            },
+            {
+              "speaker": "A",
+              "text": "侵入の道具は、複数の客に貸し出されているのだ。犯罪の道具までレンタルなのだ！",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 16764,
+              "endFrame": 16973
+            },
+            {
+              "speaker": "B",
+              "text": "その道具は2種類あります。iOS13から17を狙うものは、今年3月の更新で修正されました。もう1つは18向けで、26も狙う可能性がありますが、18.7.7と26.3では動きません。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 16980,
+              "endFrame": 17468
+            },
+            {
+              "speaker": "A",
+              "text": "つまり、更新を後回しにしている人が危ないのだ。設定の「一般」から、ソフトウェアアップデートを見てほしいのだ。",
+              "section": "セキュリティ：iPhoneの情報を盗む「P7」　指令サーバーの住所はロゴ画像の中",
+              "startFrame": 17476,
+              "endFrame": 17788
+            },
+            {
+              "speaker": "A",
+              "text": "Linuxの基盤の部品「glibc」に、1999年からの欠陥が見つかったのだ。普通の利用者が、パスワードなしで管理者になれるのだ。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 17806,
+              "endFrame": 18200
+            },
+            {
+              "speaker": "B",
+              "text": "入口は、画面に出す翻訳メッセージでした。文字コードの指定を細工すると、管理者権限で動くプログラムが、隣のメモリまで読み進めてしまいます。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 18207,
+              "endFrame": 18526
+            },
+            {
+              "speaker": "A",
+              "text": "翻訳の表示から管理者権限まで行けるなんて、20年以上も気づかれないわけなのだ。Debian12では、約2回に1回成功したのだ。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 18533,
+              "endFrame": 18874
+            },
+            {
+              "speaker": "B",
+              "text": "環境によって差は大きく、RHEL9系の仮想マシンでは約1,500回に1回です。ただ、失敗しても何度でもやり直せます。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 18881,
+              "endFrame": 19162
+            },
+            {
+              "speaker": "A",
+              "text": "うちのサーバーは大丈夫か、どこで見分ければいいのだ？",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 19169,
+              "endFrame": 19301
+            },
+            {
+              "speaker": "B",
+              "text": "主な条件は、2020年の変更を含む版で、翻訳ファイルが入っていることです。多くのコンテナは翻訳を省いていますが、公式のpostgresは入っているので対象になります。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 19308,
+              "endFrame": 19686
+            },
+            {
+              "speaker": "A",
+              "text": "修正は12月8日に出ているのだ。番号はCVE-2026-136270、glibcの更新で直るのだ。",
+              "section": "セキュリティ：Linuxの土台に1999年からの欠陥　一般利用者が管理者に",
+              "startFrame": 19694,
+              "endFrame": 20045
+            },
+            {
+              "speaker": "B",
+              "text": "最近のインシデントです。アメリカの医療保険Oscar Healthでは、不正アクセスが3件続きました。影響は、テキサス州だけで約158万人です。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20063,
+              "endFrame": 20405
+            },
+            {
+              "speaker": "A",
+              "text": "ウェブの標準を決めるW3Cも侵入されたのだ。公開していた文法チェッカーの欠陥から入られて、職員のメールや会員の記録が見られる状態だったのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20412,
+              "endFrame": 20798
+            },
+            {
+              "speaker": "B",
+              "text": "暗号資産のCoinbaseは、25日の不正引き出しの被害を約8,750万ドルと公表しました。届いていない入金を、届いたと誤認させる手口です。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20806,
+              "endFrame": 21152
+            },
+            {
+              "speaker": "A",
+              "text": "26日に「少額」と伝えた件が、桁違いだったのだ！取られたのは会社のお金で、顧客の資金は無事なのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21160,
+              "endFrame": 21461
+            },
+            {
+              "speaker": "B",
+              "text": "ミネソタ州の歳入局では、公開サイトから送られた約2万件の情報が見られた可能性があります。約300件には社会保障番号が含まれていました。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21469,
+              "endFrame": 21801
+            },
+            {
+              "speaker": "A",
+              "text": "韓国のゲーム会社NEOWIZは、クラウドの鍵を悪用されて、会員番号などを持ち出されたのだ。件数は公表していないのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21809,
+              "endFrame": 22123
+            },
+            {
+              "speaker": "B",
+              "text": "クルーズ船のPrincess Cruisesでは、本物の予約番号や船名が入った詐欺メールが届いています。情報の出どころは分かっていません。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22131,
+              "endFrame": 22417
+            },
+            {
+              "speaker": "A",
+              "text": "予約番号が合っていたら、ぼくなら信じてしまうのだ。支払いを急がせるメールは、リンクを押さずに公式の窓口へ聞くのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22425,
+              "endFrame": 22721
+            },
+            {
+              "speaker": "B",
+              "text": "ご視聴ありがとうございました。どうぞよいお年をお迎えください。",
+              "section": "まとめ",
+              "startFrame": 22739,
+              "endFrame": 22867
+            },
+            {
+              "speaker": "A",
+              "text": "今年も聞いてくださって、ありがとうなのだ。よいお年をなのだ！",
+              "section": "まとめ",
+              "startFrame": 22875,
+              "endFrame": 23027
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "segments": [
       {
@@ -30352,862 +30893,6 @@
               "section": "まとめ",
               "startFrame": 27422,
               "endFrame": 27484
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "segments": [
-      {
-        "mode": "ai",
-        "label": "生成AIニュース",
-        "iaId": "news-pickup-2026-11-01-ai",
-        "title": "【速報】OpenAI調達目標を200億ドルへ、ダートマス大学の学務トップがAI利用不開示で辞任 2026/11/1",
-        "audioUrl": "https://archive.org/download/news-pickup-2026-11-01-ai/ai_yukkuri.m4a",
-        "markdown": "<h1>生成AI・量子・セキュリティニュース（2026年11月1日）</h1>\n<p><strong>キーワード:</strong> OpenAIの調達目標200億ドルとAnthropicの「ジャンク」格付け予想 / Nvidiaによるデータセンター建設融資の保証 / ダートマス大学の学務トップ辞任とAI利用の開示 / Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート / Foxconnの量子コンピュータ受託製造 / Chainalysisへのエージェント型侵入とAIで標的を格付けする情報窃取マルウェア</p>\n<h2>オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li>今日の軸は「AIに流れ込むお金と、AIを使う人の責任が、同時に問われ始めた」ことです。OpenAIの資金調達は目標を3分の2に下げ、Anthropicは上場後に投機的等級の格付けを受けるとの予想が出ました。</li>\n<li>生成AIでは、資金調達の減速、Nvidiaが顧客のデータセンター建設融資を保証する検討、xAIのガスタービンをめぐる訴訟の続行、AIの不正を論じていたダートマス大学の学務トップが自らのAI利用の不開示で辞任した件を扱います。</li>\n<li>量子では、Quantinuumの主任科学者が唱える「速さより忠実度」と、独ユーリヒ研究センターが出した6.8ナノ秒の高速ゲートを並べ、量子計算機の受託製造で世界最大をめざすFoxconnの構想を扱います。</li>\n<li>セキュリティでは、ブロックチェーン分析大手Chainalysisが「攻撃的なエージェント技術」で侵入された件、盗んだ個人データをLLMに分析させて標的を格付けする情報窃取マルウェア、直近1週間のインシデント一覧を扱います。</li>\n</ul>\n<h2>生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想</h2>\n<ul>\n<li>OpenAIは、9月末には評価額1兆4000億ドルで300億ドルを集めると報じられ、10月22日には評価額1兆2500億ドルと伝えられていました。英フィナンシャル・タイムズ（FT）は10月30日、調達目標を200億ドルに下げ、最初の締め切りでの額はさらに少なくなる見通しだと報じました（TechCrunch、10月31日）。</li>\n<li>FTによると、主導するのはアラブ首長国連邦（UAE）の投資家で、のちに富裕層向けの募集を加えて200億ドルに届かせる計画です。ウォール・ストリート・ジャーナルは、確保できたのはこれまでに110億ドルと、当初目標の半分に満たず、一部の大口投資家の反応は「冷ややか」だったと伝えました。</li>\n<li>背景には、AIインフラへの巨額支出に対するウォール街の警戒があり、これがハイテク株の大幅な売りにもつながっています。</li>\n<li>上場を申請したばかりのAnthropicについては、半導体の調達資金630億ドルの融資を主導したBlackstoneが、上場後の格付けを投機的等級の最上位「ダブルB」と予想していると、FTが報じました（TechCrunch、10月30日）。Blackstoneは以前、2027年より前に投資適格になると見ていました。</li>\n<li>FTは、Anthropicがこの12か月で結んだ巨額の計算資源の契約が投資家を不安にさせていると指摘しています。投機的等級になれば、借り入れの費用は上がります。AnthropicとBlackstoneはコメントを控えました。</li>\n</ul>\n<h2>生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ</h2>\n<ul>\n<li>Nvidiaは、英国発のデータセンター事業者Nscaleが米ウェストバージニア州に建てるAnthropic向けデータセンターの建設融資について、数十億ドル規模の保証を検討しています（The Informationが10月29日に報道、Bloombergも確認。TechCrunch、10月30日）。</li>\n<li>保証は「残存価値保証」と呼ばれる形で、Nscaleが建設費の支払いに行き詰まれば、Nvidiaが施設を一時的に引き取り、買い手と新しい借り手を探します。これまでNvidiaの支援はリースや半導体の購入が中心で、建設費まで踏み込むのは異例です。</li>\n<li>Nscaleの上場申請書類によると、Anthropicは最初の建屋（460メガワット、NvidiaのVera Rubinを搭載予定）について446億ドルの契約を結び、2棟目でも約450億ドルの契約を協議しています。Nscaleは最大350億ドルの評価額での上場をめざしています。</li>\n<li>一方で、Nscaleが8月時点で動かしていた先端AI半導体は約2万5000基で、計画の約50万基に遠く及びません。建設現場からの雨水の流出で近隣の住宅が何度も浸水し、英国の計画地では送電網の接続が2030年代にずれ込んで、Microsoftが今月撤退しました。</li>\n<li>The Informationによると、Nvidiaが新興クラウド事業者や大口顧客に出した投資と信用補完は約1700億ドルにのぼります。CNBCによると、CoreWeave、Nebius、IRENの株価は10月にそれぞれ30％超下落しました。</li>\n<li>同じ週、連邦地裁のデブラ・ブラウン判事は、xAIのデータセンター「Colossus」の電源をめぐりNAACPが大気浄化法違反で訴えた裁判で、xAIによる訴え却下の申し立てを退けました（TechCrunch、10月31日）。10月には司法省の同様の申し立ても退けられています。</li>\n<li>原告側の南部環境法センターは、xAIが少なくとも35基の燃焼タービンなどを、建設と運転の許可を取らずに動かしたと主張しています。xAIは「タービンは移動式なので許可は不要」「市民訴訟の規定は違憲」と反論しましたが、判事はミシシッピ州の大気計画のもとで移動式には当たらないとし、市民訴訟の規定も合憲と判断しました。</li>\n</ul>\n<h2>生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任</h2>\n<ul>\n<li>米ダートマス大学の学務担当副学長（プロボスト）サンティアゴ・シュネル氏が辞任しました。大学の諮問委員会が、同氏が学術論文と米紙ワシントン・ポストへの寄稿で、出版元が求めていたAI利用の開示をしなかったと認定したためです（Ars Technica、10月30日）。</li>\n<li>その寄稿は8月9日付の「大学はAIによる不正と闘っている。だが、もっと深い問題がある」でした。</li>\n<li>委員会は同氏の調査への協力を「不十分」と記しています。大学のノートパソコンは提出したものの、個人のLLMアカウントの記録は出さず、委員会との面談にも応じませんでした。</li>\n<li>大学経由で使っていたClaudeの法人アカウントの記録からは、論文の推敲、コードの不具合の修正、図の作成や編集に使っていたことが分かりました。投稿前に「非線形化学動力学の専門家の査読者として、査読報告を書いて」と頼んだ例もあります。</li>\n<li>委員会の報告書には、別の論文原稿をClaudeに読ませて「この論文にはAIが書いた痕跡が多くあるか」と尋ね、その提案に沿って直した原稿を投稿していた記録もあります。AIの痕跡を隠そうとしたのではないかという疑問を招くやり取りです。</li>\n<li>シュネル氏は、AIは文章を磨く道具として使っただけで、こうした編集に開示が必要だとは理解していなかったと説明しています。一方、9月に出した別の論文では、GPT-5.6 Proに構成案や下書きの一部を作らせたことを詳しく記し、「貢献と著者であることは別の役割だ」と論じていました。</li>\n<li>ベイロック学長はAIの活用を広げる方針を変えず、指導者は学生に求めるのと同じ透明性を示すべきだとしています。週末の大学の会議で示された調査では、大学生の70％が「AIのせいで持ち帰りの課題が不公平になった」と答え、39％が周りが使うので自分も使わざるを得ないと感じていました。</li>\n</ul>\n<h2>量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート</h2>\n<ul>\n<li>米Quantinuumの主任科学者ハリー・ブールマン氏は、技術ブログで論考「量子競争は忠実度第一で」を公開しました。ゲートを速くしても誤り訂正が効く水準の正確さがなければ、誤りを速く量産するだけだと主張しています（Quantum Computing Report、10月30日）。</li>\n<li>同氏によると、超伝導方式は小さな回路では1秒あたりの演算数で勝ちますが、実用規模では誤り緩和のために何度もサンプリングを重ねる必要があり、実効的な速度は数千倍遅くなります。物理的な誤りが少なければ、誤り訂正に要る量子ビットの数と符号の大きさを大きく減らせるとしています。</li>\n<li>ただ、イオンを移動させる方式のゲートは数十から数百マイクロ秒かかり、ナノ秒単位の超伝導方式より桁違いに遅いのが現状です。2029年に予定する誤り耐性機「Apollo」を競争力のあるものにするには、イオンの輸送や冷却、実時間の復号を速める必要があります。</li>\n<li>同じころ、独ユーリヒ研究センター、アーヘン工科大学、ケルン大学のチームは、超伝導量子ビットで1回6.8ナノ秒、忠実度99.98％超の1量子ビットゲートを実現したと、英科学誌Nature Communicationsに発表しました。</li>\n<li>速く操作しようとマイクロ波を強めると、量子ビットが計算に使わない高い準位へ漏れ出します。チームは「R2D」というパルスの整形法で、この漏れを標準的な手法（DRAG）の20分の1未満に抑えました。</li>\n<li>ただし実験は1個の量子ビットでの成果で、多数の量子ビットを並べたチップでは、隣の量子ビットへの干渉や周波数の混雑が課題として残ります。</li>\n</ul>\n<h2>量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす</h2>\n<ul>\n<li>台湾のFoxconn（鴻海精密工業）の劉揚偉（ヤング・リウ）会長は米CNBCのインタビューで、量子計算機を開発する企業から製造を請け負い、世界最大の量子コンピュータ製造会社になりたいと語りました（The Quantum Insider、10月30日）。</li>\n<li>劉会長は「われわれは製造に集中する。技術を持たずに、世界最大の量子コンピュータメーカーになれればと思う」と述べ、量子計算機の各ブランドのために機械を作る形を描いています。</li>\n<li>商用化には「少なくともあと2年かかり、これは当社だけでなく業界全体の話だ」と述べました。</li>\n<li>量子計算機は汎用の計算機ではなく、特定の計算を速める加速装置であり、CPUやGPUに置き換わるものではないとも説明しています。</li>\n<li>費用の壁の例として、極低温を保つ必要から、手で示した長さのケーブル1本が1000ドルを超えることもあると挙げました。性能の優位を実測で示した発言ではなく、受託製造の巨人が量子の部品と組み立てに商機を見ているという意思表明です。</li>\n</ul>\n<h2>セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される</h2>\n<ul>\n<li>暗号資産の流れを追跡するブロックチェーン分析大手の米Chainalysisは10月30日、外部の攻撃者が今月、「攻撃的なエージェント技術」を使って社内のシステムとツールに入り込んだと公表しました（BleepingComputer、10月31日）。</li>\n<li>流出したのは、利用者のID、氏名、メールアドレス、利用組織内での役割の区分です。同社は、捜査の内容、認証情報、セッションの鍵に不正にアクセスされた形跡はないとしています。</li>\n<li>侵入口、悪用された脆弱性、入られていた期間は明らかにしていません。「エージェント技術」が既存の攻撃用フレームワークなのか独自のAIエージェントなのかも説明がなく、攻撃者の特定もしていません。</li>\n<li>同社は外部の専門家と調べるとともに、LLMを使ってプラットフォーム全体の安全性を見直しています。先週のBinanceの流出とは無関係だとしています。</li>\n<li>顧客には2段階認証を有効にし、身に覚えのないパスワード再設定の要求に注意するよう呼びかけました。資金の回収や採用をうたってChainalysisを名乗る詐欺にも警戒を求めています。</li>\n</ul>\n<h2>セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け</h2>\n<ul>\n<li>米Cisco Talosの研究者は、盗んだ個人データをLLMに分析させ、被害者の素性を自動で洗い出す情報窃取マルウェア「Volta-Autodoxer」を見つけました（WIRED、10月31日）。</li>\n<li>Voltaは、ブラウザーに保存されたパスワード、MicrosoftのOAuthトークン、クッキー、クレジットカード、暗号資産ウォレットの復元フレーズに加え、Discord、Telegram、Steam、Robloxのログイン状態を集めます。続いてGmailなどを調べ、領収書や注文履歴から住所や生活習慣を割り出します。</li>\n<li>集めた資料は、複数のAIに要求を中継するOpenRouterを通じて、既定ではAnthropicのClaude Opus 4.6に送られます。断られた場合に備え、Moonshot AIのKimi K2、GoogleのGemini 2.5 Flashへと順に切り替える仕組みです。</li>\n<li>240語の指示文は、LLMに「法医学の情報分析官」として標的の評価書を書かせます。「この人物の価値」「身の守り方」をまとめさせ、Wi-Fiのパスワードが名字と同じかといった点まで照らし合わせるよう求めています。</li>\n<li>Talosのライアン・フェターマン氏は、指示文は露骨に悪意が見えないよう作られていると指摘します。AIなしでも窃取は動き、特定の攻撃者向けではなく販売用に作られた可能性を示す手がかりもあります。実際の攻撃で使われたかは追跡していません。</li>\n<li>同氏は、トークンには期限があり、パスワードは変えられるので、価値の高い標的を早く選べるほど攻撃の成功率が上がると説明しています。高度な能力が、技術の低い攻撃者にも手の届くものになっています。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<ul>\n<li>クラウドのアプリ基盤Northflank（10月30日公表／侵害による顧客のAI用APIキーの不正利用）：セキュリティ企業Wizの通知で発覚。複数の顧客がAIのAPIキーの不正利用を報告し、同社は「すべての環境変数が復号されたとみなし、鍵を無効化・再発行せよ」と指示した。侵入経路は未公表。Wizは10月にAI開発基盤で少なくとも9件の事案を確認し、うち2件では盗まれた認証情報でAmazon Bedrockが約250万回呼び出され、約10万ドル分が使われた</li>\n<li>Cisco Catalyst SD-WAN（10月29日報告／既知の脆弱性を突いた新型マルウェア「KeyDrift」）：Cisco Talosによると、新たに確認された攻撃集団UAT-11473が、2月に修正済みの認証回避の脆弱性CVE-2026-20127を使い、制御通信を盗み見てIPsecの暗号鍵とみられるデータを抜き出していた。標的は宇宙・衛星、防衛・航空宇宙、政策研究の組織</li>\n<li>iPhone向けの偽アプリ「Padre Terminal」（10月25〜29日／暗号資産の抜き取り）：ウェブ版しかないミームコイン取引サービスを装ってApp Storeに並び、Solanaのウォレット27個から約2万3000ドルが抜かれた（アプリ経由と確認できたのは1件）。アプリは現在削除されている</li>\n<li>Linuxカーネル（10月30日報道／脆弱性CVE-2026-98432）：TCPの接続処理の競合状態による解放後使用。カーネルのCVE担当はCVSS 9.8、Red Hatは5.9と評価が割れた。Anthropicによると、同社の研究者が未公開のClaudeのモデルを使い、MPTCPを受け付けるサーバーで約53分で管理者権限を奪う攻撃コードを作った。実際の悪用は未確認で、Ubuntuなどは修正の準備中</li>\n<li>Android「SMS of Death」（10月31日報道／脆弱性CVE-2026-58882の実証コード公開）：細工したWAPプッシュのSMSを受け取るだけで電話の処理が落ち、緊急通報を含む通話が切れる。約20通で再起動を繰り返し、初期化が必要になった端末もあった。Android 14〜17は10月の更新で修正済み、12と13は未修正。実際の悪用は報告されていない</li>\n<li>ChatGPTの共有リンク（10月18日報告、8日後に修正／他人のセッションでのコード実行）：セキュリティ企業Parameterによると、細工した共有リンクを開いたログイン中の利用者のセッションで攻撃者のコードが動き、非公開の会話を読める状態だった。OpenAIは最も深刻な「P1」に分類した</li>\n<li>対策：AI開発の基盤に預けたAPIキーは、通知が来たらすべて作り直し、AIサービスの利用料の記録を確かめてください。Androidは10月の更新を当て、ウェブ版しかないサービスの「アプリ」は入れないことが、今週の備えです。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>OpenAIは調達目標を200億ドルに下げ、Anthropicには投機的等級の格付け予想が出ました。Nvidiaは顧客のデータセンター建設融資の保証まで検討し、xAIのガスタービンをめぐる訴訟は審理に進みます。</li>\n<li>ダートマス大学では、AIの不正を論じていた学務トップが、自らのAI利用を開示しなかったとして辞任しました。</li>\n<li>量子では、Quantinuumが「速さより忠実度」を唱え、ユーリヒのチームは6.8ナノ秒で99.98％超の高速ゲートを示しました。Foxconnは技術を持たない受託製造で世界最大をめざします。</li>\n<li>セキュリティでは、Chainalysisがエージェント型の攻撃で侵入され、Voltaは盗んだ個人データをLLMに読ませて標的を選んでいました。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li><a href=\"https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/\">TechCrunch: OpenAI reportedly lowers funding target for new round</a></li>\n<li><a href=\"https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/\">TechCrunch: Anthropic expected to receive high 'junk' rating from credit agencies following IPO, FT report says</a></li>\n<li><a href=\"https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/\">TechCrunch: Nvidia weighs playing the cosigner for Nscale's AI data center in West Virginia</a></li>\n<li><a href=\"https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/\">TechCrunch: Judge allows NAACP lawsuit over xAI data center pollution to move forward</a></li>\n<li><a href=\"https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/\">Ars Technica: Dartmouth's provost warned us about AI cheating—but his own AI use cost him his job</a></li>\n<li><a href=\"https://quantumcomputingreport.com/quantinuum-chief-scientist-argues-physical-fidelity-trumps-gate-speed-in-fault-tolerant-scaling-race/\">Quantum Computing Report: Quantinuum Chief Scientist Argues Physical Fidelity Trumps Gate Speed in Fault-Tolerant Scaling Race</a></li>\n<li><a href=\"https://quantumcomputingreport.com/forschungszentrum-julich-demonstrates-6-8-nanosecond-single-qubit-gates-with-99-98-fidelity-via-multi-photon-leakage-suppression/\">Quantum Computing Report: Forschungszentrum Jülich Demonstrates 6.8-Nanosecond Single-Qubit Gates with &gt; 99.98% Fidelity via Multi-Photon Leakage Suppression</a></li>\n<li><a href=\"https://thequantuminsider.com/2026/10/30/foxconn-aims-to-become-worlds-largest-quantum-computer-manufacturer/\">The Quantum Insider: Foxconn Aims to Become World's Largest Quantum Computer Manufacturer</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/\">BleepingComputer: Chainalysis discloses data breach from \"offensive agentic techniques\"</a></li>\n<li><a href=\"https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html\">The Hacker News: Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data</a></li>\n<li><a href=\"https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/\">WIRED: Spooky New Infostealer Malware Uses AI to 'Autodox' Victims</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/\">BleepingComputer: Northflank security breach leads to abuse of customers' AI API keys</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/\">BleepingComputer: Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/\">BleepingComputer: Fake crypto app on Apple App Store linked to $23K wallet theft</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/\">BleepingComputer: Critical Linux kernel flaw allows remote root attacks on MPTCP servers</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/\">BleepingComputer: New Android SMS of Death exploit can remotely crash unpatched phones</a></li>\n<li><a href=\"https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html\">The Hacker News: A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats</a></li>\n</ul>",
-        "markdownSource": "# 生成AI・量子・セキュリティニュース（2026年11月1日）\n\n**キーワード:** OpenAIの調達目標200億ドルとAnthropicの「ジャンク」格付け予想 / Nvidiaによるデータセンター建設融資の保証 / ダートマス大学の学務トップ辞任とAI利用の開示 / Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート / Foxconnの量子コンピュータ受託製造 / Chainalysisへのエージェント型侵入とAIで標的を格付けする情報窃取マルウェア\n\n## オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース\n\n- 今日の軸は「AIに流れ込むお金と、AIを使う人の責任が、同時に問われ始めた」ことです。OpenAIの資金調達は目標を3分の2に下げ、Anthropicは上場後に投機的等級の格付けを受けるとの予想が出ました。\n- 生成AIでは、資金調達の減速、Nvidiaが顧客のデータセンター建設融資を保証する検討、xAIのガスタービンをめぐる訴訟の続行、AIの不正を論じていたダートマス大学の学務トップが自らのAI利用の不開示で辞任した件を扱います。\n- 量子では、Quantinuumの主任科学者が唱える「速さより忠実度」と、独ユーリヒ研究センターが出した6.8ナノ秒の高速ゲートを並べ、量子計算機の受託製造で世界最大をめざすFoxconnの構想を扱います。\n- セキュリティでは、ブロックチェーン分析大手Chainalysisが「攻撃的なエージェント技術」で侵入された件、盗んだ個人データをLLMに分析させて標的を格付けする情報窃取マルウェア、直近1週間のインシデント一覧を扱います。\n\n## 生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想\n\n- OpenAIは、9月末には評価額1兆4000億ドルで300億ドルを集めると報じられ、10月22日には評価額1兆2500億ドルと伝えられていました。英フィナンシャル・タイムズ（FT）は10月30日、調達目標を200億ドルに下げ、最初の締め切りでの額はさらに少なくなる見通しだと報じました（TechCrunch、10月31日）。\n- FTによると、主導するのはアラブ首長国連邦（UAE）の投資家で、のちに富裕層向けの募集を加えて200億ドルに届かせる計画です。ウォール・ストリート・ジャーナルは、確保できたのはこれまでに110億ドルと、当初目標の半分に満たず、一部の大口投資家の反応は「冷ややか」だったと伝えました。\n- 背景には、AIインフラへの巨額支出に対するウォール街の警戒があり、これがハイテク株の大幅な売りにもつながっています。\n- 上場を申請したばかりのAnthropicについては、半導体の調達資金630億ドルの融資を主導したBlackstoneが、上場後の格付けを投機的等級の最上位「ダブルB」と予想していると、FTが報じました（TechCrunch、10月30日）。Blackstoneは以前、2027年より前に投資適格になると見ていました。\n- FTは、Anthropicがこの12か月で結んだ巨額の計算資源の契約が投資家を不安にさせていると指摘しています。投機的等級になれば、借り入れの費用は上がります。AnthropicとBlackstoneはコメントを控えました。\n\n## 生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ\n\n- Nvidiaは、英国発のデータセンター事業者Nscaleが米ウェストバージニア州に建てるAnthropic向けデータセンターの建設融資について、数十億ドル規模の保証を検討しています（The Informationが10月29日に報道、Bloombergも確認。TechCrunch、10月30日）。\n- 保証は「残存価値保証」と呼ばれる形で、Nscaleが建設費の支払いに行き詰まれば、Nvidiaが施設を一時的に引き取り、買い手と新しい借り手を探します。これまでNvidiaの支援はリースや半導体の購入が中心で、建設費まで踏み込むのは異例です。\n- Nscaleの上場申請書類によると、Anthropicは最初の建屋（460メガワット、NvidiaのVera Rubinを搭載予定）について446億ドルの契約を結び、2棟目でも約450億ドルの契約を協議しています。Nscaleは最大350億ドルの評価額での上場をめざしています。\n- 一方で、Nscaleが8月時点で動かしていた先端AI半導体は約2万5000基で、計画の約50万基に遠く及びません。建設現場からの雨水の流出で近隣の住宅が何度も浸水し、英国の計画地では送電網の接続が2030年代にずれ込んで、Microsoftが今月撤退しました。\n- The Informationによると、Nvidiaが新興クラウド事業者や大口顧客に出した投資と信用補完は約1700億ドルにのぼります。CNBCによると、CoreWeave、Nebius、IRENの株価は10月にそれぞれ30％超下落しました。\n- 同じ週、連邦地裁のデブラ・ブラウン判事は、xAIのデータセンター「Colossus」の電源をめぐりNAACPが大気浄化法違反で訴えた裁判で、xAIによる訴え却下の申し立てを退けました（TechCrunch、10月31日）。10月には司法省の同様の申し立ても退けられています。\n- 原告側の南部環境法センターは、xAIが少なくとも35基の燃焼タービンなどを、建設と運転の許可を取らずに動かしたと主張しています。xAIは「タービンは移動式なので許可は不要」「市民訴訟の規定は違憲」と反論しましたが、判事はミシシッピ州の大気計画のもとで移動式には当たらないとし、市民訴訟の規定も合憲と判断しました。\n\n## 生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任\n\n- 米ダートマス大学の学務担当副学長（プロボスト）サンティアゴ・シュネル氏が辞任しました。大学の諮問委員会が、同氏が学術論文と米紙ワシントン・ポストへの寄稿で、出版元が求めていたAI利用の開示をしなかったと認定したためです（Ars Technica、10月30日）。\n- その寄稿は8月9日付の「大学はAIによる不正と闘っている。だが、もっと深い問題がある」でした。\n- 委員会は同氏の調査への協力を「不十分」と記しています。大学のノートパソコンは提出したものの、個人のLLMアカウントの記録は出さず、委員会との面談にも応じませんでした。\n- 大学経由で使っていたClaudeの法人アカウントの記録からは、論文の推敲、コードの不具合の修正、図の作成や編集に使っていたことが分かりました。投稿前に「非線形化学動力学の専門家の査読者として、査読報告を書いて」と頼んだ例もあります。\n- 委員会の報告書には、別の論文原稿をClaudeに読ませて「この論文にはAIが書いた痕跡が多くあるか」と尋ね、その提案に沿って直した原稿を投稿していた記録もあります。AIの痕跡を隠そうとしたのではないかという疑問を招くやり取りです。\n- シュネル氏は、AIは文章を磨く道具として使っただけで、こうした編集に開示が必要だとは理解していなかったと説明しています。一方、9月に出した別の論文では、GPT-5.6 Proに構成案や下書きの一部を作らせたことを詳しく記し、「貢献と著者であることは別の役割だ」と論じていました。\n- ベイロック学長はAIの活用を広げる方針を変えず、指導者は学生に求めるのと同じ透明性を示すべきだとしています。週末の大学の会議で示された調査では、大学生の70％が「AIのせいで持ち帰りの課題が不公平になった」と答え、39％が周りが使うので自分も使わざるを得ないと感じていました。\n\n## 量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート\n\n- 米Quantinuumの主任科学者ハリー・ブールマン氏は、技術ブログで論考「量子競争は忠実度第一で」を公開しました。ゲートを速くしても誤り訂正が効く水準の正確さがなければ、誤りを速く量産するだけだと主張しています（Quantum Computing Report、10月30日）。\n- 同氏によると、超伝導方式は小さな回路では1秒あたりの演算数で勝ちますが、実用規模では誤り緩和のために何度もサンプリングを重ねる必要があり、実効的な速度は数千倍遅くなります。物理的な誤りが少なければ、誤り訂正に要る量子ビットの数と符号の大きさを大きく減らせるとしています。\n- ただ、イオンを移動させる方式のゲートは数十から数百マイクロ秒かかり、ナノ秒単位の超伝導方式より桁違いに遅いのが現状です。2029年に予定する誤り耐性機「Apollo」を競争力のあるものにするには、イオンの輸送や冷却、実時間の復号を速める必要があります。\n- 同じころ、独ユーリヒ研究センター、アーヘン工科大学、ケルン大学のチームは、超伝導量子ビットで1回6.8ナノ秒、忠実度99.98％超の1量子ビットゲートを実現したと、英科学誌Nature Communicationsに発表しました。\n- 速く操作しようとマイクロ波を強めると、量子ビットが計算に使わない高い準位へ漏れ出します。チームは「R2D」というパルスの整形法で、この漏れを標準的な手法（DRAG）の20分の1未満に抑えました。\n- ただし実験は1個の量子ビットでの成果で、多数の量子ビットを並べたチップでは、隣の量子ビットへの干渉や周波数の混雑が課題として残ります。\n\n## 量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす\n\n- 台湾のFoxconn（鴻海精密工業）の劉揚偉（ヤング・リウ）会長は米CNBCのインタビューで、量子計算機を開発する企業から製造を請け負い、世界最大の量子コンピュータ製造会社になりたいと語りました（The Quantum Insider、10月30日）。\n- 劉会長は「われわれは製造に集中する。技術を持たずに、世界最大の量子コンピュータメーカーになれればと思う」と述べ、量子計算機の各ブランドのために機械を作る形を描いています。\n- 商用化には「少なくともあと2年かかり、これは当社だけでなく業界全体の話だ」と述べました。\n- 量子計算機は汎用の計算機ではなく、特定の計算を速める加速装置であり、CPUやGPUに置き換わるものではないとも説明しています。\n- 費用の壁の例として、極低温を保つ必要から、手で示した長さのケーブル1本が1000ドルを超えることもあると挙げました。性能の優位を実測で示した発言ではなく、受託製造の巨人が量子の部品と組み立てに商機を見ているという意思表明です。\n\n## セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される\n\n- 暗号資産の流れを追跡するブロックチェーン分析大手の米Chainalysisは10月30日、外部の攻撃者が今月、「攻撃的なエージェント技術」を使って社内のシステムとツールに入り込んだと公表しました（BleepingComputer、10月31日）。\n- 流出したのは、利用者のID、氏名、メールアドレス、利用組織内での役割の区分です。同社は、捜査の内容、認証情報、セッションの鍵に不正にアクセスされた形跡はないとしています。\n- 侵入口、悪用された脆弱性、入られていた期間は明らかにしていません。「エージェント技術」が既存の攻撃用フレームワークなのか独自のAIエージェントなのかも説明がなく、攻撃者の特定もしていません。\n- 同社は外部の専門家と調べるとともに、LLMを使ってプラットフォーム全体の安全性を見直しています。先週のBinanceの流出とは無関係だとしています。\n- 顧客には2段階認証を有効にし、身に覚えのないパスワード再設定の要求に注意するよう呼びかけました。資金の回収や採用をうたってChainalysisを名乗る詐欺にも警戒を求めています。\n\n## セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け\n\n- 米Cisco Talosの研究者は、盗んだ個人データをLLMに分析させ、被害者の素性を自動で洗い出す情報窃取マルウェア「Volta-Autodoxer」を見つけました（WIRED、10月31日）。\n- Voltaは、ブラウザーに保存されたパスワード、MicrosoftのOAuthトークン、クッキー、クレジットカード、暗号資産ウォレットの復元フレーズに加え、Discord、Telegram、Steam、Robloxのログイン状態を集めます。続いてGmailなどを調べ、領収書や注文履歴から住所や生活習慣を割り出します。\n- 集めた資料は、複数のAIに要求を中継するOpenRouterを通じて、既定ではAnthropicのClaude Opus 4.6に送られます。断られた場合に備え、Moonshot AIのKimi K2、GoogleのGemini 2.5 Flashへと順に切り替える仕組みです。\n- 240語の指示文は、LLMに「法医学の情報分析官」として標的の評価書を書かせます。「この人物の価値」「身の守り方」をまとめさせ、Wi-Fiのパスワードが名字と同じかといった点まで照らし合わせるよう求めています。\n- Talosのライアン・フェターマン氏は、指示文は露骨に悪意が見えないよう作られていると指摘します。AIなしでも窃取は動き、特定の攻撃者向けではなく販売用に作られた可能性を示す手がかりもあります。実際の攻撃で使われたかは追跡していません。\n- 同氏は、トークンには期限があり、パスワードは変えられるので、価値の高い標的を早く選べるほど攻撃の成功率が上がると説明しています。高度な能力が、技術の低い攻撃者にも手の届くものになっています。\n\n## セキュリティ：最近のインシデント一覧\n\n- クラウドのアプリ基盤Northflank（10月30日公表／侵害による顧客のAI用APIキーの不正利用）：セキュリティ企業Wizの通知で発覚。複数の顧客がAIのAPIキーの不正利用を報告し、同社は「すべての環境変数が復号されたとみなし、鍵を無効化・再発行せよ」と指示した。侵入経路は未公表。Wizは10月にAI開発基盤で少なくとも9件の事案を確認し、うち2件では盗まれた認証情報でAmazon Bedrockが約250万回呼び出され、約10万ドル分が使われた\n- Cisco Catalyst SD-WAN（10月29日報告／既知の脆弱性を突いた新型マルウェア「KeyDrift」）：Cisco Talosによると、新たに確認された攻撃集団UAT-11473が、2月に修正済みの認証回避の脆弱性CVE-2026-20127を使い、制御通信を盗み見てIPsecの暗号鍵とみられるデータを抜き出していた。標的は宇宙・衛星、防衛・航空宇宙、政策研究の組織\n- iPhone向けの偽アプリ「Padre Terminal」（10月25〜29日／暗号資産の抜き取り）：ウェブ版しかないミームコイン取引サービスを装ってApp Storeに並び、Solanaのウォレット27個から約2万3000ドルが抜かれた（アプリ経由と確認できたのは1件）。アプリは現在削除されている\n- Linuxカーネル（10月30日報道／脆弱性CVE-2026-98432）：TCPの接続処理の競合状態による解放後使用。カーネルのCVE担当はCVSS 9.8、Red Hatは5.9と評価が割れた。Anthropicによると、同社の研究者が未公開のClaudeのモデルを使い、MPTCPを受け付けるサーバーで約53分で管理者権限を奪う攻撃コードを作った。実際の悪用は未確認で、Ubuntuなどは修正の準備中\n- Android「SMS of Death」（10月31日報道／脆弱性CVE-2026-58882の実証コード公開）：細工したWAPプッシュのSMSを受け取るだけで電話の処理が落ち、緊急通報を含む通話が切れる。約20通で再起動を繰り返し、初期化が必要になった端末もあった。Android 14〜17は10月の更新で修正済み、12と13は未修正。実際の悪用は報告されていない\n- ChatGPTの共有リンク（10月18日報告、8日後に修正／他人のセッションでのコード実行）：セキュリティ企業Parameterによると、細工した共有リンクを開いたログイン中の利用者のセッションで攻撃者のコードが動き、非公開の会話を読める状態だった。OpenAIは最も深刻な「P1」に分類した\n- 対策：AI開発の基盤に預けたAPIキーは、通知が来たらすべて作り直し、AIサービスの利用料の記録を確かめてください。Androidは10月の更新を当て、ウェブ版しかないサービスの「アプリ」は入れないことが、今週の備えです。\n\n## まとめ\n\n- OpenAIは調達目標を200億ドルに下げ、Anthropicには投機的等級の格付け予想が出ました。Nvidiaは顧客のデータセンター建設融資の保証まで検討し、xAIのガスタービンをめぐる訴訟は審理に進みます。\n- ダートマス大学では、AIの不正を論じていた学務トップが、自らのAI利用を開示しなかったとして辞任しました。\n- 量子では、Quantinuumが「速さより忠実度」を唱え、ユーリヒのチームは6.8ナノ秒で99.98％超の高速ゲートを示しました。Foxconnは技術を持たない受託製造で世界最大をめざします。\n- セキュリティでは、Chainalysisがエージェント型の攻撃で侵入され、Voltaは盗んだ個人データをLLMに読ませて標的を選んでいました。\n\n## 参考ソース\n\n- [TechCrunch: OpenAI reportedly lowers funding target for new round](https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/)\n- [TechCrunch: Anthropic expected to receive high 'junk' rating from credit agencies following IPO, FT report says](https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/)\n- [TechCrunch: Nvidia weighs playing the cosigner for Nscale's AI data center in West Virginia](https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/)\n- [TechCrunch: Judge allows NAACP lawsuit over xAI data center pollution to move forward](https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/)\n- [Ars Technica: Dartmouth's provost warned us about AI cheating—but his own AI use cost him his job](https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/)\n- [Quantum Computing Report: Quantinuum Chief Scientist Argues Physical Fidelity Trumps Gate Speed in Fault-Tolerant Scaling Race](https://quantumcomputingreport.com/quantinuum-chief-scientist-argues-physical-fidelity-trumps-gate-speed-in-fault-tolerant-scaling-race/)\n- [Quantum Computing Report: Forschungszentrum Jülich Demonstrates 6.8-Nanosecond Single-Qubit Gates with > 99.98% Fidelity via Multi-Photon Leakage Suppression](https://quantumcomputingreport.com/forschungszentrum-julich-demonstrates-6-8-nanosecond-single-qubit-gates-with-99-98-fidelity-via-multi-photon-leakage-suppression/)\n- [The Quantum Insider: Foxconn Aims to Become World's Largest Quantum Computer Manufacturer](https://thequantuminsider.com/2026/10/30/foxconn-aims-to-become-worlds-largest-quantum-computer-manufacturer/)\n- [BleepingComputer: Chainalysis discloses data breach from \"offensive agentic techniques\"](https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/)\n- [The Hacker News: Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data](https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html)\n- [WIRED: Spooky New Infostealer Malware Uses AI to 'Autodox' Victims](https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/)\n- [BleepingComputer: Northflank security breach leads to abuse of customers' AI API keys](https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/)\n- [BleepingComputer: Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware](https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/)\n- [BleepingComputer: Fake crypto app on Apple App Store linked to $23K wallet theft](https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/)\n- [BleepingComputer: Critical Linux kernel flaw allows remote root attacks on MPTCP servers](https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/)\n- [BleepingComputer: New Android SMS of Death exploit can remotely crash unpatched phones](https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/)\n- [The Hacker News: A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats](https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html)\n",
-        "timeline": {
-          "version": 1,
-          "source": "tts_voicevox",
-          "fps": 30,
-          "totalFrames": 27026,
-          "audioDurationSec": 900.855333,
-          "cues": [
-            {
-              "speaker": "A",
-              "text": "2026年11月1日、生成エーアイ・量子・セキュリティニュースを始めるのだ。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 18,
-              "endFrame": 264
-            },
-            {
-              "speaker": "B",
-              "text": "今日の軸は、エーアイに流れ込むお金と、エーアイを使う人の責任が、同時に問われ始めたことです。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 272,
-              "endFrame": 502
-            },
-            {
-              "speaker": "A",
-              "text": "お金の方は、何が起きているのだ？",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 510,
-              "endFrame": 605
-            },
-            {
-              "speaker": "B",
-              "text": "オープンエーアイは資金調達の目標を3分の2に下げ、上場を申請したアンソロピックには、投機的等級の格付けがつくという予想が出ました。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 613,
-              "endFrame": 913
-            },
-            {
-              "speaker": "A",
-              "text": "責任の方は、大学の話なのだ？",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 921,
-              "endFrame": 1023
-            },
-            {
-              "speaker": "B",
-              "text": "ええ。エーアイによる不正を新聞で論じていたダートマス大学の学務トップが、自分のエーアイ利用を開示しなかったとして辞任しました。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1031,
-              "endFrame": 1323
-            },
-            {
-              "speaker": "A",
-              "text": "量子とセキュリティも気になるのだ。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1330,
-              "endFrame": 1400
-            },
-            {
-              "speaker": "B",
-              "text": "量子は「速さか正確さか」の論争と、鴻海の受託製造の構想です。セキュリティでは、盗んだ個人データをエーアイに読ませて標的を選ぶマルウェアが見つかりました。",
-              "section": "オープニング：2026年11月1日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1407,
-              "endFrame": 1772
-            },
-            {
-              "speaker": "B",
-              "text": "オープンエーアイは9月末、評価額1兆4000億ドルで300億ドルを集めると報じられていました。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 1790,
-              "endFrame": 2000
-            },
-            {
-              "speaker": "A",
-              "text": "それが、どこまで下がったのだ？",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2008,
-              "endFrame": 2087
-            },
-            {
-              "speaker": "B",
-              "text": "フィナンシャル・タイムズによると、目標は200億ドルです。最初の締め切りで集まる分は、さらに少ない見通しです。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2095,
-              "endFrame": 2338
-            },
-            {
-              "speaker": "A",
-              "text": "今の時点で、実際にはいくら集まっているのだ？",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2346,
-              "endFrame": 2473
-            },
-            {
-              "speaker": "B",
-              "text": "ウォール・ストリート・ジャーナルによると110億ドルで、当初目標の半分に届きません。一部の大口投資家の反応は「冷ややか」だったそうです。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2481,
-              "endFrame": 2793
-            },
-            {
-              "speaker": "A",
-              "text": "誰が中心になって出すのだ？",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2801,
-              "endFrame": 2876
-            },
-            {
-              "speaker": "B",
-              "text": "主導するのはアラブ首長国連邦の投資家です。あとから富裕層向けの募集を足して、200億ドルに届かせる計画です。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 2883,
-              "endFrame": 3134
-            },
-            {
-              "speaker": "A",
-              "text": "評価額は1兆ドル超と言われていたのに、お財布の口はしまり始めたのだ。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 3142,
-              "endFrame": 3327
-            },
-            {
-              "speaker": "B",
-              "text": "ウォール街ではエーアイのインフラへの巨額支出が警戒され、ハイテク株の大きな売りにもつながっています。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 3334,
-              "endFrame": 3540
-            },
-            {
-              "speaker": "A",
-              "text": "アンソロピックの「ジャンク」というのは、ずいぶん強い言葉なのだ。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 3548,
-              "endFrame": 3718
-            },
-            {
-              "speaker": "B",
-              "text": "半導体の調達資金630億ドルの融資を主導したブラックストーンが、上場後の格付けを投機的等級の最上位、ダブルビーと予想しました。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 3725,
-              "endFrame": 4048
-            },
-            {
-              "speaker": "A",
-              "text": "前はもっと高く見ていたのだ？",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 4055,
-              "endFrame": 4132
-            },
-            {
-              "speaker": "B",
-              "text": "以前は、2027年より前に投資適格に上がると見ていました。この12か月の巨額の計算資源の契約が、投資家を不安にさせているとされます。",
-              "section": "生成AIと資金：OpenAIは調達目標を200億ドルへ下げ、Anthropicには「ジャンク」格付けの予想",
-              "startFrame": 4139,
-              "endFrame": 4467
-            },
-            {
-              "speaker": "A",
-              "text": "お金を貸す側が慎重になると、誰が支えるのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 4484,
-              "endFrame": 4621
-            },
-            {
-              "speaker": "B",
-              "text": "半導体を売るエヌビディアです。エヌスケールがウェストバージニア州に建てるアンソロピック向けデータセンターの、数十億ドルの建設融資を保証する方向で協議しています。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 4629,
-              "endFrame": 4971
-            },
-            {
-              "speaker": "A",
-              "text": "もし建設が行き詰まったら、どうなるのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 4979,
-              "endFrame": 5084
-            },
-            {
-              "speaker": "B",
-              "text": "エヌビディアが施設を一時的に引き取り、買い手と新しい借り手を探します。これまでの支援はリースや半導体の購入が中心で、建設費まで踏み込むのは異例です。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 5091,
-              "endFrame": 5444
-            },
-            {
-              "speaker": "A",
-              "text": "アンソロピックの契約は、どれくらいの規模なのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 5451,
-              "endFrame": 5574
-            },
-            {
-              "speaker": "B",
-              "text": "最初の建屋は460メガワットで、446億ドルの契約です。2棟目でも約450億ドルを協議しています。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 5582,
-              "endFrame": 5871
-            },
-            {
-              "speaker": "A",
-              "text": "計画は巨大なのに、現場は順調なのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 5879,
-              "endFrame": 6001
-            },
-            {
-              "speaker": "B",
-              "text": "8月時点で動いていた先端半導体は約2万5000基で、計画の約50万基に遠く及びません。工事現場からの雨水で、近くの住宅が何度も浸水しました。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 6008,
-              "endFrame": 6381
-            },
-            {
-              "speaker": "A",
-              "text": "英国の計画地では、マイクロソフトが撤退したのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 6389,
-              "endFrame": 6528
-            },
-            {
-              "speaker": "B",
-              "text": "送電網の接続が2030年代にずれ込んだためです。エヌビディアが新興クラウドや大口顧客に出した投資と信用の支えは、約1700億ドルにのぼります。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 6536,
-              "endFrame": 6880
-            },
-            {
-              "speaker": "A",
-              "text": "イーロン・マスク氏のエックスエーアイの裁判にも、動きがあったのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 6888,
-              "endFrame": 7041
-            },
-            {
-              "speaker": "B",
-              "text": "データセンター「コロッサス」の電源をめぐり、全米黒人地位向上協会が大気浄化法違反で訴えた裁判です。デブラ・ブラウン判事が、エックスエーアイの却下の申し立てを退けました。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 7049,
-              "endFrame": 7481
-            },
-            {
-              "speaker": "A",
-              "text": "何が問題になっているのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 7488,
-              "endFrame": 7562
-            },
-            {
-              "speaker": "B",
-              "text": "原告は、少なくとも35基の燃焼タービンを、建設と運転の許可なしで動かしたと主張しています。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 7570,
-              "endFrame": 7794
-            },
-            {
-              "speaker": "A",
-              "text": "エックスエーアイは、どう反論したのだ？",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 7802,
-              "endFrame": 7902
-            },
-            {
-              "speaker": "B",
-              "text": "タービンは移動式だから許可は要らない、市民が起こす訴訟の規定は違憲だ、という主張です。判事はミシシッピ州の大気計画では移動式に当たらないとし、規定も合憲と判断しました。",
-              "section": "生成AIとデータセンター：Nvidiaが建設融資の保証を検討、xAIのガスタービン訴訟は審理へ",
-              "startFrame": 7910,
-              "endFrame": 8305
-            },
-            {
-              "speaker": "B",
-              "text": "米ダートマス大学で学務を統括する副学長、サンティアゴ・シュネル氏が辞任しました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 8323,
-              "endFrame": 8511
-            },
-            {
-              "speaker": "A",
-              "text": "エーアイの不正を論じていた人なのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 8518,
-              "endFrame": 8612
-            },
-            {
-              "speaker": "B",
-              "text": "8月9日のワシントン・ポストへの寄稿は「大学はエーアイによる不正と闘っている。だが、もっと深い問題がある」という題でした。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 8620,
-              "endFrame": 8912
-            },
-            {
-              "speaker": "A",
-              "text": "その寄稿にも、エーアイを使っていたのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 8919,
-              "endFrame": 9030
-            },
-            {
-              "speaker": "B",
-              "text": "大学の諮問委員会は、学術論文とその寄稿で、出版元が求める開示をせずにエーアイを使ったと認定しました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 9037,
-              "endFrame": 9294
-            },
-            {
-              "speaker": "A",
-              "text": "何に使ったかは、どうして分かったのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 9301,
-              "endFrame": 9402
-            },
-            {
-              "speaker": "B",
-              "text": "大学経由で使っていたクロードの法人アカウントの記録が残っていました。論文の推敲、コードの不具合の修正、図の作成に使っていたことが分かりました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 9409,
-              "endFrame": 9746
-            },
-            {
-              "speaker": "A",
-              "text": "投稿前に、査読者の役までさせていたらしいのだ。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 9753,
-              "endFrame": 9886
-            },
-            {
-              "speaker": "B",
-              "text": "「非線形化学動力学の専門家として査読報告を書いて」と頼んでいます。さらに、原稿にエーアイが書いた痕跡が多くあるかを尋ね、その提案どおりに直して投稿していました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 9893,
-              "endFrame": 10282
-            },
-            {
-              "speaker": "A",
-              "text": "痕跡を消したように見えてしまうのだ。本人はどう説明しているのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 10289,
-              "endFrame": 10456
-            },
-            {
-              "speaker": "B",
-              "text": "文章を磨く道具として使っただけで、こうした編集に開示が要るとは理解していなかった、と述べています。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 10463,
-              "endFrame": 10680
-            },
-            {
-              "speaker": "A",
-              "text": "でも、別の論文ではちゃんと書いていたのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 10688,
-              "endFrame": 10802
-            },
-            {
-              "speaker": "B",
-              "text": "9月の論文では、ジーピーティー5.6プロに構成案や下書きの一部を作らせたと詳しく書き、「貢献と著者であることは別の役割だ」と論じていました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 10810,
-              "endFrame": 11141
-            },
-            {
-              "speaker": "A",
-              "text": "開示の大切さを書いた本人が、別の場面では書かなかったのだ。学生はどう感じているのだ？",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 11148,
-              "endFrame": 11387
-            },
-            {
-              "speaker": "B",
-              "text": "週末の会議で示された調査では、大学生の70％が、エーアイのせいで持ち帰りの課題が不公平になったと答えています。39％は、周りが使うので自分も使わざるを得ないと感じていました。",
-              "section": "生成AIと大学：AIの不正を論じたダートマス大学の学務トップ、自らのAI利用を開示せず辞任",
-              "startFrame": 11394,
-              "endFrame": 11845
-            },
-            {
-              "speaker": "A",
-              "text": "量子の話なのだ。速さか正確さか、というのは何の論争なのだ？",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 11863,
-              "endFrame": 12042
-            },
-            {
-              "speaker": "B",
-              "text": "米クオンティニュアムの主任科学者ハリー・ブールマン氏が、「量子競争は忠実度第一で」という論考を出しました。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 12049,
-              "endFrame": 12299
-            },
-            {
-              "speaker": "A",
-              "text": "速いほうが良さそうに聞こえるのだ。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 12307,
-              "endFrame": 12387
-            },
-            {
-              "speaker": "B",
-              "text": "同氏は、誤り訂正が効く正確さがないままゲートを速くしても、誤りを速く量産するだけだと主張しています。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 12394,
-              "endFrame": 12639
-            },
-            {
-              "speaker": "A",
-              "text": "超伝導方式のほうが、ずっと速いはずなのだ。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 12646,
-              "endFrame": 12768
-            },
-            {
-              "speaker": "B",
-              "text": "小さな回路ならそうです。ただ実用規模では誤りを抑えるために何度も測り直す必要があり、実効的には数千倍遅くなる、というのが同氏の見立てです。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 12776,
-              "endFrame": 13120
-            },
-            {
-              "speaker": "A",
-              "text": "イオンを使う自分たちの方式にも、弱みはあるのだ？",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 13127,
-              "endFrame": 13262
-            },
-            {
-              "speaker": "B",
-              "text": "イオンを動かす方式のゲートは数十から数百マイクロ秒かかり、ナノ秒単位の超伝導より桁違いに遅いのです。2029年の誤り耐性機アポロまでに、イオンの輸送や冷却を速める必要があります。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 13270,
-              "endFrame": 13723
-            },
-            {
-              "speaker": "A",
-              "text": "同じころ、超伝導の側からも速さの記録が出たのだ。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 13730,
-              "endFrame": 13869
-            },
-            {
-              "speaker": "B",
-              "text": "ドイツのユーリヒ研究センターなどのチームが、1回6.8ナノ秒で忠実度99.98％超の1量子ビットゲートを、ネイチャー・コミュニケーションズに発表しました。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 13876,
-              "endFrame": 14260
-            },
-            {
-              "speaker": "A",
-              "text": "速くすると、何が困るのだ？",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 14268,
-              "endFrame": 14358
-            },
-            {
-              "speaker": "B",
-              "text": "マイクロ波を強めると、量子ビットが計算に使わない高い準位へ漏れ出します。「アールツーディー」というパルスの整形法で、この漏れを従来の手法の20分の1未満に抑えました。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 14365,
-              "endFrame": 14750
-            },
-            {
-              "speaker": "A",
-              "text": "速さと正確さを、両方とりにいったのだ。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 14758,
-              "endFrame": 14866
-            },
-            {
-              "speaker": "B",
-              "text": "ただし量子ビット1個での成果です。多数を並べたチップでは、隣への干渉や周波数の混雑が残る課題です。",
-              "section": "量子コンピュータ：速さか正確さか、Quantinuumの「忠実度第一」とユーリヒの6.8ナノ秒ゲート",
-              "startFrame": 14874,
-              "endFrame": 15114
-            },
-            {
-              "speaker": "A",
-              "text": "世界最大の電子機器の受託製造会社、鴻海が量子にも乗り出すのだ？",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 15132,
-              "endFrame": 15319
-            },
-            {
-              "speaker": "B",
-              "text": "ヤング・リウ会長が米シーエヌビーシーに、量子計算機の受託製造で世界最大をめざすと語りました。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 15327,
-              "endFrame": 15558
-            },
-            {
-              "speaker": "A",
-              "text": "自分で量子計算機を開発するのではないのだ？",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 15566,
-              "endFrame": 15686
-            },
-            {
-              "speaker": "B",
-              "text": "会長は「技術を持たずに、世界最大の量子コンピューターメーカーになれれば」と述べ、各ブランドのために機械を作る形を描いています。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 15694,
-              "endFrame": 15994
-            },
-            {
-              "speaker": "A",
-              "text": "量子計算機は、いつ商売になるのだ？",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16001,
-              "endFrame": 16108
-            },
-            {
-              "speaker": "B",
-              "text": "「少なくともあと2年。これは当社だけでなく業界全体の話だ」と述べました。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16116,
-              "endFrame": 16289
-            },
-            {
-              "speaker": "A",
-              "text": "会長は、普通のパソコンの代わりになると見ているのだ？",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16297,
-              "endFrame": 16433
-            },
-            {
-              "speaker": "B",
-              "text": "いいえ。特定の計算を速める加速装置で、シーピーユーやジーピーユーに置き換わるものではないと説明しています。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16440,
-              "endFrame": 16687
-            },
-            {
-              "speaker": "A",
-              "text": "作るとなると、お金もかかりそうなのだ。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16695,
-              "endFrame": 16796
-            },
-            {
-              "speaker": "B",
-              "text": "極低温を保つ必要から、手で示した長さのケーブル1本が1000ドルを超えることもあるそうです。",
-              "section": "量子コンピュータ：Foxconn、「技術を持たない世界最大の量子コンピュータ製造会社」をめざす",
-              "startFrame": 16804,
-              "endFrame": 17000
-            },
-            {
-              "speaker": "A",
-              "text": "セキュリティなのだ。犯罪のお金を追いかける会社が、狙われたのだ？",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 17018,
-              "endFrame": 17185
-            },
-            {
-              "speaker": "B",
-              "text": "暗号資産の流れを分析する米チェイナリシスが10月30日、外部の攻撃者が今月、「攻撃的なエージェント技術」で社内のシステムとツールに入ったと公表しました。",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 17193,
-              "endFrame": 17564
-            },
-            {
-              "speaker": "A",
-              "text": "何が漏れたのだ？",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 17571,
-              "endFrame": 17620
-            },
-            {
-              "speaker": "B",
-              "text": "利用者のアイディー、氏名、メールアドレス、利用組織の中での役割の区分です。捜査の内容や認証情報に触れられた形跡はないとしています。",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 17627,
-              "endFrame": 17953
-            },
-            {
-              "speaker": "A",
-              "text": "エージェント技術というのは、具体的に何なのだ？",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 17960,
-              "endFrame": 18084
-            },
-            {
-              "speaker": "B",
-              "text": "説明はありません。侵入口や入られていた期間も公表しておらず、先週のバイナンスの流出とは無関係だとしています。",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 18091,
-              "endFrame": 18361
-            },
-            {
-              "speaker": "A",
-              "text": "利用者は、何に気をつければいいのだ？",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 18369,
-              "endFrame": 18469
-            },
-            {
-              "speaker": "B",
-              "text": "2段階認証を有効にし、身に覚えのないパスワード再設定の要求に注意することです。資金の回収をうたってチェイナリシスを名乗る詐欺にも警戒が要ります。",
-              "section": "セキュリティとAI：Chainalysis、「攻撃的なエージェント技術」で内部ツールに侵入される",
-              "startFrame": 18477,
-              "endFrame": 18806
-            },
-            {
-              "speaker": "B",
-              "text": "シスコのタロスの研究者が、盗んだ個人データをエーアイに分析させる情報窃取マルウェア「ボルタ・オートドクサー」を見つけました。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 18824,
-              "endFrame": 19104
-            },
-            {
-              "speaker": "A",
-              "text": "まず、何を盗むのだ？",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19112,
-              "endFrame": 19186
-            },
-            {
-              "speaker": "B",
-              "text": "ブラウザーに保存されたパスワード、クッキー、カード情報、暗号資産の復元フレーズに加え、ディスコードやロブロックスのログイン状態です。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19193,
-              "endFrame": 19502
-            },
-            {
-              "speaker": "A",
-              "text": "そこからさらに、深く掘るのだ？",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19510,
-              "endFrame": 19597
-            },
-            {
-              "speaker": "B",
-              "text": "ジーメールなどを調べて、領収書や注文履歴から住所や生活習慣を割り出します。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19605,
-              "endFrame": 19788
-            },
-            {
-              "speaker": "A",
-              "text": "集めた資料は、どのエーアイに送られるのだ？",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19795,
-              "endFrame": 19908
-            },
-            {
-              "speaker": "B",
-              "text": "既定ではクロード・オーパス4.6です。断られたら、ムーンショットのキミ・ケーツー、グーグルのジェミニ2.5フラッシュへと順に切り替えます。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 19916,
-              "endFrame": 20222
-            },
-            {
-              "speaker": "A",
-              "text": "断られる前提で、逃げ道まで用意しているのだ。指示はどんな中身なのだ？",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 20229,
-              "endFrame": 20424
-            },
-            {
-              "speaker": "B",
-              "text": "「法医学の情報分析官」として評価書を書かせ、「この人物の価値」や「身の守り方」をまとめさせます。ワイファイのパスワードが名字と同じかまで照らし合わせます。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 20431,
-              "endFrame": 20812
-            },
-            {
-              "speaker": "A",
-              "text": "エーアイの使い方が、そのまま身元の洗い出しになっているのだ。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 20819,
-              "endFrame": 20967
-            },
-            {
-              "speaker": "B",
-              "text": "タロスのフェターマン氏は、トークンには期限があるので、価値の高い標的を早く選べるほど攻撃が成功しやすくなると説明しています。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 20974,
-              "endFrame": 21253
-            },
-            {
-              "speaker": "A",
-              "text": "エーアイが無いと、動かないのだ？",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 21260,
-              "endFrame": 21349
-            },
-            {
-              "speaker": "B",
-              "text": "エーアイ抜きでも窃取は動きます。販売用に作られた可能性を示す手がかりがあり、実際の攻撃で使われたかは追跡していないそうです。",
-              "section": "セキュリティとAI：情報窃取マルウェア「Volta-Autodoxer」、盗んだデータをLLMに分析させ標的を格付け",
-              "startFrame": 21356,
-              "endFrame": 21648
-            },
-            {
-              "speaker": "A",
-              "text": "最後は、この1週間のインシデント一覧なのだ。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 21666,
-              "endFrame": 21789
-            },
-            {
-              "speaker": "B",
-              "text": "クラウド基盤ノースフランクが10月30日、侵害を公表しました。複数の顧客が、預けていたエーアイのエーピーアイキーを勝手に使われたと報告しています。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 21797,
-              "endFrame": 22140
-            },
-            {
-              "speaker": "A",
-              "text": "同じような被害は、ほかでも起きているのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 22148,
-              "endFrame": 22258
-            },
-            {
-              "speaker": "B",
-              "text": "ウィズは10月、エーアイ開発の基盤で少なくとも9件の事案を確認しました。うち2件では、盗まれた認証情報で約10万ドル分のエーアイが使われました。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 22265,
-              "endFrame": 22614
-            },
-            {
-              "speaker": "A",
-              "text": "シスコのネットワーク機器も狙われたのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 22621,
-              "endFrame": 22717
-            },
-            {
-              "speaker": "B",
-              "text": "2月に修正済みの脆弱性を突き、新型マルウェア「キードリフト」で暗号鍵とみられるデータを抜いていました。標的は宇宙や防衛、政策研究の組織です。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 22725,
-              "endFrame": 23101
-            },
-            {
-              "speaker": "A",
-              "text": "アップストアに偽のアプリが並んでいたのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 23109,
-              "endFrame": 23212
-            },
-            {
-              "speaker": "B",
-              "text": "ウェブ版しかない暗号資産の取引サービスを装ったアプリで、ウォレット27個から約2万3000ドルが抜かれました。アプリは削除されています。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 23220,
-              "endFrame": 23518
-            },
-            {
-              "speaker": "A",
-              "text": "リナックスの深刻な欠陥では、エーアイが攻撃コードを書いたのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 23525,
-              "endFrame": 23696
-            },
-            {
-              "speaker": "B",
-              "text": "アンソロピックによると、研究者が使った未公開のクロードのモデルが、約53分で管理者権限を奪う攻撃コードを作りました。実際の悪用は確認されていません。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 23704,
-              "endFrame": 24066
-            },
-            {
-              "speaker": "A",
-              "text": "アンドロイドの「死のエスエムエス」というのは、何なのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 24074,
-              "endFrame": 24227
-            },
-            {
-              "speaker": "B",
-              "text": "細工したメッセージを受け取るだけで電話の機能が落ち、緊急通報まで切れます。アンドロイド12と13はまだ修正されていません。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 24235,
-              "endFrame": 24508
-            },
-            {
-              "speaker": "A",
-              "text": "チャットジーピーティーの共有リンクにも、穴があったのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 24516,
-              "endFrame": 24650
-            },
-            {
-              "speaker": "B",
-              "text": "細工したリンクを開くと、非公開の会話を読まれるおそれがありました。報告から8日で修正され、オープンエーアイは最も深刻な等級に分類しました。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 24658,
-              "endFrame": 24984
-            },
-            {
-              "speaker": "A",
-              "text": "エーアイの鍵も、スマホも、共有リンクも、身近なところが入り口になっているのだ。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 24992,
-              "endFrame": 25199
-            },
-            {
-              "speaker": "B",
-              "text": "エーアイ開発の基盤から通知が来たら鍵をすべて作り直し、アンドロイドは10月の更新を当ててください。ウェブ版しかないサービスのアプリは入れないことです。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 25206,
-              "endFrame": 25523
-            },
-            {
-              "speaker": "A",
-              "text": "今日は、エーアイに流れ込むお金と、エーアイを使う人の責任の話だったのだ。",
-              "section": "まとめ",
-              "startFrame": 25541,
-              "endFrame": 25748
-            },
-            {
-              "speaker": "B",
-              "text": "オープンエーアイは調達目標を200億ドルに下げ、エヌビディアは顧客の建設融資の保証まで検討しています。ダートマス大学では、開示を怠った学務トップが辞任しました。",
-              "section": "まとめ",
-              "startFrame": 25756,
-              "endFrame": 26127
-            },
-            {
-              "speaker": "A",
-              "text": "量子では、忠実度第一の主張と6.8ナノ秒のゲートがぶつかって、鴻海が受託製造に名乗りを上げたのだ。",
-              "section": "まとめ",
-              "startFrame": 26134,
-              "endFrame": 26417
-            },
-            {
-              "speaker": "B",
-              "text": "セキュリティでは、チェイナリシスがエージェント型の攻撃で侵入され、ボルタは盗んだ個人データをエーアイに読ませて標的を選んでいました。",
-              "section": "まとめ",
-              "startFrame": 26424,
-              "endFrame": 26698
-            },
-            {
-              "speaker": "A",
-              "text": "使い方を開示するのも、鍵を作り直すのも、結局は人の手なのだ。聞いてくれてありがとうなのだ。",
-              "section": "まとめ",
-              "startFrame": 26706,
-              "endFrame": 26956
-            },
-            {
-              "speaker": "B",
-              "text": "また次回、お会いしましょう。",
-              "section": "まとめ",
-              "startFrame": 26964,
-              "endFrame": 27026
             }
           ]
         }
