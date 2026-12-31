@@ -3,6 +3,514 @@
     "date": "2027-01-01",
     "segments": [
       {
+        "mode": "ai",
+        "label": "生成AIニュース",
+        "iaId": "news-pickup-2027-01-01-ai",
+        "title": "【元日】1語替えたら「AI100%」が「人間100%」に？査読にAIを常用する医学誌 ほか 2027/01/01",
+        "audioUrl": "https://archive.org/download/news-pickup-2027-01-01-ai/ai_yukkuri.m4a",
+        "markdown": "<h1>査読にAIを常用する医学誌、1語で覆るAI検出、米国のAIコンパニオン規制、開くだけで危ないVimの欠陥（2027年1月1日）</h1>\n<p><strong>キーワード:</strong> NEJM AI / Pangram / AIコンパニオン規制 / 輸出管理近代化法 / 耐量子署名 / Vim CVE-2026-160591</p>\n<h2>オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li><strong>配信日</strong>: 2027年1月1日</li>\n<li><strong>今日の注目テーマ</strong>: 査読にAIを常用する医学誌、AI文章検出の弱点、元日施行のAIコンパニオン規制、米国の半導体輸出管理法、暗号資産の耐量子署名、香港の量子暗号網、Vim と GitHub Actions の欠陥</li>\n<li><strong>今日見えてくる問い</strong>: AI に点検や判定を任せるとき、最後の判断は誰が引き受けるのか。</li>\n</ul>\n<h2>医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ</h2>\n<ul>\n<li><strong>変更（The Decoder、2026年12月30日）</strong>: 臨床AIの専門誌 NEJM AI は2027年から、原稿ごとの外部査読の最低数を2件から1件に減らし、AI による点検を常用する。</li>\n<li><strong>理由</strong>: 投稿の急増。Isaac S. Kohane 氏 \"can't find enough experts to keep up with\"</li>\n<li><strong>AI の仕事</strong>: 統計の誤り、見落とされた交絡因子などの指摘。必要に応じて統計の査読者も加わる。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>歯止め</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>順番</td>\n<td>編集者が先に自分で評価し、その後で AI を参照</td>\n</tr>\n<tr>\n<td>参照する AI</td>\n<td>1つではなく複数</td>\n</tr>\n<tr>\n<td>機密</td>\n<td>原稿の保存と学習利用を契約で禁じた企業向けツールだけを使う</td>\n</tr>\n<tr>\n<td>判断</td>\n<td>AI は採否を勧告しない。採択は編集長が承認</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>制約</strong>: AI は誤り得ると同誌も明記。</li>\n</ul>\n<h2>AI文章検出Pangram、1語の置き換えで判定が正反対に</h2>\n<ul>\n<li><strong>試験（The Decoder、2026年12月31日）</strong>: X の利用者 alice が、AI 100% と判定された投稿の語を替えて再判定。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>変更</th>\n<th>判定</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>元の文章</td>\n<td>AI 100%</td>\n</tr>\n<tr>\n<td>\"Claude\" 2か所を \"Chrome\" に</td>\n<td>人間 100%</td>\n</tr>\n<tr>\n<td>\"Claude\" を \"ChatGPT\" に</td>\n<td>AI</td>\n</tr>\n<tr>\n<td>\"fingerprinting\" → \"tracking\"、\"developer\" → \"user\"、カンマ1つの削除</td>\n<td>それぞれ判定が変化</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>題材の文章</strong>: Anthropic の Addy Osmani 氏が端末調査を謝罪した投稿。同氏 \"It was human authored and reviewed.\"</li>\n<li><strong>会社の対応</strong>: Max Spero CEO は、人間が書いた文章のデータを補う改善案を示した。</li>\n<li><strong>制約</strong>: 1人の利用者による試験。The Decoder は、学術や法律の場では、使うとしても他の方法の補助にとどめるべきだと論じる。</li>\n</ul>\n<h2>米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示</h2>\n<ul>\n<li><strong>施行</strong>: ワシントン州 HB 2225 とオレゴン州 SB 1546 が2027年1月1日に施行。カリフォルニア州の Adam's Law（SB 1119）も同日施行だが、義務の大半は7月1日から。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>州</th>\n<th>主な義務</th>\n<th>違反した場合</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ワシントン</td>\n<td>開始時と少なくとも3時間ごとに AI と開示、未成年には1時間ごと。未成年への過度な称賛や休憩の引き止めを制限</td>\n<td>消費者保護法にもとづき、個人も提訴可</td>\n</tr>\n<tr>\n<td>オレゴン</td>\n<td>未成年に3時間ごとの開示と休憩の促し。感情的な依存を装う出力を禁止</td>\n<td>個人が提訴可。1違反1,000ドルか実損の大きい方</td>\n</tr>\n<tr>\n<td>カリフォルニア</td>\n<td>年齢を判定、できなければ全員に保護を適用。会話の長期記憶と通知は既定でオフ、1回1時間・1日2時間まで</td>\n<td>子ども1人あたり過失で最大5,000ドル、故意で最大1万5,000ドル。個人も提訴可</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>自傷への対応</strong>: ワシントンとオレゴンは、兆候の検知と相談窓口への案内を義務づけ。</li>\n<li><strong>対象外</strong>: ワシントンとオレゴンでは、顧客対応ツール、ゲームの機能、音声アシスタント。</li>\n<li><strong>顧客窓口は別の法律</strong>: カリフォルニア州 AB 1609 は、年間売上5億ドル超の企業に、AI であることの開示と人間につなぐ方法を求める。</li>\n</ul>\n<h2>米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否</h2>\n<ul>\n<li><strong>状況（CBS News、2026年12月31日更新）</strong>: 輸出管理近代化法は、大統領の署名がないまま1月1日（米国時間）に成立する見通し。成立後の確定報道は未確認。</li>\n<li><strong>経緯（XenoSpectrum）</strong>: 上院は12月20日に全会一致、下院は21日に331対0で可決。トランプ大統領は27日、署名はしないが成立も止めないと表明。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>項目</th>\n<th>中身</th>\n<th>期限</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>最上位チップ</td>\n<td>総処理性能 21,000以上、または DRAM 総帯域 毎秒6,500GB以上。懸念国の企業向け申請をすべて拒否</td>\n<td>成立時から。基準は18か月変更不可</td>\n</tr>\n<tr>\n<td>遠隔（クラウド）利用</td>\n<td>中国などの企業がクラウド経由で遠隔地の AI チップを使う場合を許可制に</td>\n<td>60日以内に最終規則</td>\n</tr>\n<tr>\n<td>製造装置</td>\n<td>液浸 DUV 露光装置など</td>\n<td>150日以内に規則、最大90日延長</td>\n</tr>\n<tr>\n<td>流用の検証</td>\n<td>チップが転用されていないか確かめる仕組み</td>\n<td>1年以内に義務化</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>今までとの違い</strong>: 基準以上のチップは現行規則でも原則不許可。法律で「すべて拒否」に固定する。Nvidia の H200 など下位の製品は対象外。</li>\n<li><strong>日本との関係</strong>: 条文に国名はない。Reuters は影響を受ける同盟国にオランダと日本を挙げた。同盟国製の装置に規制を及ぼすには、その国の規制が米国と十分にそろっていないなど3条件の認定が必要。</li>\n<li><strong>赤沢経済産業相（12月22日）</strong>: 各国が主権の下で連携して輸出管理を行う前提を「毀損するおそれがある」。</li>\n</ul>\n<h2>量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない</h2>\n<ul>\n<li><strong>始動（Quantum Computing Report、2026年12月31日）</strong>: 量子計算機による署名の偽造に備え、2つのネットワークが本番環境で有効にした。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Zcash</th>\n<th>Canton</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>開始</td>\n<td>12月17日</td>\n<td>12月19日</td>\n</tr>\n<tr>\n<td>署名</td>\n<td>Bonsai（ハッシュを使う SPHINCS+ 系、7,812バイト）</td>\n<td>ML-DSA-65（NIST の標準）</td>\n</tr>\n<tr>\n<td>移行の方法</td>\n<td>保有者が自分で資金を移す</td>\n<td>従来の楕円曲線の鍵と併用。2027年7月までに ML-DSA-87 なども加える目標</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>残る課題</strong>: Zcash の発行量の約70.6%は従来型の透明アドレスにあり、自動では移らない。ウォレットの対応後に、保有者が移す。</li>\n<li><strong>制約</strong>: 守るのは署名の偽造だけ。通信を今盗んで後で解読する攻撃への備えは未完成で、2027年の工程に残る。</li>\n</ul>\n<h2>量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用</h2>\n<ul>\n<li><strong>発表（The Quantum Insider、2026年12月31日）</strong>: 香港理工大学が、チップ型の量子鍵配送で150キロを超えるネットワークを構築。China Mobile Hong Kong と HKBN が協力。</li>\n<li><strong>構成</strong>: 商用の光ファイバーで、大学、将軍澳の2つのデータセンター、屯門など5つの拠点を結ぶ。チップの動作は6.7GHz。以前の試験は55キロ。</li>\n<li><strong>新しい点</strong>: 量子鍵配送、耐量子暗号、AES を同じファイバーで同時に使える。</li>\n<li><strong>制約</strong>: 実環境で配備・試験中。鍵を作る速度と誤り率は非公表。「世界初」は大学側の発表。</li>\n</ul>\n<h2>セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新</h2>\n<ul>\n<li><strong>欠陥（公式勧告、2026年12月27日）</strong>: CVE-2026-160591、CVSS v4 は8.5。不審なテキストファイルを開くと、作成者が仕込んだ命令が利用者の権限で動く。</li>\n<li><strong>仕組み</strong>: ファイル内の設定行（modeline）から端末のキーコードを変更できた。端末が返すカーソル位置の応答を、命令を実行するキー操作に読み替えさせる。</li>\n<li><strong>条件</strong>: Unix 系の端末版で 9.2.1608 より前。modeline が有効（管理者以外の既定）で、端末がカーソル位置の照会に答えること。</li>\n<li><strong>見落としやすい点</strong>: 制限を強める modelinestrict が有効でも防げない。ファイル名は関係ない。</li>\n<li><strong>対象外</strong>: GUI 版。</li>\n<li><strong>対策</strong>: 9.2.1608 以降へ更新。勧告に回避策の記載はない。</li>\n</ul>\n<h2>セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表</h2>\n<ul>\n<li><strong>説明（GitHub の Vlad 氏の X 投稿。GBHackers が2026年12月31日に報道）</strong>: \"a potential security issue that could allow a threat actor to compromise certain Actions workflows\"</li>\n<li><strong>対応</strong>: 前夜に把握して対処。その間、Actions の可用性が低下した。修正は完了し、正常に動いている。</li>\n<li><strong>非公表</strong>: 欠陥の中身、影響したワークフロー、低下した時間、悪用の有無。</li>\n<li><strong>利用者側（GBHackers の助言）</strong>: 低下中の公開・配備の処理は実行履歴を見て、済んでいるかを確かめてから再実行する。GitHub の投稿は、認証情報の交換を求めていない。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<table>\n<thead>\n<tr>\n<th>組織</th>\n<th>公表・報道日</th>\n<th>種類</th>\n<th>規模</th>\n<th>現状</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>37signals（Basecamp、HEY）</td>\n<td>12月30日公表</td>\n<td>公開コードに載せた内部鍵による不正閲覧</td>\n<td>約7万6,000アカウントの氏名、メールなど</td>\n<td>利用者へ通知中。パスワードは対象外</td>\n</tr>\n<tr>\n<td>Apache Software Foundation</td>\n<td>12月30〜31日報道、8日検知</td>\n<td>公開デモの欠陥（CVE-2026-149407）からの侵入</td>\n<td>内部システムとバックアップ</td>\n<td>認証情報を交換。利用者データの漏えいはないと説明</td>\n</tr>\n<tr>\n<td>Vail Resorts（米のスキー場）</td>\n<td>12月30日に Have I Been Pwned へ登録</td>\n<td>恐喝団体 Inception によるデータ公開</td>\n<td>メールアドレス約890万件（会社は件数を未確認）</td>\n<td>封じ込めたと説明</td>\n</tr>\n<tr>\n<td>ZeroTier（仮想ネットワーク）</td>\n<td>12月25日報道</td>\n<td>不正アクセス（12月18〜22日）</td>\n<td>件数は非公表。管理用の鍵が見られた可能性</td>\n<td>ネットワークの作り直しと多要素認証の再設定を要請</td>\n</tr>\n<tr>\n<td>Zoho</td>\n<td>12月30日公表</td>\n<td>従業員2人をだます手口</td>\n<td>顧客の連絡先、契約・請求の情報など。件数は非公表</td>\n<td>認証情報は無事と説明</td>\n</tr>\n<tr>\n<td>シンガポールの Mount Alvernia 病院、支援団体 AfA</td>\n<td>12月31日に保健相が発言</td>\n<td>不正アクセスと身代金要求</td>\n<td>約1万2,300人、約2,100人</td>\n<td>身代金は支払わず</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>対策</strong>: 取引先を名乗る振込先の変更依頼は、手元にある連絡先へ直接確かめる。ZeroTier の利用者は、会社が求める作り直しと再設定を行う。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>ご視聴ありがとうございました。今年もよろしくお願いします。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</li>\n<li>https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/</li>\n<li>https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/</li>\n<li>https://www.zwillgen.com/artificial-intelligence/adams-law-california-raises-the-bar-for-child-chatbot-protections/</li>\n<li>https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/</li>\n<li>https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/</li>\n<li>https://xenospectrum.com/trump-unsigned-chip-export-bill-effect/</li>\n<li>https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/</li>\n<li>https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/</li>\n<li>https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</li>\n<li>https://gbhackers.com/github-actions-security-flaw/</li>\n<li>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/</li>\n<li>https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups</li>\n<li>https://www.gizmotimes.com/news/vail-resorts-cyber-incident-8-9-million-email-addresses-december-2026/61698</li>\n<li>https://cyberinsider.com/zerotier-data-breach-network-security/</li>\n<li>https://cyberinsider.com/zoho-data-breach-exposes-customer-records/</li>\n<li>https://www.malaymail.com/news/singapore/2026/12/31/singapore-is-under-attack-by-hackers-health-minister-says-after-11-million-affected-in-nhg-breach/249127</li>\n</ul>",
+        "markdownSource": "# 査読にAIを常用する医学誌、1語で覆るAI検出、米国のAIコンパニオン規制、開くだけで危ないVimの欠陥（2027年1月1日）\n\n**キーワード:** NEJM AI / Pangram / AIコンパニオン規制 / 輸出管理近代化法 / 耐量子署名 / Vim CVE-2026-160591\n\n## オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース\n\n- **配信日**: 2027年1月1日\n- **今日の注目テーマ**: 査読にAIを常用する医学誌、AI文章検出の弱点、元日施行のAIコンパニオン規制、米国の半導体輸出管理法、暗号資産の耐量子署名、香港の量子暗号網、Vim と GitHub Actions の欠陥\n- **今日見えてくる問い**: AI に点検や判定を任せるとき、最後の判断は誰が引き受けるのか。\n\n## 医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ\n\n- **変更（The Decoder、2026年12月30日）**: 臨床AIの専門誌 NEJM AI は2027年から、原稿ごとの外部査読の最低数を2件から1件に減らし、AI による点検を常用する。\n- **理由**: 投稿の急増。Isaac S. Kohane 氏 \"can't find enough experts to keep up with\"\n- **AI の仕事**: 統計の誤り、見落とされた交絡因子などの指摘。必要に応じて統計の査読者も加わる。\n\n| 歯止め | 内容 |\n|---|---|\n| 順番 | 編集者が先に自分で評価し、その後で AI を参照 |\n| 参照する AI | 1つではなく複数 |\n| 機密 | 原稿の保存と学習利用を契約で禁じた企業向けツールだけを使う |\n| 判断 | AI は採否を勧告しない。採択は編集長が承認 |\n\n- **制約**: AI は誤り得ると同誌も明記。\n\n## AI文章検出Pangram、1語の置き換えで判定が正反対に\n\n- **試験（The Decoder、2026年12月31日）**: X の利用者 alice が、AI 100% と判定された投稿の語を替えて再判定。\n\n| 変更 | 判定 |\n|---|---|\n| 元の文章 | AI 100% |\n| \"Claude\" 2か所を \"Chrome\" に | 人間 100% |\n| \"Claude\" を \"ChatGPT\" に | AI |\n| \"fingerprinting\" → \"tracking\"、\"developer\" → \"user\"、カンマ1つの削除 | それぞれ判定が変化 |\n\n- **題材の文章**: Anthropic の Addy Osmani 氏が端末調査を謝罪した投稿。同氏 \"It was human authored and reviewed.\"\n- **会社の対応**: Max Spero CEO は、人間が書いた文章のデータを補う改善案を示した。\n- **制約**: 1人の利用者による試験。The Decoder は、学術や法律の場では、使うとしても他の方法の補助にとどめるべきだと論じる。\n\n## 米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示\n\n- **施行**: ワシントン州 HB 2225 とオレゴン州 SB 1546 が2027年1月1日に施行。カリフォルニア州の Adam's Law（SB 1119）も同日施行だが、義務の大半は7月1日から。\n\n| 州 | 主な義務 | 違反した場合 |\n|---|---|---|\n| ワシントン | 開始時と少なくとも3時間ごとに AI と開示、未成年には1時間ごと。未成年への過度な称賛や休憩の引き止めを制限 | 消費者保護法にもとづき、個人も提訴可 |\n| オレゴン | 未成年に3時間ごとの開示と休憩の促し。感情的な依存を装う出力を禁止 | 個人が提訴可。1違反1,000ドルか実損の大きい方 |\n| カリフォルニア | 年齢を判定、できなければ全員に保護を適用。会話の長期記憶と通知は既定でオフ、1回1時間・1日2時間まで | 子ども1人あたり過失で最大5,000ドル、故意で最大1万5,000ドル。個人も提訴可 |\n\n- **自傷への対応**: ワシントンとオレゴンは、兆候の検知と相談窓口への案内を義務づけ。\n- **対象外**: ワシントンとオレゴンでは、顧客対応ツール、ゲームの機能、音声アシスタント。\n- **顧客窓口は別の法律**: カリフォルニア州 AB 1609 は、年間売上5億ドル超の企業に、AI であることの開示と人間につなぐ方法を求める。\n\n## 米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否\n\n- **状況（CBS News、2026年12月31日更新）**: 輸出管理近代化法は、大統領の署名がないまま1月1日（米国時間）に成立する見通し。成立後の確定報道は未確認。\n- **経緯（XenoSpectrum）**: 上院は12月20日に全会一致、下院は21日に331対0で可決。トランプ大統領は27日、署名はしないが成立も止めないと表明。\n\n| 項目 | 中身 | 期限 |\n|---|---|---|\n| 最上位チップ | 総処理性能 21,000以上、または DRAM 総帯域 毎秒6,500GB以上。懸念国の企業向け申請をすべて拒否 | 成立時から。基準は18か月変更不可 |\n| 遠隔（クラウド）利用 | 中国などの企業がクラウド経由で遠隔地の AI チップを使う場合を許可制に | 60日以内に最終規則 |\n| 製造装置 | 液浸 DUV 露光装置など | 150日以内に規則、最大90日延長 |\n| 流用の検証 | チップが転用されていないか確かめる仕組み | 1年以内に義務化 |\n\n- **今までとの違い**: 基準以上のチップは現行規則でも原則不許可。法律で「すべて拒否」に固定する。Nvidia の H200 など下位の製品は対象外。\n- **日本との関係**: 条文に国名はない。Reuters は影響を受ける同盟国にオランダと日本を挙げた。同盟国製の装置に規制を及ぼすには、その国の規制が米国と十分にそろっていないなど3条件の認定が必要。\n- **赤沢経済産業相（12月22日）**: 各国が主権の下で連携して輸出管理を行う前提を「毀損するおそれがある」。\n\n## 量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない\n\n- **始動（Quantum Computing Report、2026年12月31日）**: 量子計算機による署名の偽造に備え、2つのネットワークが本番環境で有効にした。\n\n| | Zcash | Canton |\n|---|---|---|\n| 開始 | 12月17日 | 12月19日 |\n| 署名 | Bonsai（ハッシュを使う SPHINCS+ 系、7,812バイト） | ML-DSA-65（NIST の標準） |\n| 移行の方法 | 保有者が自分で資金を移す | 従来の楕円曲線の鍵と併用。2027年7月までに ML-DSA-87 なども加える目標 |\n\n- **残る課題**: Zcash の発行量の約70.6%は従来型の透明アドレスにあり、自動では移らない。ウォレットの対応後に、保有者が移す。\n- **制約**: 守るのは署名の偽造だけ。通信を今盗んで後で解読する攻撃への備えは未完成で、2027年の工程に残る。\n\n## 量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用\n\n- **発表（The Quantum Insider、2026年12月31日）**: 香港理工大学が、チップ型の量子鍵配送で150キロを超えるネットワークを構築。China Mobile Hong Kong と HKBN が協力。\n- **構成**: 商用の光ファイバーで、大学、将軍澳の2つのデータセンター、屯門など5つの拠点を結ぶ。チップの動作は6.7GHz。以前の試験は55キロ。\n- **新しい点**: 量子鍵配送、耐量子暗号、AES を同じファイバーで同時に使える。\n- **制約**: 実環境で配備・試験中。鍵を作る速度と誤り率は非公表。「世界初」は大学側の発表。\n\n## セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新\n\n- **欠陥（公式勧告、2026年12月27日）**: CVE-2026-160591、CVSS v4 は8.5。不審なテキストファイルを開くと、作成者が仕込んだ命令が利用者の権限で動く。\n- **仕組み**: ファイル内の設定行（modeline）から端末のキーコードを変更できた。端末が返すカーソル位置の応答を、命令を実行するキー操作に読み替えさせる。\n- **条件**: Unix 系の端末版で 9.2.1608 より前。modeline が有効（管理者以外の既定）で、端末がカーソル位置の照会に答えること。\n- **見落としやすい点**: 制限を強める modelinestrict が有効でも防げない。ファイル名は関係ない。\n- **対象外**: GUI 版。\n- **対策**: 9.2.1608 以降へ更新。勧告に回避策の記載はない。\n\n## セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表\n\n- **説明（GitHub の Vlad 氏の X 投稿。GBHackers が2026年12月31日に報道）**: \"a potential security issue that could allow a threat actor to compromise certain Actions workflows\"\n- **対応**: 前夜に把握して対処。その間、Actions の可用性が低下した。修正は完了し、正常に動いている。\n- **非公表**: 欠陥の中身、影響したワークフロー、低下した時間、悪用の有無。\n- **利用者側（GBHackers の助言）**: 低下中の公開・配備の処理は実行履歴を見て、済んでいるかを確かめてから再実行する。GitHub の投稿は、認証情報の交換を求めていない。\n\n## セキュリティ：最近のインシデント一覧\n\n| 組織 | 公表・報道日 | 種類 | 規模 | 現状 |\n|---|---|---|---|---|\n| 37signals（Basecamp、HEY） | 12月30日公表 | 公開コードに載せた内部鍵による不正閲覧 | 約7万6,000アカウントの氏名、メールなど | 利用者へ通知中。パスワードは対象外 |\n| Apache Software Foundation | 12月30〜31日報道、8日検知 | 公開デモの欠陥（CVE-2026-149407）からの侵入 | 内部システムとバックアップ | 認証情報を交換。利用者データの漏えいはないと説明 |\n| Vail Resorts（米のスキー場） | 12月30日に Have I Been Pwned へ登録 | 恐喝団体 Inception によるデータ公開 | メールアドレス約890万件（会社は件数を未確認） | 封じ込めたと説明 |\n| ZeroTier（仮想ネットワーク） | 12月25日報道 | 不正アクセス（12月18〜22日） | 件数は非公表。管理用の鍵が見られた可能性 | ネットワークの作り直しと多要素認証の再設定を要請 |\n| Zoho | 12月30日公表 | 従業員2人をだます手口 | 顧客の連絡先、契約・請求の情報など。件数は非公表 | 認証情報は無事と説明 |\n| シンガポールの Mount Alvernia 病院、支援団体 AfA | 12月31日に保健相が発言 | 不正アクセスと身代金要求 | 約1万2,300人、約2,100人 | 身代金は支払わず |\n\n- **対策**: 取引先を名乗る振込先の変更依頼は、手元にある連絡先へ直接確かめる。ZeroTier の利用者は、会社が求める作り直しと再設定を行う。\n\n## まとめ\n\n- ご視聴ありがとうございました。今年もよろしくお願いします。\n\n## 参考ソース\n\n- https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/\n- https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/\n- https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/\n- https://www.zwillgen.com/artificial-intelligence/adams-law-california-raises-the-bar-for-child-chatbot-protections/\n- https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/\n- https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/\n- https://xenospectrum.com/trump-unsigned-chip-export-bill-effect/\n- https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/\n- https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/\n- https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\n- https://gbhackers.com/github-actions-security-flaw/\n- https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/\n- https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups\n- https://www.gizmotimes.com/news/vail-resorts-cyber-incident-8-9-million-email-addresses-december-2026/61698\n- https://cyberinsider.com/zerotier-data-breach-network-security/\n- https://cyberinsider.com/zoho-data-breach-exposes-customer-records/\n- https://www.malaymail.com/news/singapore/2026/12/31/singapore-is-under-attack-by-hackers-health-minister-says-after-11-million-affected-in-nhg-breach/249127\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 21674,
+          "audioDurationSec": 722.480667,
+          "cues": [
+            {
+              "speaker": "A",
+              "text": "2027年1月1日の「生成AI・量子・セキュリティニュース」なのだ。あけましておめでとうなのだ！",
+              "section": "オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 18,
+              "endFrame": 319
+            },
+            {
+              "speaker": "B",
+              "text": "新年最初の話題は、論文の審査にAIを常用すると決めた医学誌よ。外部の専門家は、最低2人から1人に減るの。",
+              "section": "オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 326,
+              "endFrame": 602
+            },
+            {
+              "speaker": "A",
+              "text": "1語で判定がひっくり返るAI検出、元日に始まったチャット相手のAIの規制、開くだけで危ないテキストファイルも届けるのだ。",
+              "section": "オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 610,
+              "endFrame": 933
+            },
+            {
+              "speaker": "B",
+              "text": "AIに点検や判定を任せるとき、最後の判断は誰が引き受けるのか。それが今日の問いよ。",
+              "section": "オープニング：2027年1月1日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 941,
+              "endFrame": 1149
+            },
+            {
+              "speaker": "B",
+              "text": "医療用AIの専門誌「NEJM AI」が、2027年から査読の仕組みを変えるわ。査読は、専門家が論文を掲載前に審査する手続きね。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 1167,
+              "endFrame": 1538
+            },
+            {
+              "speaker": "A",
+              "text": "外部の査読を最低2件から1件に減らして、代わりにAIの点検をいつも使うのだ。投稿が急に増えて、専門家が足りないのだ。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 1546,
+              "endFrame": 1876
+            },
+            {
+              "speaker": "B",
+              "text": "AIが探すのは、統計の誤りや、結果をゆがめる別の要因の見落とし。必要な原稿には、統計の専門家も加わるの。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 1883,
+              "endFrame": 2174
+            },
+            {
+              "speaker": "A",
+              "text": "面白いのは順番なのだ。編集者は先に自分で評価して、そのあとでAIの意見を見る決まりなのだ。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 2181,
+              "endFrame": 2428
+            },
+            {
+              "speaker": "B",
+              "text": "先に答えを見れば、引きずられるものね。参照するAIも、1つではなく複数なの。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 2435,
+              "endFrame": 2628
+            },
+            {
+              "speaker": "A",
+              "text": "発表前の論文をAIに読ませて、外に漏れたりしないのだ？",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 2635,
+              "endFrame": 2790
+            },
+            {
+              "speaker": "B",
+              "text": "使えるのは、原稿の保存も学習への利用も契約で禁じた、企業向けのツールだけなの。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 2797,
+              "endFrame": 2995
+            },
+            {
+              "speaker": "A",
+              "text": "しかもAIは、掲載するかどうかを勧めてはいけないのだ。採択には、必ず編集長の承認がいるのだ。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 3002,
+              "endFrame": 3275
+            },
+            {
+              "speaker": "B",
+              "text": "AIが誤ることは、雑誌も認めているわ。人間の目が1人分減った穴を、この手順で埋められるかが試されるのよ。",
+              "section": "医学誌NEJM AI、査読にAIを常用　外部の査読者は最低2人から1人へ",
+              "startFrame": 3282,
+              "endFrame": 3536
+            },
+            {
+              "speaker": "A",
+              "text": "AIが書いた文章を見破る「Pangram」で、おかしな結果が出たのだ。「Claude」という単語を2か所「Chrome」に替えたら、AI100%が人間100%になったのだ！",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 3554,
+              "endFrame": 4024
+            },
+            {
+              "speaker": "B",
+              "text": "試したのは、Xの利用者よ。「ChatGPT」に替えると、またAIの判定に戻ったわ。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 4032,
+              "endFrame": 4258
+            },
+            {
+              "speaker": "A",
+              "text": "「開発者」を「利用者」にあたる英語に替えても、カンマを1つ消しても、判定が変わったのだ。文章の中身はほとんど同じなのだ。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 4266,
+              "endFrame": 4628
+            },
+            {
+              "speaker": "B",
+              "text": "元の文章は、AnthropicのAddy Osmani氏が端末調査を謝った投稿なの。AI製だと責められたけれど、本人は人間が書いて見直したと説明しているわ。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 4636,
+              "endFrame": 4996
+            },
+            {
+              "speaker": "A",
+              "text": "謝罪文まで疑われたら、たまらないのだ。日本の学校でレポートの判定に使われたら、単語1つで成績が変わりかねないのだ。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 5003,
+              "endFrame": 5320
+            },
+            {
+              "speaker": "B",
+              "text": "PangramのCEOは、人間が書いた文章の学習データを補う改善案を示したわ。ただ、カンマで揺れる問題にも効くかは不明だと、記事は指摘するの。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 5328,
+              "endFrame": 5668
+            },
+            {
+              "speaker": "A",
+              "text": "試験をしたのは1人だけなのだ。それでもThe Decoderは、学術や法律の場では、使うとしても補助までだと書いているのだ。",
+              "section": "AI文章検出Pangram、1語の置き換えで判定が正反対に",
+              "startFrame": 5676,
+              "endFrame": 5976
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカでは今日から、個人的な会話を続ける「AIコンパニオン」の規制が、ワシントン州とオレゴン州で始まるわ。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 5994,
+              "endFrame": 6259
+            },
+            {
+              "speaker": "A",
+              "text": "ワシントン州では、会話の始めと少なくとも3時間ごとに、相手はAIだと知らせるのだ。未成年なら1時間ごとなのだ！",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 6267,
+              "endFrame": 6575
+            },
+            {
+              "speaker": "B",
+              "text": "規制は、引き止め方にも及ぶの。未成年をほめすぎることや、休憩をやめさせようとすることも制限されるわ。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 6582,
+              "endFrame": 6825
+            },
+            {
+              "speaker": "A",
+              "text": "「もう帰っちゃうの？」と引き止めるAIは、設計から見直しなのだ。オレゴン州は、未成年に3時間ごとに休憩も勧めさせるのだ。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 6833,
+              "endFrame": 7165
+            },
+            {
+              "speaker": "B",
+              "text": "両州とも、自傷の兆候を見つけて相談窓口へ案内する仕組みを求めているわ。オレゴン州では、個人が1違反につき1,000ドルか、実際の損害額の大きいほうを請求できるの。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 7172,
+              "endFrame": 7564
+            },
+            {
+              "speaker": "A",
+              "text": "カリフォルニア州の「アダム法」も今日施行だけど、義務の大半は7月からなのだ。年齢を判定できない会社は、全員に子ども向けの保護をかけるのだ。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 7571,
+              "endFrame": 7956
+            },
+            {
+              "speaker": "B",
+              "text": "その保護が具体的なのよ。会話を長く覚える機能と通知は、最初からオフ。利用は1回1時間、1日2時間までね。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 7963,
+              "endFrame": 8245
+            },
+            {
+              "speaker": "A",
+              "text": "作る側には、年齢の判定と利用時間の管理が必要になるのだ。わざと違反すると、子ども1人あたり最大1万5,000ドルなのだ。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 8253,
+              "endFrame": 8587
+            },
+            {
+              "speaker": "B",
+              "text": "ワシントンとオレゴンでは、顧客対応の窓口やゲームの機能、音声アシスタントは対象外。同じ会話AIでも、用途で線を引いたの。",
+              "section": "米国でAIコンパニオン規制が元日に施行　未成年には1時間ごとにAIと表示",
+              "startFrame": 8594,
+              "endFrame": 8899
+            },
+            {
+              "speaker": "A",
+              "text": "アメリカの半導体の「輸出管理近代化法」は、トランプ大統領が署名しないまま、現地の1日に成立する見通しなのだ。下院は331対0だったのだ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 8917,
+              "endFrame": 9356
+            },
+            {
+              "speaker": "B",
+              "text": "大統領は、不必要で中国との関係を大きく損なう法案だと批判したわ。それでも、成立は止めないと表明したの。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 9363,
+              "endFrame": 9633
+            },
+            {
+              "speaker": "A",
+              "text": "中国などの企業に最上位のAIチップを輸出する申請は、すべて拒否になるのだ。今も原則は不許可だけど、それを法律で固定するのだ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 9640,
+              "endFrame": 9992
+            },
+            {
+              "speaker": "B",
+              "text": "線引きは数字よ。総処理性能が21,000以上か、メモリーの帯域が毎秒6,500ギガバイト以上。この基準は、18か月間変えられないわ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 10000,
+              "endFrame": 10329
+            },
+            {
+              "speaker": "A",
+              "text": "NvidiaのH200は基準より下だから、対象外なのだ。全部のチップが止まるわけではないのだ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 10337,
+              "endFrame": 10578
+            },
+            {
+              "speaker": "B",
+              "text": "技術者に関わるのは、クラウドね。中国などの企業が、遠隔地のチップをクラウド経由で使うことも許可制になるの。最終規則の期限は、成立から60日以内よ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 10586,
+              "endFrame": 10967
+            },
+            {
+              "speaker": "A",
+              "text": "1年以内には、チップが横流しされていないか確かめる仕組みも義務になるのだ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 10975,
+              "endFrame": 11161
+            },
+            {
+              "speaker": "B",
+              "text": "製造装置の規則は150日以内。同盟国製の装置にも及び得るけれど、その国の規制が米国と十分そろっていないなど、3つの条件の認定が必要なの。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 11168,
+              "endFrame": 11535
+            },
+            {
+              "speaker": "A",
+              "text": "ロイターは、影響を受ける国にオランダと日本を挙げたのだ。赤沢経済産業大臣も、各国が主権に基づいて連携する前提を損なうおそれがあると言っているのだ。",
+              "section": "米国の半導体輸出管理法、署名なしで成立へ　最上位AIチップの対中輸出は一律拒否",
+              "startFrame": 11542,
+              "endFrame": 11948
+            },
+            {
+              "speaker": "B",
+              "text": "量子の話題よ。暗号資産のZcashとCantonが12月、量子計算機でも偽造しにくい電子署名を、本番のネットワークで使い始めたわ。",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 11966,
+              "endFrame": 12274
+            },
+            {
+              "speaker": "A",
+              "text": "署名は、このお金を動かしてよいという本人の印なのだ。偽造されたら、財布の中身を勝手に動かされるのだ。",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 12281,
+              "endFrame": 12560
+            },
+            {
+              "speaker": "B",
+              "text": "Cantonは、アメリカの標準になった方式を、今の鍵と並べて使うの。今年7月までに、別の方式も加える目標よ。",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 12568,
+              "endFrame": 12853
+            },
+            {
+              "speaker": "A",
+              "text": "Zcashは独自の方式で、署名1つが7,812バイトもあるのだ。しかも、発行量の約7割は昔ながらのアドレスにあって、自動では移らないのだ！",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 12860,
+              "endFrame": 13260
+            },
+            {
+              "speaker": "B",
+              "text": "財布のソフトが対応したあと、持ち主が自分で資金を移すことになるわ。新しい署名があっても、移さない資金は守られないのよ。",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 13267,
+              "endFrame": 13547
+            },
+            {
+              "speaker": "A",
+              "text": "今のうちに通信を盗んで、将来解読する攻撃も防げるのだ？",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 13555,
+              "endFrame": 13727
+            },
+            {
+              "speaker": "B",
+              "text": "それはまだなの。今回守るのは署名の偽造だけで、暗号化の対策は2027年の工程に残っているわ。",
+              "section": "量子コンピュータ：暗号資産2つが耐量子署名を本番投入　Zcashの約7割は自動では守られない",
+              "startFrame": 13735,
+              "endFrame": 13977
+            },
+            {
+              "speaker": "A",
+              "text": "香港理工大学は、光の粒で鍵を配る量子暗号の網を、150キロを超える長さで作ったのだ。以前の試験は55キロだったのだ。",
+              "section": "量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用",
+              "startFrame": 13995,
+              "endFrame": 14348
+            },
+            {
+              "speaker": "B",
+              "text": "装置をチップにして、商用の光ファイバーで動かしているの。大学とデータセンターなど、5つの拠点を結ぶわ。",
+              "section": "量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用",
+              "startFrame": 14356,
+              "endFrame": 14599
+            },
+            {
+              "speaker": "A",
+              "text": "量子の鍵だけに頼らず、耐量子暗号と、今も使われるAESも同じファイバーで同時に使えるのだ。三重の備えなのだ。",
+              "section": "量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用",
+              "startFrame": 14607,
+              "endFrame": 14920
+            },
+            {
+              "speaker": "B",
+              "text": "まだ実際の環境で試している段階よ。鍵を作る速さも誤り率も公表されていないから、実用の通信量に足りるかは読み取れないわね。",
+              "section": "量子コンピュータ：香港で150キロの量子暗号網　チップ型で3種類の暗号を併用",
+              "startFrame": 14927,
+              "endFrame": 15230
+            },
+            {
+              "speaker": "B",
+              "text": "ここからセキュリティ。技術者に広く使われる編集ソフト「Vim」に、テキストファイルを開くだけで命令を実行される欠陥が見つかったわ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 15248,
+              "endFrame": 15554
+            },
+            {
+              "speaker": "A",
+              "text": "文字しか入っていないファイルなのに、開いただけでアウトなのだ！危険度は10点満点で8.5なのだ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 15562,
+              "endFrame": 15796
+            },
+            {
+              "speaker": "B",
+              "text": "Vimには、ファイルの中に書いた設定を読み込む機能があるの。そこから、端末が送る信号の意味を書き換えられたのよ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 15804,
+              "endFrame": 16054
+            },
+            {
+              "speaker": "A",
+              "text": "端末がカーソルの位置を答えると、Vimがそれをキー操作と勘違いして、仕込まれた命令を動かすのだ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 16062,
+              "endFrame": 16316
+            },
+            {
+              "speaker": "B",
+              "text": "この機能は、管理者以外では最初から有効よ。設定の制限を強めるオプションを使っていても、防げなかったわ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 16324,
+              "endFrame": 16576
+            },
+            {
+              "speaker": "A",
+              "text": "対象は、Unix系の端末で動く、9.2.1608より前の版なのだ。画面つきのGUI版は当てはまらないのだ。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 16584,
+              "endFrame": 16925
+            },
+            {
+              "speaker": "B",
+              "text": "勧告に回避策は載っていないから、更新が対策ね。もらったファイルやダウンロードしたファイルを開く前に、版を上げてちょうだい。",
+              "section": "セキュリティ：Vimでテキストを開くだけで命令実行　対策は9.2.1608への更新",
+              "startFrame": 16933,
+              "endFrame": 17196
+            },
+            {
+              "speaker": "A",
+              "text": "プログラムのテストや公開を自動でこなす「GitHub Actions」が、一時つながりにくくなったのだ。原因は、欠陥をふさぐ緊急の作業だったのだ。",
+              "section": "セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表",
+              "startFrame": 17214,
+              "endFrame": 17615
+            },
+            {
+              "speaker": "B",
+              "text": "GitHubの担当者は、攻撃者が一部の自動処理を乗っ取れるおそれがあったと、31日に説明したわ。修正は終わり、今は正常に動いているそうよ。",
+              "section": "セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表",
+              "startFrame": 17623,
+              "endFrame": 17965
+            },
+            {
+              "speaker": "A",
+              "text": "でも、欠陥の中身も、影響した範囲も、悪用されたかどうかも公表していないのだ。自動処理は公開用の鍵を扱うこともあるから、気になるのだ。",
+              "section": "セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表",
+              "startFrame": 17973,
+              "endFrame": 18352
+            },
+            {
+              "speaker": "B",
+              "text": "投稿では、鍵の交換は求めていないの。つながりにくかった間に動かした公開や配備の処理は、履歴を見て、済んでいないか確かめてから再実行してね。",
+              "section": "セキュリティ：GitHub Actionsの稼働が一時低下　欠陥は修正済み、中身は非公表",
+              "startFrame": 18360,
+              "endFrame": 18699
+            },
+            {
+              "speaker": "A",
+              "text": "最近のインシデントなのだ。仕事の管理ソフトBasecampの37signalsは、公開したコードに内部の鍵を載せてしまい、約7万6,000アカウントの情報を見られたのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 18717,
+              "endFrame": 19142
+            },
+            {
+              "speaker": "B",
+              "text": "その鍵は1年以上、公開されたままだったの。氏名やメールアドレスが含まれるけれど、パスワードは対象外よ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 19149,
+              "endFrame": 19400
+            },
+            {
+              "speaker": "A",
+              "text": "Apacheソフトウェア財団は、公開していたデモから内部システムに入られたのだ。利用者のデータは漏れていないと説明しているのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 19408,
+              "endFrame": 19709
+            },
+            {
+              "speaker": "B",
+              "text": "アメリカのスキー場運営会社Vail Resortsでは、恐喝団体がデータを公開したわ。メールアドレスは約890万件だけど、この件数は会社が確認したものではないの。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 19717,
+              "endFrame": 20104
+            },
+            {
+              "speaker": "A",
+              "text": "仮想ネットワークのZeroTierは、管理用の鍵を見られた可能性があるのだ。利用者に、ネットワークの作り直しを求めているのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20112,
+              "endFrame": 20426
+            },
+            {
+              "speaker": "B",
+              "text": "業務ソフトのZohoでは、従業員2人がだまされ、顧客の連絡先や請求の情報を写し取られた可能性があるわ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20433,
+              "endFrame": 20688
+            },
+            {
+              "speaker": "A",
+              "text": "シンガポールでは、病院で約1万2,300人、エイズの支援団体で約2,100人に影響が出たのだ。身代金は払っていないのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 20696,
+              "endFrame": 21050
+            },
+            {
+              "speaker": "B",
+              "text": "連絡先や請求の情報は、偽の請求書に使われやすいの。振込先を変えてほしいというメールが来たら、手元の番号に電話して確かめてね。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21058,
+              "endFrame": 21378
+            },
+            {
+              "speaker": "B",
+              "text": "ご視聴ありがとうございました。今年もよろしくお願いするわね。",
+              "section": "まとめ",
+              "startFrame": 21396,
+              "endFrame": 21524
+            },
+            {
+              "speaker": "A",
+              "text": "聞いてくださって、ありがとうなのだ。よいお正月をなのだ！",
+              "section": "まとめ",
+              "startFrame": 21531,
+              "endFrame": 21674
+            }
+          ]
+        }
+      },
+      {
         "mode": "ai_gougai",
         "label": "生成AI・量子・セキュリティ 号外特集",
         "iaId": "news-pickup-2027-01-01-ai-gougai",
