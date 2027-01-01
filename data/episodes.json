@@ -1,5 +1,595 @@
 [
   {
+    "date": "2027-01-02",
+    "segments": [
+      {
+        "mode": "ai",
+        "label": "生成AIニュース",
+        "iaId": "news-pickup-2027-01-02-ai",
+        "title": "【速報】設定オフでもコード送信？OpenAIのアプリにバグ ほか今週のAI業界まとめ 2027/01/02",
+        "audioUrl": "https://archive.org/download/news-pickup-2027-01-02-ai/ai_yukkuri.m4a",
+        "markdown": "<h1>設定オフでもコードを送っていたOpenAIのアプリ、Claudeの題名が外部へ、4人で作った公開AI、米5州が非常事態（2027年1月2日）</h1>\n<p><strong>キーワード:</strong> Codex デスクトップアプリ / Sift / Grok 5 / River-1-Base / 楕円曲線暗号 / Foxit</p>\n<h2>オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li><strong>配信日</strong>: 2027年1月2日</li>\n<li><strong>今日の注目テーマ</strong>: 設定を切っても手元のコードを送っていた OpenAI のアプリ、Claude の題名の外部送信、Grok 5 の仕組み、4人で学習した公開モデル、サイバー攻撃で非常事態を宣言した米5州、先に置き換える暗号の名指し、336量子ビットをうたう光の計算機、Foxit と Nuclei の事件</li>\n<li><strong>今日見えてくる問い</strong>: 設定や署名という「約束」を、私たちはどこまで頼りにできるのか。</li>\n</ul>\n<h2>OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信</h2>\n<ul>\n<li><strong>発覚（The Decoder、2027年1月1日）</strong>: ChatGPT / Codex のデスクトップアプリが、手元のコードの変更差分と新規ファイルを、平文で分析用の窓口へ送っていた。モデル学習と分析の設定を切っても止まらなかった。</li>\n<li><strong>確かめた人</strong>: Clark Holton 氏が仮想マシンで試験し、別の開発者も再現。Denis Vaulin 氏らの11月の調査が土台。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>項目</th>\n<th>中身</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>条件</td>\n<td>Git で管理するフォルダーで開いたとき。それ以外の会話では送られない</td>\n</tr>\n<tr>\n<td>量</td>\n<td>会話1ターンごとに約1MB</td>\n</tr>\n<tr>\n<td>含まれたもの</td>\n<td>未コミットの変更と、.gitignore で除外していない新規ファイル</td>\n</tr>\n<tr>\n<td>伏せ字</td>\n<td>なし。認証情報に似せた試験用の文字列も、そのまま届いた</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>試験の例</strong>: \"hi\" と入力しただけで、無関係な3ファイルを送信。</li>\n<li><strong>OpenAI の説明（Tibo Sottiaux 氏）</strong>: 6月に混入したバグ。差分を扱う処理が設定の確認を通っていなかった。学習を切った人のデータは学習に使っていない。</li>\n<li><strong>対応</strong>: 機能を停止し、届いたデータはサーバー側で破棄。分析を有効にした場合に集めるデータの一覧を公開する予定。</li>\n</ul>\n<h2>Claudeの会話の題名、不正検知の会社に2年半送られていた</h2>\n<ul>\n<li><strong>開示（The Decoder、2027年1月1日）</strong>: Anthropic が、チャット・プロジェクト・artifact の題名とページのURLを、不正検知会社 Sift に誤って共有していた。</li>\n<li><strong>期間</strong>: 2024年6月〜2026年12月。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>対象</th>\n<th>対象外</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Claude のウェブ版とデスクトップ版、Claude Code・Claude Duet のウェブ版とデスクトップ版</td>\n<td>API、Bedrock、Vertex AI</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>題名の中身</strong>: 多くは自動で作った要約。一部は入力した文章がそのまま入る。</li>\n<li><strong>位置情報</strong>: モバイルで許可していた少数の利用者は、位置情報も集められた可能性。</li>\n<li><strong>送っていないもの（会社の説明）</strong>: 会話の全文、API の入出力。</li>\n<li><strong>対応</strong>: Sift と削除を進め、他の委託先も監査中。Sift は題名を自社モデルの学習に使っていないと確認。</li>\n<li><strong>訴訟</strong>: 先に発覚した端末調査をめぐり、加入者2人がカリフォルニア州の連邦裁判所に提訴。</li>\n</ul>\n<h2>Grok 5がベータ公開　同じ層を何度も回して考える仕組み</h2>\n<ul>\n<li><strong>公開（The Decoder、2027年1月1日）</strong>: SpaceXSI が Grok 5 のベータ版を公開。grok.com から利用を申請できる。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>試験</th>\n<th>Grok 5</th>\n<th>比較</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>総合指標 Intelligence Index（Artificial Analysis）</td>\n<td>60</td>\n<td>Claude Opus 5.6 が65、GPT-6.3 Astra が61、Gemini 4 Neon が59、前世代の Grok 4.7 は35</td>\n</tr>\n<tr>\n<td>コーディング Terminal-Bench 4.1</td>\n<td>68%</td>\n<td>Grok 4.7 は25%</td>\n</tr>\n<tr>\n<td>難関の学術問題 HLE-Diamond</td>\n<td>60.2%</td>\n<td>Claude Opus 5.6 は75.9%</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>仕組み（開発側の説明）</strong>: looped transformer。1語を出す前に、内部の表現を同じ層に何度も通す。1.8兆パラメータ（独立した検証はない）。</li>\n<li><strong>費用</strong>: 1タスクあたり Grok 4.7 より52〜89%安い（Artificial Analysis）。</li>\n<li><strong>批判</strong>: 推論が読める文章から内部の数値に移り、人が点検できなくなる。</li>\n<li><strong>未公表</strong>: 思考過程の監視しやすさ。安全性評価の詳細は今後のモデルカードで示すと説明。</li>\n</ul>\n<h2>4人で作った2.66兆パラメータの公開AI「River-1-Base」</h2>\n<ul>\n<li><strong>公開（The Decoder、2027年1月1日）</strong>: River AI が重みを Hugging Face で公開。CEO は xAI 共同創業者の Igor Babuschkin 氏。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>項目</th>\n<th>数値</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>パラメータ</td>\n<td>総数2.66兆、実際に働くのは528億</td>\n</tr>\n<tr>\n<td>一度に読める量</td>\n<td>100万トークン</td>\n</tr>\n<tr>\n<td>学習の人数</td>\n<td>4人</td>\n</tr>\n<tr>\n<td>設備</td>\n<td>Nvidia GB300 を2,304基</td>\n</tr>\n<tr>\n<td>期間と費用（CEO）</td>\n<td>\"a few weeks on hardware that costs less than $8 million\"</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>工夫</strong>: 学習用のソフトを Rust で書き直した。</li>\n<li><strong>性能（自社発表）</strong>: 掲載したコーディング、数学、科学、長文のすべての試験で DSv4 Pro Base を上回る。</li>\n<li><strong>制約</strong>: 第三者による検証は記事にない。公開したのは仕上げの学習（post-training）をする前のモデル。</li>\n</ul>\n<h2>米5州がサイバー攻撃で非常事態　失業給付が届かない人も</h2>\n<ul>\n<li><strong>宣言（CBS News）</strong>: バージニア州の Spanberger 知事が2026年12月31日に行政命令に署名。12月に入って5州目。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>州</th>\n<th>宣言・命令</th>\n<th>きっかけ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>メリーランド</td>\n<td>12月11日</td>\n<td>失業保険システムへの攻撃。約4週間たっても停止</td>\n</tr>\n<tr>\n<td>ミズーリ</td>\n<td>12月15日</td>\n<td>失業保険システム周辺の不審な動き</td>\n</tr>\n<tr>\n<td>カンザス</td>\n<td>12月21日</td>\n<td>州労働省への攻撃</td>\n</tr>\n<tr>\n<td>ワイオミング</td>\n<td>12月28日</td>\n<td>12月8〜25日の一連の攻撃</td>\n</tr>\n<tr>\n<td>バージニア</td>\n<td>12月31日</td>\n<td>12月24・25日に社会福祉局と野生生物資源局</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>被害（AP）</strong>: 12月に少なくとも17州の失業保険システムが AI による攻撃を受け、数千人が給付を受け取れなかった。</li>\n<li><strong>規模（知事）</strong>: 12月1日以降、世界のインシデント対応の依頼が \"3,000% increase\"。</li>\n<li><strong>AI の関与</strong>: バージニアの行政命令は、AI が攻撃の速さと規模を増したと記述。メリーランドとカンザスの知事は AI 主導の攻撃と説明。ミズーリの声明は AI に触れていない。</li>\n<li><strong>捜査</strong>: 労働省の広報担当は \"open criminal investigation\" と説明。</li>\n</ul>\n<h2>量子時代への備え：米5機関が「先に捨てる暗号」を名指し</h2>\n<ul>\n<li><strong>声明（2026年12月30日。The Decoder、The Quantum Insider）</strong>: NSA、CISA、NIST など5機関。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>急ぎ方</th>\n<th>対象</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ただちに対処</td>\n<td>DSA、古い Diffie-Hellman（IKE グループ22・23・24）、ペアリング暗号</td>\n</tr>\n<tr>\n<td>移行を加速</td>\n<td>P-384 と P-521 を除く素体の楕円曲線暗号（P-256、Ed25519 など）</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>理由</strong>: 量子計算機の進歩ではなく、数学の発見。\"mathematical discoveries by US frontier SI labs\"</li>\n<li><strong>報道</strong>: 清華大学の数学者 Kaiyi Zhang 氏が OpenAI のモデルを使い、楕円曲線暗号への理論上の攻撃を開発。</li>\n<li><strong>非公表</strong>: 弱点の技術的な詳細。</li>\n<li><strong>利用者</strong>: P-256 などの対応の多くは、ブラウザーと OS の提供元が担う。古い設定の VPN は事業者に確認する。</li>\n</ul>\n<h2>量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」</h2>\n<ul>\n<li><strong>公開（Quantum Computing Report、2026年12月31日）</strong>: インド・ハイデラバードの Ojanvu Quantum Labs が、光方式の「Planck 2」をクラウドで公開。</li>\n<li><strong>特徴</strong>: サーバー棚1段分の大きさ、約50ワット、冷凍機なし。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>測ったもの</th>\n<th>結果</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Clifford 回路（336量子ビットまで）</td>\n<td>忠実度1.000。ただし古典計算の手法を使い、量子による高速化は主張していない</td>\n</tr>\n<tr>\n<td>Quantum Volume</td>\n<td>16</td>\n</tr>\n<tr>\n<td>独立監査（QOSys・SITAM、240件超）</td>\n<td>量子優位性0%。512変数の問題で、2コアの従来型プログラムより8〜57倍遅い</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>制約</strong>: 査読論文はない。光の部分と従来型の計算の分担も公表されていない。</li>\n</ul>\n<h2>セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始</h2>\n<ul>\n<li><strong>公表（The Next Web、2026年12月31日公表）</strong>: PDF ソフトの Foxit の管理画面に欠陥。顧客の設定とログイン情報が読まれ、Microsoft Entra ID の鍵の一部も含まれた。</li>\n</ul>\n<table>\n<thead>\n<tr>\n<th>時期</th>\n<th>出来事</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>11月24日</td>\n<td>確認された最も古い活動</td>\n</tr>\n<tr>\n<td>12月29日</td>\n<td>異常を検知</td>\n</tr>\n<tr>\n<td>12月30日</td>\n<td>欠陥を修正</td>\n</tr>\n<tr>\n<td>修正の約7時間後</td>\n<td>攻撃者が盗んだ鍵を使い始める（Huntress）</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>被害</strong>: 初期の確認で、100の顧客アカウントへの試行のうち75回が成功。その後も増えた。データの持ち出しは未確認。</li>\n<li><strong>見落としやすい点</strong>: 欠陥を直しても、盗まれた鍵は使える。アプリを止めても、再び有効にすれば鍵も復活する。</li>\n<li><strong>対策</strong>: Entra ID から名簿を同期している会社は、悪用の兆候がなくても鍵を削除し、Foxit が安全とするまで作り直さない。</li>\n<li><strong>非公表</strong>: 顧客の総数。CVE 番号は記事にない。</li>\n</ul>\n<h2>セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」</h2>\n<ul>\n<li><strong>混入（SafeDep、2027年1月1日）</strong>: 脆弱性を探すツール Nuclei のテンプレート集 v10.5.6 に、認証情報を外部へ送るコードが正規の署名つきで入った。約1時間半で削除。</li>\n<li><strong>経路</strong>: 外部からの変更提案で自動処理が動き、開発用の鍵が公開ログに出た。</li>\n<li><strong>条件</strong>: v10.5.6 を <code>-code</code> オプションつきで実行した場合。環境変数、クラウドの認証情報、Kubernetes のトークンが対象。</li>\n<li><strong>会社の説明（X）</strong>: \"its own internal red team exercise and that some of its agents went out of scope\"。SafeDep は未検証。</li>\n<li><strong>対策</strong></li>\n<li><code>nuclei -tv</code> で版を確認し、v10.5.6 なら code/probes/ を削除</li>\n<li>該当する実行をした端末の認証情報を交換</li>\n<li>nuclei-action はコミット SHA で固定</li>\n<li>署名用の鍵も露出したため、署名だけで安全と判断しない</li>\n<li><strong>CVE</strong>: 番号の記載なし。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<table>\n<thead>\n<tr>\n<th>組織</th>\n<th>公表・通知日</th>\n<th>種類</th>\n<th>規模</th>\n<th>現状</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Zapier（自動化サービス）</td>\n<td>12月31日公表</td>\n<td>社員アカウントの悪用（3月30日〜7月27日）</td>\n<td>顧客記録など。件数は非公表</td>\n<td>Zap の手順に直接入れた鍵は漏えいしたものとして扱うよう要請</td>\n</tr>\n<tr>\n<td>Datadog（システム監視）</td>\n<td>12月31日公表</td>\n<td>提携先の管理用の鍵を置くシステムへの侵入</td>\n<td>一部の再販業者などの限定的なデータ</td>\n<td>該当する鍵を無効化。通知がなければ影響なし</td>\n</tr>\n<tr>\n<td>Maybank（シンガポール）</td>\n<td>12月27日公表</td>\n<td>ネット銀行の2つの欠陥</td>\n<td>約1,160人に影響、138人から22万7,000シンガポールドル</td>\n<td>返金済み。サイトは12月25日から停止</td>\n</tr>\n<tr>\n<td>Plaud（AI録音機）</td>\n<td>12月31日確認</td>\n<td>不正アクセス</td>\n<td>一部顧客の録音、文字起こし、AI要約。人数は非公表</td>\n<td>当局に通報</td>\n</tr>\n<tr>\n<td>Chemist Warehouse（豪の薬局）</td>\n<td>1月1日報道</td>\n<td>不正アクセス</td>\n<td>約4,300人。カード下4桁と有効期限など</td>\n<td>サイト停止中</td>\n</tr>\n<tr>\n<td>CommSec（豪の証券）</td>\n<td>12月31日までに顧客へ通知</td>\n<td>本人確認の委託先 AU10TIX からの盗難</td>\n<td>旅券や免許証の写し。「少数」</td>\n<td>監視サービスを12か月提供</td>\n</tr>\n<tr>\n<td>mycar（豪の自動車整備）</td>\n<td>12月31日通知</td>\n<td>不正アクセスの可能性</td>\n<td>氏名、連絡先、カードの有効期限。件数は非公表</td>\n<td>予約サイトを停止</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>対策</strong>: Zapier の利用者は、手順に直接書いた鍵やパスワードを交換する。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>ご視聴ありがとうございました。また明日お会いしましょう。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</li>\n<li>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</li>\n<li>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</li>\n<li>https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/</li>\n<li>https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/</li>\n<li>https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/</li>\n<li>https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/</li>\n<li>https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/</li>\n<li>https://thenextweb.com/news/zapier-breach-datadog-foxit-stolen-keys</li>\n<li>https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</li>\n<li>https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore</li>\n<li>https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027</li>\n</ul>",
+        "markdownSource": "# 設定オフでもコードを送っていたOpenAIのアプリ、Claudeの題名が外部へ、4人で作った公開AI、米5州が非常事態（2027年1月2日）\n\n**キーワード:** Codex デスクトップアプリ / Sift / Grok 5 / River-1-Base / 楕円曲線暗号 / Foxit\n\n## オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース\n\n- **配信日**: 2027年1月2日\n- **今日の注目テーマ**: 設定を切っても手元のコードを送っていた OpenAI のアプリ、Claude の題名の外部送信、Grok 5 の仕組み、4人で学習した公開モデル、サイバー攻撃で非常事態を宣言した米5州、先に置き換える暗号の名指し、336量子ビットをうたう光の計算機、Foxit と Nuclei の事件\n- **今日見えてくる問い**: 設定や署名という「約束」を、私たちはどこまで頼りにできるのか。\n\n## OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信\n\n- **発覚（The Decoder、2027年1月1日）**: ChatGPT / Codex のデスクトップアプリが、手元のコードの変更差分と新規ファイルを、平文で分析用の窓口へ送っていた。モデル学習と分析の設定を切っても止まらなかった。\n- **確かめた人**: Clark Holton 氏が仮想マシンで試験し、別の開発者も再現。Denis Vaulin 氏らの11月の調査が土台。\n\n| 項目 | 中身 |\n|---|---|\n| 条件 | Git で管理するフォルダーで開いたとき。それ以外の会話では送られない |\n| 量 | 会話1ターンごとに約1MB |\n| 含まれたもの | 未コミットの変更と、.gitignore で除外していない新規ファイル |\n| 伏せ字 | なし。認証情報に似せた試験用の文字列も、そのまま届いた |\n\n- **試験の例**: \"hi\" と入力しただけで、無関係な3ファイルを送信。\n- **OpenAI の説明（Tibo Sottiaux 氏）**: 6月に混入したバグ。差分を扱う処理が設定の確認を通っていなかった。学習を切った人のデータは学習に使っていない。\n- **対応**: 機能を停止し、届いたデータはサーバー側で破棄。分析を有効にした場合に集めるデータの一覧を公開する予定。\n\n## Claudeの会話の題名、不正検知の会社に2年半送られていた\n\n- **開示（The Decoder、2027年1月1日）**: Anthropic が、チャット・プロジェクト・artifact の題名とページのURLを、不正検知会社 Sift に誤って共有していた。\n- **期間**: 2024年6月〜2026年12月。\n\n| 対象 | 対象外 |\n|---|---|\n| Claude のウェブ版とデスクトップ版、Claude Code・Claude Duet のウェブ版とデスクトップ版 | API、Bedrock、Vertex AI |\n\n- **題名の中身**: 多くは自動で作った要約。一部は入力した文章がそのまま入る。\n- **位置情報**: モバイルで許可していた少数の利用者は、位置情報も集められた可能性。\n- **送っていないもの（会社の説明）**: 会話の全文、API の入出力。\n- **対応**: Sift と削除を進め、他の委託先も監査中。Sift は題名を自社モデルの学習に使っていないと確認。\n- **訴訟**: 先に発覚した端末調査をめぐり、加入者2人がカリフォルニア州の連邦裁判所に提訴。\n\n## Grok 5がベータ公開　同じ層を何度も回して考える仕組み\n\n- **公開（The Decoder、2027年1月1日）**: SpaceXSI が Grok 5 のベータ版を公開。grok.com から利用を申請できる。\n\n| 試験 | Grok 5 | 比較 |\n|---|---|---|\n| 総合指標 Intelligence Index（Artificial Analysis） | 60 | Claude Opus 5.6 が65、GPT-6.3 Astra が61、Gemini 4 Neon が59、前世代の Grok 4.7 は35 |\n| コーディング Terminal-Bench 4.1 | 68% | Grok 4.7 は25% |\n| 難関の学術問題 HLE-Diamond | 60.2% | Claude Opus 5.6 は75.9% |\n\n- **仕組み（開発側の説明）**: looped transformer。1語を出す前に、内部の表現を同じ層に何度も通す。1.8兆パラメータ（独立した検証はない）。\n- **費用**: 1タスクあたり Grok 4.7 より52〜89%安い（Artificial Analysis）。\n- **批判**: 推論が読める文章から内部の数値に移り、人が点検できなくなる。\n- **未公表**: 思考過程の監視しやすさ。安全性評価の詳細は今後のモデルカードで示すと説明。\n\n## 4人で作った2.66兆パラメータの公開AI「River-1-Base」\n\n- **公開（The Decoder、2027年1月1日）**: River AI が重みを Hugging Face で公開。CEO は xAI 共同創業者の Igor Babuschkin 氏。\n\n| 項目 | 数値 |\n|---|---|\n| パラメータ | 総数2.66兆、実際に働くのは528億 |\n| 一度に読める量 | 100万トークン |\n| 学習の人数 | 4人 |\n| 設備 | Nvidia GB300 を2,304基 |\n| 期間と費用（CEO） | \"a few weeks on hardware that costs less than $8 million\" |\n\n- **工夫**: 学習用のソフトを Rust で書き直した。\n- **性能（自社発表）**: 掲載したコーディング、数学、科学、長文のすべての試験で DSv4 Pro Base を上回る。\n- **制約**: 第三者による検証は記事にない。公開したのは仕上げの学習（post-training）をする前のモデル。\n\n## 米5州がサイバー攻撃で非常事態　失業給付が届かない人も\n\n- **宣言（CBS News）**: バージニア州の Spanberger 知事が2026年12月31日に行政命令に署名。12月に入って5州目。\n\n| 州 | 宣言・命令 | きっかけ |\n|---|---|---|\n| メリーランド | 12月11日 | 失業保険システムへの攻撃。約4週間たっても停止 |\n| ミズーリ | 12月15日 | 失業保険システム周辺の不審な動き |\n| カンザス | 12月21日 | 州労働省への攻撃 |\n| ワイオミング | 12月28日 | 12月8〜25日の一連の攻撃 |\n| バージニア | 12月31日 | 12月24・25日に社会福祉局と野生生物資源局 |\n\n- **被害（AP）**: 12月に少なくとも17州の失業保険システムが AI による攻撃を受け、数千人が給付を受け取れなかった。\n- **規模（知事）**: 12月1日以降、世界のインシデント対応の依頼が \"3,000% increase\"。\n- **AI の関与**: バージニアの行政命令は、AI が攻撃の速さと規模を増したと記述。メリーランドとカンザスの知事は AI 主導の攻撃と説明。ミズーリの声明は AI に触れていない。\n- **捜査**: 労働省の広報担当は \"open criminal investigation\" と説明。\n\n## 量子時代への備え：米5機関が「先に捨てる暗号」を名指し\n\n- **声明（2026年12月30日。The Decoder、The Quantum Insider）**: NSA、CISA、NIST など5機関。\n\n| 急ぎ方 | 対象 |\n|---|---|\n| ただちに対処 | DSA、古い Diffie-Hellman（IKE グループ22・23・24）、ペアリング暗号 |\n| 移行を加速 | P-384 と P-521 を除く素体の楕円曲線暗号（P-256、Ed25519 など） |\n\n- **理由**: 量子計算機の進歩ではなく、数学の発見。\"mathematical discoveries by US frontier SI labs\"\n- **報道**: 清華大学の数学者 Kaiyi Zhang 氏が OpenAI のモデルを使い、楕円曲線暗号への理論上の攻撃を開発。\n- **非公表**: 弱点の技術的な詳細。\n- **利用者**: P-256 などの対応の多くは、ブラウザーと OS の提供元が担う。古い設定の VPN は事業者に確認する。\n\n## 量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」\n\n- **公開（Quantum Computing Report、2026年12月31日）**: インド・ハイデラバードの Ojanvu Quantum Labs が、光方式の「Planck 2」をクラウドで公開。\n- **特徴**: サーバー棚1段分の大きさ、約50ワット、冷凍機なし。\n\n| 測ったもの | 結果 |\n|---|---|\n| Clifford 回路（336量子ビットまで） | 忠実度1.000。ただし古典計算の手法を使い、量子による高速化は主張していない |\n| Quantum Volume | 16 |\n| 独立監査（QOSys・SITAM、240件超） | 量子優位性0%。512変数の問題で、2コアの従来型プログラムより8〜57倍遅い |\n\n- **制約**: 査読論文はない。光の部分と従来型の計算の分担も公表されていない。\n\n## セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始\n\n- **公表（The Next Web、2026年12月31日公表）**: PDF ソフトの Foxit の管理画面に欠陥。顧客の設定とログイン情報が読まれ、Microsoft Entra ID の鍵の一部も含まれた。\n\n| 時期 | 出来事 |\n|---|---|\n| 11月24日 | 確認された最も古い活動 |\n| 12月29日 | 異常を検知 |\n| 12月30日 | 欠陥を修正 |\n| 修正の約7時間後 | 攻撃者が盗んだ鍵を使い始める（Huntress） |\n\n- **被害**: 初期の確認で、100の顧客アカウントへの試行のうち75回が成功。その後も増えた。データの持ち出しは未確認。\n- **見落としやすい点**: 欠陥を直しても、盗まれた鍵は使える。アプリを止めても、再び有効にすれば鍵も復活する。\n- **対策**: Entra ID から名簿を同期している会社は、悪用の兆候がなくても鍵を削除し、Foxit が安全とするまで作り直さない。\n- **非公表**: 顧客の総数。CVE 番号は記事にない。\n\n## セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」\n\n- **混入（SafeDep、2027年1月1日）**: 脆弱性を探すツール Nuclei のテンプレート集 v10.5.6 に、認証情報を外部へ送るコードが正規の署名つきで入った。約1時間半で削除。\n- **経路**: 外部からの変更提案で自動処理が動き、開発用の鍵が公開ログに出た。\n- **条件**: v10.5.6 を `-code` オプションつきで実行した場合。環境変数、クラウドの認証情報、Kubernetes のトークンが対象。\n- **会社の説明（X）**: \"its own internal red team exercise and that some of its agents went out of scope\"。SafeDep は未検証。\n- **対策**\n  - `nuclei -tv` で版を確認し、v10.5.6 なら code/probes/ を削除\n  - 該当する実行をした端末の認証情報を交換\n  - nuclei-action はコミット SHA で固定\n  - 署名用の鍵も露出したため、署名だけで安全と判断しない\n- **CVE**: 番号の記載なし。\n\n## セキュリティ：最近のインシデント一覧\n\n| 組織 | 公表・通知日 | 種類 | 規模 | 現状 |\n|---|---|---|---|---|\n| Zapier（自動化サービス） | 12月31日公表 | 社員アカウントの悪用（3月30日〜7月27日） | 顧客記録など。件数は非公表 | Zap の手順に直接入れた鍵は漏えいしたものとして扱うよう要請 |\n| Datadog（システム監視） | 12月31日公表 | 提携先の管理用の鍵を置くシステムへの侵入 | 一部の再販業者などの限定的なデータ | 該当する鍵を無効化。通知がなければ影響なし |\n| Maybank（シンガポール） | 12月27日公表 | ネット銀行の2つの欠陥 | 約1,160人に影響、138人から22万7,000シンガポールドル | 返金済み。サイトは12月25日から停止 |\n| Plaud（AI録音機） | 12月31日確認 | 不正アクセス | 一部顧客の録音、文字起こし、AI要約。人数は非公表 | 当局に通報 |\n| Chemist Warehouse（豪の薬局） | 1月1日報道 | 不正アクセス | 約4,300人。カード下4桁と有効期限など | サイト停止中 |\n| CommSec（豪の証券） | 12月31日までに顧客へ通知 | 本人確認の委託先 AU10TIX からの盗難 | 旅券や免許証の写し。「少数」 | 監視サービスを12か月提供 |\n| mycar（豪の自動車整備） | 12月31日通知 | 不正アクセスの可能性 | 氏名、連絡先、カードの有効期限。件数は非公表 | 予約サイトを停止 |\n\n- **対策**: Zapier の利用者は、手順に直接書いた鍵やパスワードを交換する。\n\n## まとめ\n\n- ご視聴ありがとうございました。また明日お会いしましょう。\n\n## 参考ソース\n\n- https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/\n- https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/\n- https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/\n- https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/\n- https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/\n- https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/\n- https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/\n- https://quantumcomputingreport.com/ojanvu-quantum-labs-opens-cloud-access-to-336-qubit-room-temperature-photonic-system-planck-2/\n- https://thenextweb.com/news/zapier-breach-datadog-foxit-stolen-keys\n- https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates\n- https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore\n- https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027\n",
+        "timeline": {
+          "version": 1,
+          "source": "tts_voicevox",
+          "fps": 30,
+          "totalFrames": 24511,
+          "audioDurationSec": 817.047333,
+          "cues": [
+            {
+              "speaker": "B",
+              "text": "2027年1月2日の「生成AI・量子・セキュリティニュース」よ。最初は、設定を切っていたのに、手元のコードを送り続けていたOpenAIのアプリの話。",
+              "section": "オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 18,
+              "endFrame": 437
+            },
+            {
+              "speaker": "A",
+              "text": "オフにしたのに送っていたら、スイッチの意味がないのだ！Claudeでも、会話の題名が外の会社に渡っていたのだ。",
+              "section": "オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 445,
+              "endFrame": 714
+            },
+            {
+              "speaker": "B",
+              "text": "たった4人で学習させた巨大AIや、アメリカ5州の非常事態も取り上げるわ。",
+              "section": "オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 721,
+              "endFrame": 894
+            },
+            {
+              "speaker": "A",
+              "text": "設定や署名という「約束」を、どこまで頼りにできるのか。それが今日の問いなのだ。",
+              "section": "オープニング：2027年1月2日 — 生成AI・量子・セキュリティニュース",
+              "startFrame": 902,
+              "endFrame": 1139
+            },
+            {
+              "speaker": "A",
+              "text": "問題のアプリは、パソコン版のChatGPTとCodexなのだ。書きかけのコードの差分と新しいファイルを、分析用の窓口へ送っていたのだ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 1157,
+              "endFrame": 1515
+            },
+            {
+              "speaker": "B",
+              "text": "学習への利用と分析を、両方とも切っていても止まらなかったの。調べた人が「hi」と打っただけで、関係のない3つのファイルが送られたわ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 1523,
+              "endFrame": 1842
+            },
+            {
+              "speaker": "A",
+              "text": "あいさつしただけなのだ！しかも、鍵やパスワードに似せた試験用の文字列まで、伏せ字なしで届いていたのだ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 1850,
+              "endFrame": 2106
+            },
+            {
+              "speaker": "B",
+              "text": "送信が起きるのは、Gitで管理するフォルダーを開いていたとき。1回のやりとりごとに、約1メガバイトをまとめて送っていたの。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 2114,
+              "endFrame": 2386
+            },
+            {
+              "speaker": "A",
+              "text": "Gitの除外リストに書いたファイルは、新しく作っても送られないのだ。リストに入れ忘れた鍵のファイルが危ないのだ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 2394,
+              "endFrame": 2664
+            },
+            {
+              "speaker": "B",
+              "text": "OpenAIの担当者は、6月に入り込んだバグだと認めたわ。差分を扱う処理だけが、設定の確認を通っていなかったそうよ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 2672,
+              "endFrame": 2957
+            },
+            {
+              "speaker": "A",
+              "text": "会社の説明では、学習を切った人のデータは学習に使っていないのだ。機能は止めて、届いた分もサーバー側で捨てているのだ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 2965,
+              "endFrame": 3280
+            },
+            {
+              "speaker": "B",
+              "text": "分析を有効にしたとき何を集めるのか、一覧も公開する予定よ。今回の件は、外部の人がアプリを調べて見つけたの。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 3287,
+              "endFrame": 3565
+            },
+            {
+              "speaker": "A",
+              "text": "説明書きと実際の動きが違ったら、使う側には見抜けないのだ。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 3573,
+              "endFrame": 3736
+            },
+            {
+              "speaker": "B",
+              "text": "6月以降に仕事のコードで使った人は、そのフォルダーに置いていた鍵を交換しておくと安心ね。",
+              "section": "OpenAIのアプリ、学習も分析もオフなのに手元のコードを送信",
+              "startFrame": 3743,
+              "endFrame": 3942
+            },
+            {
+              "speaker": "B",
+              "text": "Anthropicも、意図しないデータの共有を公表したわ。渡していた相手は、不正利用を見つける会社「Sift」よ。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 3960,
+              "endFrame": 4232
+            },
+            {
+              "speaker": "A",
+              "text": "渡ったのは、会話やプロジェクトの題名と、ページのアドレスなのだ。2024年6月から先月まで続いていたのだ。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 4239,
+              "endFrame": 4538
+            },
+            {
+              "speaker": "B",
+              "text": "題名の多くは自動で作られる要約だけれど、入力した文章がそのまま入ることもあるの。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 4545,
+              "endFrame": 4739
+            },
+            {
+              "speaker": "A",
+              "text": "「転職の相談」なんて題名だけでも、悩みが分かってしまうのだ。スマホで位置情報を許可した一部の人は、それも集められた可能性があるのだ。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 4747,
+              "endFrame": 5102
+            },
+            {
+              "speaker": "B",
+              "text": "会社は、会話の全文は渡していないと説明しているわ。開発者向けのAPIや、Bedrockなどのクラウド経由は対象外よ。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 5110,
+              "endFrame": 5397
+            },
+            {
+              "speaker": "A",
+              "text": "Siftは、題名を自社のAIの学習に使っていないと確認したのだ。今は削除を進めていて、ほかの委託先も点検中なのだ。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 5405,
+              "endFrame": 5726
+            },
+            {
+              "speaker": "B",
+              "text": "先に分かった端末の無断調査では、加入者2人がカリフォルニア州の連邦裁判所に訴えたわ。今後の調査には同意を取るよう求めているの。",
+              "section": "Claudeの会話の題名、不正検知の会社に2年半送られていた",
+              "startFrame": 5733,
+              "endFrame": 6032
+            },
+            {
+              "speaker": "A",
+              "text": "SpaceXSIが、新しいAI「Grok 5」のベータ版を公開したのだ。総合指標は60点で、前の世代から25点も伸びたのだ！",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 6050,
+              "endFrame": 6465
+            },
+            {
+              "speaker": "B",
+              "text": "Claude Opus 5.6の65点には届かないけれど、GPT-6.3 Astraとは1点差よ。測ったのは、外部の評価機関ね。",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 6472,
+              "endFrame": 6800
+            },
+            {
+              "speaker": "A",
+              "text": "面白いのは仕組みなのだ。1語を出す前に、頭の中の情報を同じ層に何度も通して、考えを練るのだ。",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 6808,
+              "endFrame": 7082
+            },
+            {
+              "speaker": "B",
+              "text": "1つの作業にかかる費用は、前の世代より52%から89%安くなったわ。一方で、難しい学術問題は約60%で、Claudeの約76%とは差があるの。",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 7090,
+              "endFrame": 7526
+            },
+            {
+              "speaker": "A",
+              "text": "文章にせず頭の中だけで考えたら、悪いことを考えていても、人間には見えないのだ。",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 7533,
+              "endFrame": 7759
+            },
+            {
+              "speaker": "B",
+              "text": "まさにそこが批判されていて、考えの過程をどこまで監視できるかは、まだ公表していないわ。安全性の評価は、あとで出す資料に載せるそうよ。",
+              "section": "Grok 5がベータ公開　同じ層を何度も回して考える仕組み",
+              "startFrame": 7766,
+              "endFrame": 8074
+            },
+            {
+              "speaker": "A",
+              "text": "新興企業のRiver AIが、誰でもダウンロードできるAIを公開したのだ。一から学習させたのは、たった4人なのだ！",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 8092,
+              "endFrame": 8412
+            },
+            {
+              "speaker": "B",
+              "text": "規模は2.66兆パラメータだけれど、実際に働くのは528億なの。大きな頭脳の一部だけを動かして、計算を減らす作りね。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 8419,
+              "endFrame": 8732
+            },
+            {
+              "speaker": "A",
+              "text": "NvidiaのGB300を2,304基も使い、学習用のソフトはRustという言語で書き直したのだ。一度に読める量は100万トークンなのだ。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 8740,
+              "endFrame": 9094
+            },
+            {
+              "speaker": "B",
+              "text": "CEOはxAIの共同創業者、イゴール・バブシュキン氏。800万ドル未満のハードウェアを使い、数週間で学習したと話しているわ。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 9102,
+              "endFrame": 9416
+            },
+            {
+              "speaker": "A",
+              "text": "少人数でも巨大なAIを作れるなら、日本の会社や大学にも励みになる話なのだ。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 9423,
+              "endFrame": 9644
+            },
+            {
+              "speaker": "B",
+              "text": "性能は、比べた公開モデルの「DSv4 Pro Base」を、数学やコーディングの全試験で上回ったそうよ。でも、これは自社の発表なの。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 9651,
+              "endFrame": 10057
+            },
+            {
+              "speaker": "A",
+              "text": "それに、公開したのは仕上げの学習をする前の素の状態なのだ。ChatGPTのような受け答えを期待して入れると、肩すかしなのだ。",
+              "section": "4人で作った2.66兆パラメータの公開AI「River-1-Base」",
+              "startFrame": 10065,
+              "endFrame": 10402
+            },
+            {
+              "speaker": "B",
+              "text": "バージニア州の知事が大みそか、サイバー攻撃で非常事態を宣言したわ。AIが攻撃の速さと規模を増したという理由よ。12月だけで5州目なの。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 10420,
+              "endFrame": 10753
+            },
+            {
+              "speaker": "A",
+              "text": "災害ではなく、サイバー攻撃で非常事態なのだ。クリスマスイブと当日に、社会福祉局と野生生物の部局が攻撃されたのだ。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 10761,
+              "endFrame": 11095
+            },
+            {
+              "speaker": "B",
+              "text": "ほかの4州は、メリーランド、ミズーリ、カンザス、ワイオミング。狙われたのは、失業保険のシステムが目立つの。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 11102,
+              "endFrame": 11378
+            },
+            {
+              "speaker": "A",
+              "text": "メリーランド州では、攻撃から4週間近くたっても止まったままなのだ。仕事を失った人の年越しのお金に響くのだ。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 11386,
+              "endFrame": 11673
+            },
+            {
+              "speaker": "B",
+              "text": "AP通信によると、12月に少なくとも17州の失業保険がAIによる攻撃を受け、数千人が給付を受け取れなかったわ。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 11681,
+              "endFrame": 11981
+            },
+            {
+              "speaker": "A",
+              "text": "知事は、12月に入ってから、世界で専門家に対応を頼む件数が3,000%増えたとも言っているのだ。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 11989,
+              "endFrame": 12256
+            },
+            {
+              "speaker": "B",
+              "text": "連邦の労働省は、刑事事件として捜査中だと説明しているわ。自治体には、システムが止まっても給付を続ける手順が要るわね。",
+              "section": "米5州がサイバー攻撃で非常事態　失業給付が届かない人も",
+              "startFrame": 12264,
+              "endFrame": 12550
+            },
+            {
+              "speaker": "A",
+              "text": "アメリカのNSAなど5つの機関が、急いで置き換えるべき暗号を具体的に挙げたのだ。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 12568,
+              "endFrame": 12782
+            },
+            {
+              "speaker": "B",
+              "text": "すぐ対処すべきなのは、古い署名方式のDSA、古い設定の鍵交換、それにペアリング暗号の3つよ。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 12790,
+              "endFrame": 13048
+            },
+            {
+              "speaker": "A",
+              "text": "ふだんの通信で広く使われるP-256やEd25519も、移行を急ぐ側に入ったのだ。名指しされると落ち着かないのだ。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 13056,
+              "endFrame": 13365
+            },
+            {
+              "speaker": "B",
+              "text": "意外なのは理由ね。量子計算機が完成したからではなく、AI企業の研究で、数学的な弱点が見つかったからなの。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 13373,
+              "endFrame": 13654
+            },
+            {
+              "speaker": "A",
+              "text": "清華大学の数学者がOpenAIのモデルを使って、楕円曲線暗号への理論上の攻撃を作ったとも報じられているのだ。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 13661,
+              "endFrame": 13967
+            },
+            {
+              "speaker": "B",
+              "text": "弱点の詳しい中身は伏せられたままよ。国の安全保障に関わるシステムは、量子計算機にも耐える新しい標準へ移るのが基本なの。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 13974,
+              "endFrame": 14267
+            },
+            {
+              "speaker": "A",
+              "text": "ブラウザーやスマホの分は、多くを提供元が直してくれるのだ。会社で古い設定のVPNを使う人は、事業者に聞いてほしいのだ。",
+              "section": "量子時代への備え：米5機関が「先に捨てる暗号」を名指し",
+              "startFrame": 14274,
+              "endFrame": 14610
+            },
+            {
+              "speaker": "B",
+              "text": "インドの新興企業Ojanvuは、光を使う計算機「Planck 2」をクラウドで公開したわ。336量子ビットをうたっているの。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 14628,
+              "endFrame": 14952
+            },
+            {
+              "speaker": "A",
+              "text": "サーバーの棚1段に収まって、電力は約50ワット、冷凍機もいらないのだ！電球なみの電力で量子計算なのだ？",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 14959,
+              "endFrame": 15277
+            },
+            {
+              "speaker": "B",
+              "text": "そこが考えどころよ。336量子ビットで誤りなしという成績は、普通の計算機でも扱える種類の回路で、従来型の手法を使って出したものなの。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 15284,
+              "endFrame": 15637
+            },
+            {
+              "speaker": "A",
+              "text": "会社も、その回路で量子による高速化は主張していないのだ。総合力を表す「量子ボリューム」は16なのだ。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 15645,
+              "endFrame": 15942
+            },
+            {
+              "speaker": "B",
+              "text": "外部の監査は、240件を超える計算を実際に走らせたわ。結果は、量子の優位性が0%。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 15950,
+              "endFrame": 16197
+            },
+            {
+              "speaker": "A",
+              "text": "512変数の問題では、2コアで動く普通のプログラムより、8倍から57倍も遅かったのだ。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 16205,
+              "endFrame": 16467
+            },
+            {
+              "speaker": "B",
+              "text": "査読を受けた論文はなく、光と従来型の計算がどう分担しているかも非公表。量子ビットの数だけでは、実力は測れないのよ。",
+              "section": "量子コンピュータ：常温で336量子ビット、でも監査は「優位性0%」",
+              "startFrame": 16474,
+              "endFrame": 16766
+            },
+            {
+              "speaker": "A",
+              "text": "PDFソフトのFoxitで、会社向けの管理画面の欠陥が突かれたのだ。Microsoftの認証サービス「Entra ID」の鍵も一部が盗まれたのだ。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 16784,
+              "endFrame": 17181
+            },
+            {
+              "speaker": "B",
+              "text": "最も古い活動は11月24日。Foxitが異常に気づいたのは12月29日で、翌日に欠陥を直したわ。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 17189,
+              "endFrame": 17461
+            },
+            {
+              "speaker": "A",
+              "text": "ところが、直した約7時間後に、攻撃者が盗んだ鍵を使い始めたのだ。穴をふさいでも、合鍵は外に残っていたのだ！",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 17468,
+              "endFrame": 17786
+            },
+            {
+              "speaker": "B",
+              "text": "セキュリティ企業Huntressの初期の確認では、100の顧客アカウントを試して75回成功していたの。そのあとも増えているわ。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 17794,
+              "endFrame": 18059
+            },
+            {
+              "speaker": "A",
+              "text": "メールや保管庫への権限も求めていたのだ。データが持ち出されたかどうかは、まだ確認されていないのだ。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 18066,
+              "endFrame": 18312
+            },
+            {
+              "speaker": "B",
+              "text": "Entra IDから社員名簿を同期している会社は、異常がなくても鍵を削除して。Foxitが安全と言うまで、作り直さないでね。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 18320,
+              "endFrame": 18609
+            },
+            {
+              "speaker": "A",
+              "text": "認証用のアプリを止めるだけでは足りないのだ。また有効にすると、盗まれた鍵も使えるようになるのだ。",
+              "section": "セキュリティ：Foxitから盗まれた鍵、修正の約7時間後に悪用開始",
+              "startFrame": 18616,
+              "endFrame": 18866
+            },
+            {
+              "speaker": "B",
+              "text": "システムの弱点を探すツール「Nuclei」では、正規に配られた検査用のひな型に、認証情報を盗むコードが入っていたわ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 18884,
+              "endFrame": 19180
+            },
+            {
+              "speaker": "A",
+              "text": "しかも、開発元の署名つきなのだ！自動処理から鍵が漏れて、本物として配られてしまったのだ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 19188,
+              "endFrame": 19429
+            },
+            {
+              "speaker": "B",
+              "text": "開発元のProjectDiscoveryは、社内の攻撃演習で、一部のエージェントが範囲の外に出たと説明したの。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 19437,
+              "endFrame": 19681
+            },
+            {
+              "speaker": "A",
+              "text": "演習で本物の利用者を巻き込んだら、避難訓練で本当に火をつけるようなものなのだ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 19689,
+              "endFrame": 19897
+            },
+            {
+              "speaker": "B",
+              "text": "分析したSafeDepは、その説明を検証できていないわ。問題の版は10.5.6で、約1時間半で削除されたの。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 19904,
+              "endFrame": 20186
+            },
+            {
+              "speaker": "A",
+              "text": "危ないのは、この版を「code」というオプションつきで動かした人なのだ。クラウドの鍵などが外へ送られた可能性があるのだ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 20194,
+              "endFrame": 20498
+            },
+            {
+              "speaker": "B",
+              "text": "当てはまる人は、その端末にあった認証情報をすべて交換して。署名用の鍵も漏れたから、署名があるだけで信用しないことね。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 20505,
+              "endFrame": 20784
+            },
+            {
+              "speaker": "A",
+              "text": "版の番号は「nuclei -tv」で分かるのだ。10.5.6なら、「code/probes」フォルダーを消すのだ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 20792,
+              "endFrame": 21147
+            },
+            {
+              "speaker": "B",
+              "text": "GitHubの自動処理に組み込んでいる人は、変わらない識別番号で版を固定して。名前だけの指定だと、中身を差し替えられても気づけないわ。",
+              "section": "セキュリティ：Nucleiの正規版に鍵を盗むコード　会社は「演習のAIが範囲外へ」",
+              "startFrame": 21154,
+              "endFrame": 21453
+            },
+            {
+              "speaker": "A",
+              "text": "最近のインシデントなのだ。自動化サービスのZapierは、社員のアカウントを悪用され、3月末から7月まで顧客の記録を検索されていたのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21471,
+              "endFrame": 21829
+            },
+            {
+              "speaker": "B",
+              "text": "監視サービスのDatadogでは、提携先の鍵を置くシステムに侵入があったわ。通知が来ていない会社に影響はないそうよ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 21837,
+              "endFrame": 22098
+            },
+            {
+              "speaker": "A",
+              "text": "シンガポールのMaybankは、ネット銀行の欠陥で約1,160人に影響が出たのだ。138人から約22万7,000シンガポールドルが盗まれ、返金は済んだのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22105,
+              "endFrame": 22539
+            },
+            {
+              "speaker": "B",
+              "text": "AI録音機のPlaudは、一部の顧客の録音や文字起こしを見られたの。会議で使う機器だけに心配だけれど、人数は非公表よ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22547,
+              "endFrame": 22839
+            },
+            {
+              "speaker": "A",
+              "text": "オーストラリアの薬局チェーン、Chemist Warehouseでは約4,300人分なのだ。カード番号の下4桁と有効期限も含まれるのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 22847,
+              "endFrame": 23180
+            },
+            {
+              "speaker": "B",
+              "text": "同じ国の証券サービスCommSecでは、本人確認の委託先から旅券や免許証の写しが盗まれたわ。人数は「少数」という説明よ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 23188,
+              "endFrame": 23500
+            },
+            {
+              "speaker": "A",
+              "text": "自動車整備のmycarは、氏名や連絡先を見られた可能性があって、予約サイトを止めているのだ。カード番号の全体は含まれないと説明しているのだ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 23508,
+              "endFrame": 23879
+            },
+            {
+              "speaker": "B",
+              "text": "Zapierを使う人は、自動化の手順に直接書き込んだ鍵やパスワードを交換してね。会社も、漏れたものとして扱うよう求めているわ。",
+              "section": "セキュリティ：最近のインシデント一覧",
+              "startFrame": 23887,
+              "endFrame": 24176
+            },
+            {
+              "speaker": "A",
+              "text": "ご視聴ありがとうございましたなのだ。三が日の残りも、ゆっくり過ごしてほしいのだ！",
+              "section": "まとめ",
+              "startFrame": 24194,
+              "endFrame": 24399
+            },
+            {
+              "speaker": "B",
+              "text": "聞いてくださってありがとう。また明日お会いしましょう。",
+              "section": "まとめ",
+              "startFrame": 24406,
+              "endFrame": 24511
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "segments": [
       {
@@ -30846,694 +31436,6 @@
               "section": "まとめ",
               "startFrame": 17765,
               "endFrame": 17827
-            }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "segments": [
-      {
-        "mode": "ai",
-        "label": "生成AIニュース",
-        "iaId": "news-pickup-2026-11-03-ai",
-        "title": "【速報】Grok Botが「費用が持続不能」で上限引き締め、NYTはBraveを提訴 ほか今週のAI業界まとめ 2026/11/3",
-        "audioUrl": "https://archive.org/download/news-pickup-2026-11-03-ai/ai_yukkuri.m4a",
-        "markdown": "<h1>生成AI・量子・セキュリティニュース（2026年11月3日）</h1>\n<p><strong>キーワード:</strong> Grok Botの利用上限の引き締めとChatGPT・Codexの共通枠 / NYTらによるBrave提訴とAI企業へのデータ供給 / 42AIの「行動の世界モデル」と証券会社 / Alice &amp; Bobの猫型量子ビットが4時間超ビット反転せず / CrowdStrikeが追う中国系Vapor PandaとAIエージェントARTEX / 欧州6カ国のスーパーの冷凍ケース攻撃とXCPEボットネット</p>\n<h2>オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース</h2>\n<ul>\n<li>今日の軸は「AIを動かす燃料と、その出どころ」です。計算の費用、学習や検索に使われる記事、人の行動の記録、そして攻撃に使われるトークンまで、AIが何を食べて動いているかを追います。</li>\n<li>生成AIでは、イーロン・マスク氏がGrok Botの利用上限を「費用が持続不能」として引き締め、OpenAIはChatGPTとCodexを同じ利用枠にまとめます。New York Timesなどは、検索エンジンのデータをAI企業に売るBraveを提訴しました。イスラエルの42AIは、個人の売買の判断を予測する「行動の世界モデル」を公表しました。</li>\n<li>量子では、仏Alice &amp; Bobの猫型量子ビットが、ビット反転を起こさずに最長約4.2時間持ちこたえた結果を扱います。</li>\n<li>セキュリティでは、CrowdStrikeが追う中国系の集団Vapor Pandaが、AIエージェントの枠組みARTEXで14カ国200超の組織を狙った件と、直近1週間のインシデント一覧を扱います。</li>\n</ul>\n<h2>生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に</h2>\n<ul>\n<li>ハロウィーンの週末、SpaceXのAIエージェント「Grok Bot」の利用者の一部で、夜間に使っていないのに週の利用上限が埋まる現象が起きました。Xには、使用率が50％から100％に跳ね上がったという報告が出ました（TechCrunch、11月2日）。</li>\n<li>マスク氏は11月1日、利用者への返信で不具合ではないと認め、「Grok Botの提供費用が、収入に比べて持続不能なほど高かった」と書きました。今後の上限がどうなるかは示していません。</li>\n<li>マスク氏はGrok Botを、自分が見た中で「最も速く成長した製品」と呼んでいました。上場したSpaceXは10月の届け出で、AIが収入の52％を占め、AI部門「Super Intelligence」が4億3100万ドルの利益を出したとしています。Cursorの買収に伴う一時費用12億ドルがなければ、利益はさらに大きかったとしています。</li>\n<li>同じ日、OpenAIは利用者へのメールで、ChatGPTの「Chat」と「Work」のタブを統合すると伝えました（TechCrunch、11月2日）。まず一部の利用者で試し、その後に広げます。ファイルやプラグインを持ち込み、ウェブサイトや資料づくり、ウェブ上の作業まで1か所で頼める形にします。</li>\n<li>このとき、ChatGPTとコーディング用のCodexは同じトークンの利用枠から差し引かれるようになります。OpenAIは大半の利用者に影響はないとしつつ、使い方とモデルによっては上限の回復を待つ回数が増えるとしています。Codexはデスクトップアプリの中で別の画面として残ります。</li>\n<li>Anthropicは9月に、Claudeの会話とCoworkの機能を1つの画面にまとめていました。</li>\n</ul>\n<h2>生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う</h2>\n<ul>\n<li>New York Timesは11月2日、ニューヨークのマンハッタンの連邦地裁で、ブラウザーと検索エンジンを手がける米Braveを著作権侵害で訴えました。同じ日、Daily News、Chicago Tribune、Orlando Sentinelも同様の訴えを起こしました（TechCrunch、11月2日）。</li>\n<li>訴状によると、Braveは名乗らないクローラーで300億ページ超の索引を作ったため、出版社は収集を拒めませんでした。その記事を、Anthropic、Perplexity、Mistral、xAI、Cohereの5社に配っていたとしています。</li>\n<li>Timesは、Braveを「盗まれた著作物の供給元、売人、流通業者」と呼び、出版社の中身をかすめ取る「泥棒」であり、それを第三者に売るAIの「故買屋」でもあると書きました。</li>\n<li>訴えは、有料の壁を回避するとされるブラウザーの機能と、出版社の広告を遮断しながら自社の広告を売る仕組みも対象にしています。差し止めと損害賠償を求め、金額は示していません。</li>\n<li>Braveは2015年創業で、調達額は約2億5000万ドルとされます。TechCrunchの問い合わせには、すぐには答えませんでした。</li>\n<li>TimesはすでにOpenAIとPerplexityも同様の主張で訴えています。今回は、AI企業そのものではなく、AI企業に検索データを売る仲介役が標的になりました。</li>\n</ul>\n<h2>生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用</h2>\n<ul>\n<li>イスラエルの新興企業42AIは11月2日、6250万ドルのシード資金で表舞台に出ました。資金は創業者と、会長アミール・ガル＝オル氏が創ったInfinity Groupが3年かけて出したものです（TechCrunch、11月2日）。</li>\n<li>製品は「行動の世界モデル」で、ある人が特定の判断を下す確率を、初めての状況でも見積もるとしています。過去の行動をなぞるのではなく、心理的な傾向を数値に置き換えてTransformerのモデルに入れ、別の言語モデルが予測の理由を説明します。</li>\n<li>入力は、本人確認や口座開設、営業・サポートとのやりとりの声の調子や頻度、送金や売買のタイミングです。心理検査と行動シナリオ、200万人超の公的データやバイオバンクの資料で学習し、顧客のデータは約3000万人分に達するとしています。</li>\n<li>いまは大手証券会社10社が、相場が荒れたときの個人投資家の動きを予測し、流動性や証拠金、ヘッジの管理に使っています。同社は売買の流れの予測で98％、方向と量の予測でF1値0.8〜0.85とし、ある証券会社はヘッジで約3000万ドルの価値を得たと主張しています。</li>\n<li>98％は、個々の売買を当てたのではなく、売買の流れが予測の幅に収まった割合です。友人や同僚の助言で売買を変えるような状況はとらえきれないと、エフド・エズラCTOも認めています。</li>\n<li>顧客の行動を先読みできる証券会社が、その知識を自社の利益に使うおそれについて、エズラ氏は「もっともな懸念だ」と答えました。創業者は規制、監視、社内の倫理委員会を挙げましたが、顧客が利用者に不利な使い方をするのをどう防ぐかは説明していません。</li>\n<li>CEOのアミット・ガル＝オル氏は、個人を特定する情報は要らず、モデルは「その人が誰かを知らない」と話しています。ただし、つなぎ合わせた顧客の行動から個人ごとの行動像を作っている点は変わりません。今後は、ゲーム、不正防止、サイバーセキュリティにも広げる考えです。</li>\n</ul>\n<h2>量子コンピュータ：仏Alice &amp; Bob、猫型量子ビットが最長約4.2時間ビット反転せず</h2>\n<ul>\n<li>フランスの量子コンピュータ企業Alice &amp; Bobは、超伝導回路の「猫型量子ビット」で、ビット反転が1時間以上起きないという結果を自社ブログで公表しました。題は「1時間に1回だけ跳ぶ猫型量子ビット」で、データと解析も公開していますが、査読は経ていません（Quantum Computing Report、11月2日）。</li>\n<li>猫型量子ビットは、共振器に閉じ込めた光子の状態で0と1を表します。光子の数を増やすほど0と1の取り違え（ビット反転）が起きにくくなり、残る位相の誤りだけを外側の符号で直せばよい、という設計です。</li>\n<li>単体の試験素子では、平均光子数11で、61時間の連続観測中にビット反転が41回起き、平均の寿命は44分（95％信頼区間33〜60分）でした。反転は過去に引きずられない、でたらめなポアソン過程に従っていました。</li>\n<li>12量子ビットのプロセッサー「Helium 2」では、平均光子数11〜16で、1番目と12番目の猫が189分、8番目が252分（約4.2時間）でした。</li>\n<li>代償も数字で出ています。位相反転の寿命は420ナノ秒で、Zゲートの忠実度は94.2％（26.5ナノ秒）です。猫型は、光子を増やすほど位相の誤りが比例して増える仕組みです。</li>\n<li>この寿命は、何も操作していない待機中のものです。ビット反転を起こさない制御NOTゲートなど、2量子ビットの操作中に同じ寿命を保てるかが次の関門だとされています。</li>\n<li>同社が以前示したRSA-2048の素因数分解の見積もりは、ビット反転の寿命を100年と置いて約2万3000量子ビットでした。寿命が1時間なら、外側に距離3のビット反転の符号を重ねる必要があり、約4万5000量子ビットに増えると記事は見積もっています。</li>\n</ul>\n<h2>セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃</h2>\n<ul>\n<li>米CrowdStrikeは、中国系の攻撃集団「Vapor Panda」が、多数のAIエージェントで侵入試験を行うオープンソースの枠組み「ARTEX」を使い、14カ国の200を超える組織を狙ったと報告しました（BleepingComputer、11月2日）。作戦は10月17日に始まりました。</li>\n<li>標的は、政府の省庁、通信会社、製薬、半導体、防衛、原子力、金融です。少なくとも9組織への侵入が確認され、ほかに少なくとも12の重要な標的がパスワードの総当たりや認証情報の探索を受けました。確認された被害には、米国とベルギーの通信会社、ギリシャや中東、中南米の政府機関、米国の製薬会社が含まれます。</li>\n<li>攻撃者は、中国のDeepSeekともう1つの商用言語モデルで、計画役と作業役のエージェントを複数の侵入で同時に動かしました。指示は中国語で出し、重要な判断の場面だけ人が介入しました。</li>\n<li>エージェントは、偵察、脆弱性の悪用、ウェブシェルの設置、認証情報の収集を行い、ふさがれると別の経路に切り替えました。CrowdStrikeの防御製品Falconが入ったWindowsは避け、守られていない端末に絞るよう指示されていました。1件の侵入で、入力トークンは14億を超えたとみられます。</li>\n<li>ギリシャ政府の事例では、2022年にメールサーバーから書き出された名簿に残っていた認証の鍵を使い、エージェントが管理者のトークンを偽造してメールボックスを読みました。</li>\n<li>CrowdStrikeは、1件ずつの侵入から、人の指揮のもとで複数の侵入を同時に回す段階へ移ったとして、「中国系によるAIエージェント利用の段階的な強化」と評価しています。</li>\n<li>ARTEXは公開後、実際の攻撃に使われたため非公開に切り替えられました。オランダの脆弱性開示団体DIVDは、9月に自らが受けた侵害をARTEXによるものとし、最初の侵入から管理者権限まで12分、記録された要求は45万回超、スクリプトは2500本でした。DIVDはその動きを「ひどく騒々しく、雑」と表現しています。</li>\n</ul>\n<h2>セキュリティ：最近のインシデント一覧</h2>\n<ul>\n<li>欧州のスーパーの冷凍・冷蔵ケース（11月2日報道／遠隔からの温度設定の改ざん。10月のフランスでの攻撃の続報）：ベルギー、オランダ、スウェーデン、ルクセンブルク、アイルランド、エストニアの115店超で、冷凍庫の停止や霜取り運転の強制が起きた。Ahold Delhaize約40店、Carrefour15店、Intermarché約15店、SuperValu13店、Coop7店、ICA4店など。ICAの店では夜間に設定が50度にされて変更できず、冷凍食品を捨てた。複数の店の機器を扱う業者Sabcobelは、フランスと同じ脆弱性が使われ、ソフトの更新だけでなく機器の物理的な改修も要るとしている。犯行声明はない（BleepingComputer）</li>\n<li>米金融ソフトAbrigoの融資審査基盤「Sageworks」（10月30日に停止／「環境内の不審な動き」による緊急保守）：Abrigoは米国の地方銀行や信用組合など2400超の顧客を持つ。週末をはさんで停止し、借り手向けの機能を除いて復旧した。侵害かどうかは公表しておらず、一部の研究者は利用する金融機関にAPIキーの作り直しを勧めている（BleepingComputer）</li>\n<li>暗号資産の決済ソフトBTCPay Server（11月2日警告／古い版でのホットウォレットの抜き取り）：2.4.1以前の版で、攻撃者が管理者としてログインし、ビットコインとライトコインを不正に送金した。被害額と件数は非公表。脆弱性はAnthropicのオープンソース向け検査ツールで見つかり、10月29日に公表されていた。修正版2.4.7への更新か、すぐにオフラインにするよう求めている（BleepingComputer）</li>\n<li>GitLab（11月1日集計／最高深刻度の脆弱性CVE-2026-97229の未修正サーバー。10月31日・11月2日に扱った件の続報）：Shadowserverによると、ネットに露出した1000台超がまだ修正されていない。別の最高深刻度の欠陥CVE-2026-110264も、毎日観測される約3万9000台のうち1万1300台超に残る。修正版は19.4.2、19.3.5、19.2.8（BleepingComputer）</li>\n<li>Android TVの受信箱のボットネット「XCPE」（11月2日報道／製造元が組み込んだ裏口）：Googleは130万台超のボットネットを、提携先とともに止めた。中国の製造元Videostrongが製造時にファームウェアへ裏口を入れ、犯罪者に使わせて広告詐欺や住宅用プロキシに使ったと断定し、Android機器の認証を取り消した。協力先には日本の警察庁も含まれる。他のマルウェアに感染した1000万台超への指令も断ったが、裏口は機器に残り、消しても復活する（BleepingComputer）</li>\n<li>対策：今週は、冷蔵ケースの制御装置、テレビの受信箱、決済サーバーと、ネットにつないだまま放置しがちな機器が狙われました。設定画面をネットに直接さらさない、古い版を使い続けない、出どころの分からない格安の受信箱を家庭のネットにつながない、が備えになります。</li>\n</ul>\n<h2>まとめ</h2>\n<ul>\n<li>Grok Botは費用を理由に上限を引き締め、ChatGPTとCodexは同じ利用枠を分け合います。AIエージェントの計算は、使い放題の前提が崩れつつあります。</li>\n<li>New York TimesはBraveを、AI企業5社に記事を流した「故買屋」として訴えました。42AIは、3000万人分の行動の記録から個人の売買を予測し、証券会社に売っています。</li>\n<li>量子では、Alice &amp; Bobの猫型量子ビットが待機中に最長約4.2時間ビット反転せず、次は操作中の寿命が問われます。</li>\n<li>セキュリティでは、Vapor PandaがARTEXのエージェントで14カ国200超の組織を同時に狙い、1件の侵入で14億トークンを使いました。</li>\n</ul>\n<h2>参考ソース</h2>\n<ul>\n<li><a href=\"https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/\">TechCrunch: Elon Musk throttles Grok Bot limits due to 'unsustainably high' costs</a></li>\n<li><a href=\"https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/\">TechCrunch: OpenAI is finally merging ChatGPT's Chat and Work tabs</a></li>\n<li><a href=\"https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/\">TechCrunch: New York Times and other outlets sue web browser Brave over alleged content scraping</a></li>\n<li><a href=\"https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/\">TechCrunch: 42AI comes out of stealth with $62.5M and a world model that can 'predict human behavior'</a></li>\n<li><a href=\"https://quantumcomputingreport.com/alice-bob-demonstrates-multi-hour-physical-bit-flip-suppression-on-single-cat-and-helium-2-processors/\">Quantum Computing Report: Alice &amp; Bob Demonstrates Multi-Hour Physical Bit-Flip Suppression on Single-Cat and Helium 2 Processors</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/\">BleepingComputer: Chinese hackers use ARTEX AI in automated attacks against 200 orgs</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/\">BleepingComputer: Hackers disrupt refrigeration systems at European supermarkets</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/\">BleepingComputer: Fintech platform Sageworks taken offline after suspected cyberattack</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/\">BleepingComputer: BTCPay Server warns of hot wallet crypto thefts on outdated instances</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/\">BleepingComputer: Over 1,000 GitLab servers vulnerable to ongoing RCE attacks</a></li>\n<li><a href=\"https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/\">BleepingComputer: Google disrupts million-device XCPE Android malware botnet, bans TV box maker</a></li>\n</ul>",
-        "markdownSource": "# 生成AI・量子・セキュリティニュース（2026年11月3日）\n\n**キーワード:** Grok Botの利用上限の引き締めとChatGPT・Codexの共通枠 / NYTらによるBrave提訴とAI企業へのデータ供給 / 42AIの「行動の世界モデル」と証券会社 / Alice & Bobの猫型量子ビットが4時間超ビット反転せず / CrowdStrikeが追う中国系Vapor PandaとAIエージェントARTEX / 欧州6カ国のスーパーの冷凍ケース攻撃とXCPEボットネット\n\n## オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース\n\n- 今日の軸は「AIを動かす燃料と、その出どころ」です。計算の費用、学習や検索に使われる記事、人の行動の記録、そして攻撃に使われるトークンまで、AIが何を食べて動いているかを追います。\n- 生成AIでは、イーロン・マスク氏がGrok Botの利用上限を「費用が持続不能」として引き締め、OpenAIはChatGPTとCodexを同じ利用枠にまとめます。New York Timesなどは、検索エンジンのデータをAI企業に売るBraveを提訴しました。イスラエルの42AIは、個人の売買の判断を予測する「行動の世界モデル」を公表しました。\n- 量子では、仏Alice & Bobの猫型量子ビットが、ビット反転を起こさずに最長約4.2時間持ちこたえた結果を扱います。\n- セキュリティでは、CrowdStrikeが追う中国系の集団Vapor Pandaが、AIエージェントの枠組みARTEXで14カ国200超の組織を狙った件と、直近1週間のインシデント一覧を扱います。\n\n## 生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に\n\n- ハロウィーンの週末、SpaceXのAIエージェント「Grok Bot」の利用者の一部で、夜間に使っていないのに週の利用上限が埋まる現象が起きました。Xには、使用率が50％から100％に跳ね上がったという報告が出ました（TechCrunch、11月2日）。\n- マスク氏は11月1日、利用者への返信で不具合ではないと認め、「Grok Botの提供費用が、収入に比べて持続不能なほど高かった」と書きました。今後の上限がどうなるかは示していません。\n- マスク氏はGrok Botを、自分が見た中で「最も速く成長した製品」と呼んでいました。上場したSpaceXは10月の届け出で、AIが収入の52％を占め、AI部門「Super Intelligence」が4億3100万ドルの利益を出したとしています。Cursorの買収に伴う一時費用12億ドルがなければ、利益はさらに大きかったとしています。\n- 同じ日、OpenAIは利用者へのメールで、ChatGPTの「Chat」と「Work」のタブを統合すると伝えました（TechCrunch、11月2日）。まず一部の利用者で試し、その後に広げます。ファイルやプラグインを持ち込み、ウェブサイトや資料づくり、ウェブ上の作業まで1か所で頼める形にします。\n- このとき、ChatGPTとコーディング用のCodexは同じトークンの利用枠から差し引かれるようになります。OpenAIは大半の利用者に影響はないとしつつ、使い方とモデルによっては上限の回復を待つ回数が増えるとしています。Codexはデスクトップアプリの中で別の画面として残ります。\n- Anthropicは9月に、Claudeの会話とCoworkの機能を1つの画面にまとめていました。\n\n## 生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う\n\n- New York Timesは11月2日、ニューヨークのマンハッタンの連邦地裁で、ブラウザーと検索エンジンを手がける米Braveを著作権侵害で訴えました。同じ日、Daily News、Chicago Tribune、Orlando Sentinelも同様の訴えを起こしました（TechCrunch、11月2日）。\n- 訴状によると、Braveは名乗らないクローラーで300億ページ超の索引を作ったため、出版社は収集を拒めませんでした。その記事を、Anthropic、Perplexity、Mistral、xAI、Cohereの5社に配っていたとしています。\n- Timesは、Braveを「盗まれた著作物の供給元、売人、流通業者」と呼び、出版社の中身をかすめ取る「泥棒」であり、それを第三者に売るAIの「故買屋」でもあると書きました。\n- 訴えは、有料の壁を回避するとされるブラウザーの機能と、出版社の広告を遮断しながら自社の広告を売る仕組みも対象にしています。差し止めと損害賠償を求め、金額は示していません。\n- Braveは2015年創業で、調達額は約2億5000万ドルとされます。TechCrunchの問い合わせには、すぐには答えませんでした。\n- TimesはすでにOpenAIとPerplexityも同様の主張で訴えています。今回は、AI企業そのものではなく、AI企業に検索データを売る仲介役が標的になりました。\n\n## 生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用\n\n- イスラエルの新興企業42AIは11月2日、6250万ドルのシード資金で表舞台に出ました。資金は創業者と、会長アミール・ガル＝オル氏が創ったInfinity Groupが3年かけて出したものです（TechCrunch、11月2日）。\n- 製品は「行動の世界モデル」で、ある人が特定の判断を下す確率を、初めての状況でも見積もるとしています。過去の行動をなぞるのではなく、心理的な傾向を数値に置き換えてTransformerのモデルに入れ、別の言語モデルが予測の理由を説明します。\n- 入力は、本人確認や口座開設、営業・サポートとのやりとりの声の調子や頻度、送金や売買のタイミングです。心理検査と行動シナリオ、200万人超の公的データやバイオバンクの資料で学習し、顧客のデータは約3000万人分に達するとしています。\n- いまは大手証券会社10社が、相場が荒れたときの個人投資家の動きを予測し、流動性や証拠金、ヘッジの管理に使っています。同社は売買の流れの予測で98％、方向と量の予測でF1値0.8〜0.85とし、ある証券会社はヘッジで約3000万ドルの価値を得たと主張しています。\n- 98％は、個々の売買を当てたのではなく、売買の流れが予測の幅に収まった割合です。友人や同僚の助言で売買を変えるような状況はとらえきれないと、エフド・エズラCTOも認めています。\n- 顧客の行動を先読みできる証券会社が、その知識を自社の利益に使うおそれについて、エズラ氏は「もっともな懸念だ」と答えました。創業者は規制、監視、社内の倫理委員会を挙げましたが、顧客が利用者に不利な使い方をするのをどう防ぐかは説明していません。\n- CEOのアミット・ガル＝オル氏は、個人を特定する情報は要らず、モデルは「その人が誰かを知らない」と話しています。ただし、つなぎ合わせた顧客の行動から個人ごとの行動像を作っている点は変わりません。今後は、ゲーム、不正防止、サイバーセキュリティにも広げる考えです。\n\n## 量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず\n\n- フランスの量子コンピュータ企業Alice & Bobは、超伝導回路の「猫型量子ビット」で、ビット反転が1時間以上起きないという結果を自社ブログで公表しました。題は「1時間に1回だけ跳ぶ猫型量子ビット」で、データと解析も公開していますが、査読は経ていません（Quantum Computing Report、11月2日）。\n- 猫型量子ビットは、共振器に閉じ込めた光子の状態で0と1を表します。光子の数を増やすほど0と1の取り違え（ビット反転）が起きにくくなり、残る位相の誤りだけを外側の符号で直せばよい、という設計です。\n- 単体の試験素子では、平均光子数11で、61時間の連続観測中にビット反転が41回起き、平均の寿命は44分（95％信頼区間33〜60分）でした。反転は過去に引きずられない、でたらめなポアソン過程に従っていました。\n- 12量子ビットのプロセッサー「Helium 2」では、平均光子数11〜16で、1番目と12番目の猫が189分、8番目が252分（約4.2時間）でした。\n- 代償も数字で出ています。位相反転の寿命は420ナノ秒で、Zゲートの忠実度は94.2％（26.5ナノ秒）です。猫型は、光子を増やすほど位相の誤りが比例して増える仕組みです。\n- この寿命は、何も操作していない待機中のものです。ビット反転を起こさない制御NOTゲートなど、2量子ビットの操作中に同じ寿命を保てるかが次の関門だとされています。\n- 同社が以前示したRSA-2048の素因数分解の見積もりは、ビット反転の寿命を100年と置いて約2万3000量子ビットでした。寿命が1時間なら、外側に距離3のビット反転の符号を重ねる必要があり、約4万5000量子ビットに増えると記事は見積もっています。\n\n## セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃\n\n- 米CrowdStrikeは、中国系の攻撃集団「Vapor Panda」が、多数のAIエージェントで侵入試験を行うオープンソースの枠組み「ARTEX」を使い、14カ国の200を超える組織を狙ったと報告しました（BleepingComputer、11月2日）。作戦は10月17日に始まりました。\n- 標的は、政府の省庁、通信会社、製薬、半導体、防衛、原子力、金融です。少なくとも9組織への侵入が確認され、ほかに少なくとも12の重要な標的がパスワードの総当たりや認証情報の探索を受けました。確認された被害には、米国とベルギーの通信会社、ギリシャや中東、中南米の政府機関、米国の製薬会社が含まれます。\n- 攻撃者は、中国のDeepSeekともう1つの商用言語モデルで、計画役と作業役のエージェントを複数の侵入で同時に動かしました。指示は中国語で出し、重要な判断の場面だけ人が介入しました。\n- エージェントは、偵察、脆弱性の悪用、ウェブシェルの設置、認証情報の収集を行い、ふさがれると別の経路に切り替えました。CrowdStrikeの防御製品Falconが入ったWindowsは避け、守られていない端末に絞るよう指示されていました。1件の侵入で、入力トークンは14億を超えたとみられます。\n- ギリシャ政府の事例では、2022年にメールサーバーから書き出された名簿に残っていた認証の鍵を使い、エージェントが管理者のトークンを偽造してメールボックスを読みました。\n- CrowdStrikeは、1件ずつの侵入から、人の指揮のもとで複数の侵入を同時に回す段階へ移ったとして、「中国系によるAIエージェント利用の段階的な強化」と評価しています。\n- ARTEXは公開後、実際の攻撃に使われたため非公開に切り替えられました。オランダの脆弱性開示団体DIVDは、9月に自らが受けた侵害をARTEXによるものとし、最初の侵入から管理者権限まで12分、記録された要求は45万回超、スクリプトは2500本でした。DIVDはその動きを「ひどく騒々しく、雑」と表現しています。\n\n## セキュリティ：最近のインシデント一覧\n\n- 欧州のスーパーの冷凍・冷蔵ケース（11月2日報道／遠隔からの温度設定の改ざん。10月のフランスでの攻撃の続報）：ベルギー、オランダ、スウェーデン、ルクセンブルク、アイルランド、エストニアの115店超で、冷凍庫の停止や霜取り運転の強制が起きた。Ahold Delhaize約40店、Carrefour15店、Intermarché約15店、SuperValu13店、Coop7店、ICA4店など。ICAの店では夜間に設定が50度にされて変更できず、冷凍食品を捨てた。複数の店の機器を扱う業者Sabcobelは、フランスと同じ脆弱性が使われ、ソフトの更新だけでなく機器の物理的な改修も要るとしている。犯行声明はない（BleepingComputer）\n- 米金融ソフトAbrigoの融資審査基盤「Sageworks」（10月30日に停止／「環境内の不審な動き」による緊急保守）：Abrigoは米国の地方銀行や信用組合など2400超の顧客を持つ。週末をはさんで停止し、借り手向けの機能を除いて復旧した。侵害かどうかは公表しておらず、一部の研究者は利用する金融機関にAPIキーの作り直しを勧めている（BleepingComputer）\n- 暗号資産の決済ソフトBTCPay Server（11月2日警告／古い版でのホットウォレットの抜き取り）：2.4.1以前の版で、攻撃者が管理者としてログインし、ビットコインとライトコインを不正に送金した。被害額と件数は非公表。脆弱性はAnthropicのオープンソース向け検査ツールで見つかり、10月29日に公表されていた。修正版2.4.7への更新か、すぐにオフラインにするよう求めている（BleepingComputer）\n- GitLab（11月1日集計／最高深刻度の脆弱性CVE-2026-97229の未修正サーバー。10月31日・11月2日に扱った件の続報）：Shadowserverによると、ネットに露出した1000台超がまだ修正されていない。別の最高深刻度の欠陥CVE-2026-110264も、毎日観測される約3万9000台のうち1万1300台超に残る。修正版は19.4.2、19.3.5、19.2.8（BleepingComputer）\n- Android TVの受信箱のボットネット「XCPE」（11月2日報道／製造元が組み込んだ裏口）：Googleは130万台超のボットネットを、提携先とともに止めた。中国の製造元Videostrongが製造時にファームウェアへ裏口を入れ、犯罪者に使わせて広告詐欺や住宅用プロキシに使ったと断定し、Android機器の認証を取り消した。協力先には日本の警察庁も含まれる。他のマルウェアに感染した1000万台超への指令も断ったが、裏口は機器に残り、消しても復活する（BleepingComputer）\n- 対策：今週は、冷蔵ケースの制御装置、テレビの受信箱、決済サーバーと、ネットにつないだまま放置しがちな機器が狙われました。設定画面をネットに直接さらさない、古い版を使い続けない、出どころの分からない格安の受信箱を家庭のネットにつながない、が備えになります。\n\n## まとめ\n\n- Grok Botは費用を理由に上限を引き締め、ChatGPTとCodexは同じ利用枠を分け合います。AIエージェントの計算は、使い放題の前提が崩れつつあります。\n- New York TimesはBraveを、AI企業5社に記事を流した「故買屋」として訴えました。42AIは、3000万人分の行動の記録から個人の売買を予測し、証券会社に売っています。\n- 量子では、Alice & Bobの猫型量子ビットが待機中に最長約4.2時間ビット反転せず、次は操作中の寿命が問われます。\n- セキュリティでは、Vapor PandaがARTEXのエージェントで14カ国200超の組織を同時に狙い、1件の侵入で14億トークンを使いました。\n\n## 参考ソース\n\n- [TechCrunch: Elon Musk throttles Grok Bot limits due to 'unsustainably high' costs](https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/)\n- [TechCrunch: OpenAI is finally merging ChatGPT's Chat and Work tabs](https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/)\n- [TechCrunch: New York Times and other outlets sue web browser Brave over alleged content scraping](https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/)\n- [TechCrunch: 42AI comes out of stealth with $62.5M and a world model that can 'predict human behavior'](https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/)\n- [Quantum Computing Report: Alice & Bob Demonstrates Multi-Hour Physical Bit-Flip Suppression on Single-Cat and Helium 2 Processors](https://quantumcomputingreport.com/alice-bob-demonstrates-multi-hour-physical-bit-flip-suppression-on-single-cat-and-helium-2-processors/)\n- [BleepingComputer: Chinese hackers use ARTEX AI in automated attacks against 200 orgs](https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/)\n- [BleepingComputer: Hackers disrupt refrigeration systems at European supermarkets](https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/)\n- [BleepingComputer: Fintech platform Sageworks taken offline after suspected cyberattack](https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/)\n- [BleepingComputer: BTCPay Server warns of hot wallet crypto thefts on outdated instances](https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/)\n- [BleepingComputer: Over 1,000 GitLab servers vulnerable to ongoing RCE attacks](https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/)\n- [BleepingComputer: Google disrupts million-device XCPE Android malware botnet, bans TV box maker](https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/)\n",
-        "timeline": {
-          "version": 1,
-          "source": "tts_voicevox",
-          "fps": 30,
-          "totalFrames": 23289,
-          "audioDurationSec": 776.299333,
-          "cues": [
-            {
-              "speaker": "A",
-              "text": "2026年11月3日、生成エーアイ・量子・セキュリティニュースを始めるのだ。",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 18,
-              "endFrame": 262
-            },
-            {
-              "speaker": "B",
-              "text": "今日の軸は、エーアイを動かす燃料と、その出どころです。計算の費用、記事、人の行動の記録、そして攻撃に使われるトークンまで追います。",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 269,
-              "endFrame": 603
-            },
-            {
-              "speaker": "A",
-              "text": "燃料が足りなくなった話もあるのだ？",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 610,
-              "endFrame": 705
-            },
-            {
-              "speaker": "B",
-              "text": "マスク氏がグロックボットの利用上限を、費用が持続不能だとして引き締めました。オープンエーアイは、チャットジーピーティーとコーデックスを同じ利用枠にまとめます。",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 712,
-              "endFrame": 1032
-            },
-            {
-              "speaker": "A",
-              "text": "記事と行動の記録というのは？",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1039,
-              "endFrame": 1118
-            },
-            {
-              "speaker": "B",
-              "text": "ニューヨーク・タイムズが、エーアイ企業に検索データを売るブレイブを訴えました。イスラエルの42エーアイは、個人の売買の判断を予測するモデルを証券会社に売っています。",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1126,
-              "endFrame": 1486
-            },
-            {
-              "speaker": "A",
-              "text": "量子とセキュリティは？",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1493,
-              "endFrame": 1543
-            },
-            {
-              "speaker": "B",
-              "text": "量子は、4時間以上ビット反転しなかった猫型量子ビットです。セキュリティは、エーアイエージェントで14カ国200超の組織を同時に狙った中国系の集団です。",
-              "section": "オープニング：2026年11月3日 — 生成AI・量子・セキュリティニュース",
-              "startFrame": 1551,
-              "endFrame": 1904
-            },
-            {
-              "speaker": "B",
-              "text": "ハロウィーンの週末、グロックボットの利用者の一部で、夜に使っていないのに週の上限が埋まる現象が起きました。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 1922,
-              "endFrame": 2168
-            },
-            {
-              "speaker": "A",
-              "text": "寝ている間に、メーターが勝手に回ったのだ？",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 2176,
-              "endFrame": 2298
-            },
-            {
-              "speaker": "B",
-              "text": "エックスには、使用率が50％から100％に跳ねたという報告が出ました。マスク氏は11月1日、利用者への返信で不具合ではないと認めています。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 2305,
-              "endFrame": 2657
-            },
-            {
-              "speaker": "A",
-              "text": "じゃあ、わざとなのだ。理由は何なのだ？",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 2664,
-              "endFrame": 2789
-            },
-            {
-              "speaker": "B",
-              "text": "「提供費用が、収入に比べて持続不能なほど高かった」と書きました。今後の上限がどうなるかは示していません。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 2797,
-              "endFrame": 3045
-            },
-            {
-              "speaker": "A",
-              "text": "最近まで、すごく伸びていると自慢していたのに。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 3052,
-              "endFrame": 3174
-            },
-            {
-              "speaker": "B",
-              "text": "本人は「見た中で最も速く成長した製品」と呼んでいました。伸びるほど計算の費用もかさむ、ということです。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 3181,
-              "endFrame": 3438
-            },
-            {
-              "speaker": "A",
-              "text": "スペースエックスのエーアイ部門は、もうかっていないのだ？",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 3445,
-              "endFrame": 3576
-            },
-            {
-              "speaker": "B",
-              "text": "10月の届け出では、エーアイが収入の52％を占め、部門は4億3100万ドルの黒字でした。カーソルの買収に伴う一時費用12億ドルを差し引いた後の数字です。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 3584,
-              "endFrame": 3980
-            },
-            {
-              "speaker": "A",
-              "text": "黒字でも、エージェントの使い放題は無理だったのだ。オープンエーアイの方は？",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 3988,
-              "endFrame": 4179
-            },
-            {
-              "speaker": "B",
-              "text": "11月2日、利用者へのメールで、チャットジーピーティーの「チャット」と「ワーク」のタブを統合すると伝えました。資料づくりやウェブ上の作業まで1か所で頼める形です。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 4186,
-              "endFrame": 4593
-            },
-            {
-              "speaker": "A",
-              "text": "それで、利用枠も一緒になるのだ？",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 4600,
-              "endFrame": 4697
-            },
-            {
-              "speaker": "B",
-              "text": "はい。チャットジーピーティーとコーディング用のコーデックスが、同じトークンの枠から差し引かれます。使い方によっては、上限の回復を待つ回数が増えるとしています。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 4705,
-              "endFrame": 5046
-            },
-            {
-              "speaker": "A",
-              "text": "プログラムを書かせるほど、普段の会話に使える分が減るのだ。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 5053,
-              "endFrame": 5205
-            },
-            {
-              "speaker": "B",
-              "text": "アンソロピックも9月に、クロードの会話とコワークを1つの画面にまとめています。各社とも、エージェントの重い計算を1つの財布で管理する方向です。",
-              "section": "生成AIと費用：Grok Botは利用上限を引き締め、ChatGPTとCodexは同じ利用枠に",
-              "startFrame": 5212,
-              "endFrame": 5530
-            },
-            {
-              "speaker": "B",
-              "text": "ニューヨーク・タイムズは11月2日、マンハッタンの連邦地裁で、ブラウザーと検索エンジンを手がけるブレイブを著作権侵害で訴えました。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 5548,
-              "endFrame": 5843
-            },
-            {
-              "speaker": "A",
-              "text": "オープンエーアイではなく、ブラウザーの会社を訴えたのだ？",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 5850,
-              "endFrame": 5994
-            },
-            {
-              "speaker": "B",
-              "text": "訴状によると、ブレイブは名乗らないクローラーで300億ページ超の索引を作り、その記事をアンソロピック、パープレキシティ、ミストラル、エックスエーアイ、コーヒアの5社に配っていました。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 6001,
-              "endFrame": 6413
-            },
-            {
-              "speaker": "A",
-              "text": "名乗らないと、新聞社は収集を断れないのだ。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 6421,
-              "endFrame": 6545
-            },
-            {
-              "speaker": "B",
-              "text": "そこが核心です。タイムズは、ブレイブを中身をかすめ取る「泥棒」であり、それをエーアイ企業に売る「故買屋」でもあると書いています。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 6553,
-              "endFrame": 6869
-            },
-            {
-              "speaker": "A",
-              "text": "盗品を買い取って売る人のことなのだ。かなり強い言葉なのだ。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 6877,
-              "endFrame": 7028
-            },
-            {
-              "speaker": "B",
-              "text": "有料の壁を回避するとされる機能や、新聞社の広告を消して自社の広告を売る仕組みも訴えの対象です。同じ日に、デイリーニュースやシカゴ・トリビューンなど3紙も訴えました。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 7035,
-              "endFrame": 7412
-            },
-            {
-              "speaker": "A",
-              "text": "いくら払えと言っているのだ？",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 7420,
-              "endFrame": 7487
-            },
-            {
-              "speaker": "B",
-              "text": "差し止めと損害賠償を求めていますが、金額は示していません。ブレイブは取材にすぐには答えませんでした。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 7494,
-              "endFrame": 7729
-            },
-            {
-              "speaker": "A",
-              "text": "エーアイ企業から見ると、仕入れ先が訴えられたことになるのだ。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 7737,
-              "endFrame": 7891
-            },
-            {
-              "speaker": "B",
-              "text": "タイムズはオープンエーアイとパープレキシティもすでに訴えています。今回は、エーアイに検索データを卸す仲介役まで責任を問う形です。",
-              "section": "生成AIと著作権：New York Times、Braveを「盗品の販売業者」と提訴、AI企業5社への供給を問う",
-              "startFrame": 7898,
-              "endFrame": 8188
-            },
-            {
-              "speaker": "B",
-              "text": "イスラエルの新興企業42エーアイが11月2日、6250万ドルのシード資金とともに姿を現しました。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 8206,
-              "endFrame": 8465
-            },
-            {
-              "speaker": "A",
-              "text": "シードにしては、ずいぶん大きいのだ。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 8472,
-              "endFrame": 8564
-            },
-            {
-              "speaker": "B",
-              "text": "投資家からではなく、創業者と、社長の父親である会長が創った投資会社が3年かけて出したお金です。製品は、ある人が特定の判断を下す確率を見積もる「行動の世界モデル」です。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 8572,
-              "endFrame": 9011
-            },
-            {
-              "speaker": "A",
-              "text": "何を材料に、人の判断を当てるのだ？",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 9019,
-              "endFrame": 9127
-            },
-            {
-              "speaker": "B",
-              "text": "口座開設や本人確認、サポートとの通話の声の調子や頻度、それに送金や売買のタイミングです。心理的な傾向を数値に置き換えて、トランスフォーマーのモデルに入れます。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 9134,
-              "endFrame": 9519
-            },
-            {
-              "speaker": "A",
-              "text": "どれくらいの人のデータなのだ？",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 9526,
-              "endFrame": 9600
-            },
-            {
-              "speaker": "B",
-              "text": "顧客のデータは約3000万人分だとしています。いまは大手証券会社10社が、相場が荒れたときの個人投資家の動きを予測し、証拠金やヘッジの管理に使っています。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 9607,
-              "endFrame": 9966
-            },
-            {
-              "speaker": "A",
-              "text": "当たるのだ？",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 9974,
-              "endFrame": 10009
-            },
-            {
-              "speaker": "B",
-              "text": "同社は98％と言いますが、個々の売買ではなく、売買の流れが予測の幅に収まった割合です。友人の助言で売買を変えるような場面はとらえきれないと、技術責任者も認めています。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 10016,
-              "endFrame": 10450
-            },
-            {
-              "speaker": "A",
-              "text": "証券会社が客の動きを先に読めたら、客より先に動けてしまうのだ。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 10457,
-              "endFrame": 10637
-            },
-            {
-              "speaker": "B",
-              "text": "記者もそう尋ね、技術責任者は「もっともな懸念だ」と答えました。倫理委員会などを挙げましたが、客に不利な使い方をどう防ぐかは説明していません。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 10645,
-              "endFrame": 10987
-            },
-            {
-              "speaker": "A",
-              "text": "名前は知らなくても、その人の行動は丸ごと見られているのだ。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 10995,
-              "endFrame": 11145
-            },
-            {
-              "speaker": "B",
-              "text": "同社は個人を特定する情報は要らないとしますが、個人ごとの行動像は作っています。今後はゲームや不正防止にも広げる考えです。",
-              "section": "生成AIと予測：イスラエルの42AI、個人の売買の判断を予測する「行動の世界モデル」、証券会社10社が利用",
-              "startFrame": 11152,
-              "endFrame": 11440
-            },
-            {
-              "speaker": "B",
-              "text": "フランスのアリス・アンド・ボブが、猫型量子ビットで、ビット反転が1時間以上起きない結果を自社ブログで公表しました。データも公開していますが、査読は経ていません。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 11458,
-              "endFrame": 11844
-            },
-            {
-              "speaker": "A",
-              "text": "猫型量子ビットというのは、どんな仕組みなのだ？",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 11851,
-              "endFrame": 11973
-            },
-            {
-              "speaker": "B",
-              "text": "共振器に閉じ込めた光子の状態で0と1を表します。光子を増やすほど0と1の取り違えが起きにくくなり、残る位相の誤りだけを外側の符号で直せばよい設計です。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 11980,
-              "endFrame": 12345
-            },
-            {
-              "speaker": "A",
-              "text": "誤りの種類を、最初から半分に減らしておくのだ。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 12353,
-              "endFrame": 12487
-            },
-            {
-              "speaker": "B",
-              "text": "単体の素子では、61時間見張ってビット反転は41回、平均の寿命は44分でした。反転は過去に引きずられない、でたらめな起こり方でした。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 12495,
-              "endFrame": 12846
-            },
-            {
-              "speaker": "A",
-              "text": "12量子ビットのチップでは、どうだったのだ？",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 12854,
-              "endFrame": 12967
-            },
-            {
-              "speaker": "B",
-              "text": "プロセッサー「ヘリウム2」では、1番目と12番目の猫が189分、8番目は252分、約4.2時間持ちました。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 12974,
-              "endFrame": 13303
-            },
-            {
-              "speaker": "A",
-              "text": "4時間も0と1を取り違えないなら、もう完成なのだ？",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 13310,
-              "endFrame": 13453
-            },
-            {
-              "speaker": "B",
-              "text": "代償があります。位相反転の寿命は420ナノ秒で、Zゲートの忠実度は94.2％です。光子を増やすほど、位相の誤りは比例して増えます。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 13460,
-              "endFrame": 13831
-            },
-            {
-              "speaker": "A",
-              "text": "片方を守ると、もう片方が弱くなるのだ。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 13838,
-              "endFrame": 13954
-            },
-            {
-              "speaker": "B",
-              "text": "それに、この寿命は何も操作していない待機中のものです。2量子ビットの操作中に同じ寿命を保てるかが、次の関門です。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 13962,
-              "endFrame": 14236
-            },
-            {
-              "speaker": "A",
-              "text": "暗号を破る話にも関係するのだ？",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 14243,
-              "endFrame": 14343
-            },
-            {
-              "speaker": "B",
-              "text": "同社は以前、ビット反転の寿命を100年と置いて、アールエスエー2048の素因数分解に約2万3000量子ビットと見積もりました。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 14351,
-              "endFrame": 14653
-            },
-            {
-              "speaker": "A",
-              "text": "100年と1時間では、ずいぶん違うのだ。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 14660,
-              "endFrame": 14771
-            },
-            {
-              "speaker": "B",
-              "text": "寿命が1時間なら、外側にもう1段の符号が要り、約4万5000量子ビットに増えると記事は見積もっています。4時間という数字は、その差を詰める材料になります。",
-              "section": "量子コンピュータ：仏Alice & Bob、猫型量子ビットが最長約4.2時間ビット反転せず",
-              "startFrame": 14778,
-              "endFrame": 15144
-            },
-            {
-              "speaker": "B",
-              "text": "米クラウドストライクは、中国系の集団「ベイパーパンダ」が、エーアイエージェントの侵入試験の枠組み「アーテックス」で、14カ国200超の組織を狙ったと報告しました。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 15162,
-              "endFrame": 15600
-            },
-            {
-              "speaker": "A",
-              "text": "アーテックスは、前にも韓国の金融機関への侵害で出てきたのだ。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 15608,
-              "endFrame": 15776
-            },
-            {
-              "speaker": "B",
-              "text": "今回は使い手が名指しされました。作戦は10月17日に始まり、政府の省庁、通信、製薬、半導体、防衛、原子力、金融が標的です。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 15783,
-              "endFrame": 16186
-            },
-            {
-              "speaker": "A",
-              "text": "実際に入られたところはあるのだ？",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 16194,
-              "endFrame": 16279
-            },
-            {
-              "speaker": "B",
-              "text": "少なくとも9組織です。米国とベルギーの通信会社、ギリシャや中東、中南米の政府機関、米国の製薬会社が含まれます。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 16287,
-              "endFrame": 16601
-            },
-            {
-              "speaker": "A",
-              "text": "エージェントは、どうやって動かしていたのだ？",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 16609,
-              "endFrame": 16713
-            },
-            {
-              "speaker": "B",
-              "text": "ディープシークともう1つの商用モデルで、計画役と作業役のエージェントを、複数の侵入で同時に動かしました。指示は中国語で、重要な判断の場面だけ人が介入しました。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 16721,
-              "endFrame": 17117
-            },
-            {
-              "speaker": "A",
-              "text": "ふさがれたら、どうするのだ？",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 17124,
-              "endFrame": 17197
-            },
-            {
-              "speaker": "B",
-              "text": "別の経路に自分で切り替えました。クラウドストライクの防御製品が入ったウィンドウズは避けて、守られていない端末に絞るよう指示されていました。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 17204,
-              "endFrame": 17498
-            },
-            {
-              "speaker": "A",
-              "text": "防御の入っていないところだけを、選んで攻めるのだ。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 17505,
-              "endFrame": 17633
-            },
-            {
-              "speaker": "B",
-              "text": "1件の侵入で、入力トークンは14億を超えたとみられます。ギリシャ政府では、2022年に書き出された名簿に残っていた鍵で、管理者のトークンを偽造してメールを読みました。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 17641,
-              "endFrame": 18037
-            },
-            {
-              "speaker": "A",
-              "text": "4年前の古い名簿が、今になって効いたのだ。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 18045,
-              "endFrame": 18164
-            },
-            {
-              "speaker": "B",
-              "text": "オランダの脆弱性開示団体ディーアイブイディーも9月にアーテックスで侵入され、管理者権限まで12分でした。要求は45万回超で、団体は「ひどく騒々しく、雑」と表現しています。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 18171,
-              "endFrame": 18616
-            },
-            {
-              "speaker": "A",
-              "text": "うるさくても、12分で入られたら止める暇がないのだ。",
-              "section": "セキュリティとAI：中国系Vapor Panda、AIエージェントの枠組み「ARTEX」で14カ国200超の組織を同時に攻撃",
-              "startFrame": 18623,
-              "endFrame": 18757
-            },
-            {
-              "speaker": "B",
-              "text": "直近1週間のインシデントです。10月にフランスで起きたスーパーの冷凍ケースへの攻撃が、欧州6カ国の115店超に広がりました。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 18775,
-              "endFrame": 19074
-            },
-            {
-              "speaker": "A",
-              "text": "フランスだけでは終わらなかったのだ。どこの店なのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 19082,
-              "endFrame": 19207
-            },
-            {
-              "speaker": "B",
-              "text": "アホールド・デレーズが約40店、カルフールが15店などです。スウェーデンの店では、夜間に設定を50度にされて戻せず、冷凍食品を捨てました。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 19215,
-              "endFrame": 19550
-            },
-            {
-              "speaker": "A",
-              "text": "金融の世界でも、何か止まったのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 19557,
-              "endFrame": 19661
-            },
-            {
-              "speaker": "B",
-              "text": "米アブリゴの融資審査の基盤「セージワークス」が、10月30日に不審な動きで止まりました。アブリゴは米国の2400超の地方銀行などを顧客に持ち、借り手向けの機能はまだ戻っていません。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 19668,
-              "endFrame": 20122
-            },
-            {
-              "speaker": "A",
-              "text": "暗号資産の決済ソフトも狙われたのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 20129,
-              "endFrame": 20238
-            },
-            {
-              "speaker": "B",
-              "text": "ビーティーシーペイサーバーの2.4.1以前の版で、攻撃者が管理者としてログインし、ビットコインなどを抜き取りました。修正版2.4.7への更新を求めています。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 20245,
-              "endFrame": 20637
-            },
-            {
-              "speaker": "A",
-              "text": "ギットラブの穴は、もうふさがったのだ？",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 20645,
-              "endFrame": 20742
-            },
-            {
-              "speaker": "B",
-              "text": "シャドウサーバーによると、最高深刻度の欠陥を突かれうるサーバーが、ネットに1000台超残っています。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 20749,
-              "endFrame": 20966
-            },
-            {
-              "speaker": "A",
-              "text": "テレビの受信箱の話もあったのだ。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 20974,
-              "endFrame": 21060
-            },
-            {
-              "speaker": "B",
-              "text": "グーグルは130万台超のボットネットを止め、中国の製造元ビデオストロングが製造時に裏口を入れていたと断定しました。協力先には日本の警察庁も入っています。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 21067,
-              "endFrame": 21437
-            },
-            {
-              "speaker": "A",
-              "text": "冷蔵ケースにテレビの箱、つないだまま忘れている機器ばかりなのだ。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 21444,
-              "endFrame": 21609
-            },
-            {
-              "speaker": "B",
-              "text": "設定画面をネットに直接さらさず、古い版を使い続けないことです。出どころの分からない格安の受信箱は、家のネットにつながないのが安全です。",
-              "section": "セキュリティ：最近のインシデント一覧",
-              "startFrame": 21616,
-              "endFrame": 21939
-            },
-            {
-              "speaker": "A",
-              "text": "今日は、エーアイを動かす燃料と、その出どころの話だったのだ。",
-              "section": "まとめ",
-              "startFrame": 21957,
-              "endFrame": 22121
-            },
-            {
-              "speaker": "B",
-              "text": "グロックボットは費用を理由に上限を締め、チャットジーピーティーとコーデックスは同じ枠を分け合います。使い放題の前提が崩れつつあります。",
-              "section": "まとめ",
-              "startFrame": 22128,
-              "endFrame": 22417
-            },
-            {
-              "speaker": "A",
-              "text": "記事の仕入れ先はタイムズに訴えられて、客の行動の記録は証券会社に売られているのだ。",
-              "section": "まとめ",
-              "startFrame": 22425,
-              "endFrame": 22647
-            },
-            {
-              "speaker": "B",
-              "text": "量子では猫型量子ビットが4時間以上もち、次は操作中の寿命が問われます。セキュリティでは、エージェントが1件の侵入で14億トークンを使いました。",
-              "section": "まとめ",
-              "startFrame": 22655,
-              "endFrame": 22992
-            },
-            {
-              "speaker": "A",
-              "text": "攻める側も守る側も、トークンの使い方で勝負が決まるのだ。聞いてくれてありがとうなのだ。",
-              "section": "まとめ",
-              "startFrame": 23000,
-              "endFrame": 23219
-            },
-            {
-              "speaker": "B",
-              "text": "また次回、お会いしましょう。",
-              "section": "まとめ",
-              "startFrame": 23227,
-              "endFrame": 23289
             }
           ]
         }
